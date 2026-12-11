@@ -32,6 +32,15 @@ st.set_page_config(
 
 @st.cache_resource(show_spinner="Initializing NLP corpora, ML ensemble & database...")
 def bootstrap_engine():
+    missing = []
+    for mod in ("nltk", "sklearn", "cv2", "pytesseract", "reportlab", "fitz", "mongomock"):
+        try:
+            __import__(mod)
+        except ImportError:
+            missing.append(mod)
+    if missing:
+        return {"missing": missing}
+
     import nltk
 
     for pkg in ("punkt", "punkt_tab", "stopwords", "wordnet", "omw-1.4"):
@@ -46,6 +55,7 @@ def bootstrap_engine():
 
     init_db()
     return {
+        "missing": [],
         "ml_ready": is_ml_model_ready(),
         "ml_name": get_ml_model_name(),
         "ocr": get_ocr_status(),
@@ -53,6 +63,14 @@ def bootstrap_engine():
 
 
 engine_info = bootstrap_engine()
+if engine_info.get("missing"):
+    st.error(
+        "Missing Python packages on Streamlit Cloud: `"
+        + ", ".join(engine_info["missing"])
+        + "`. Make sure `requirements.txt` and `packages.txt` are in the root of your GitHub repository, "
+        + "then click **Manage app (bottom right) -> ⋮ -> Reboot app**."
+    )
+    st.stop()
 
 from modules.evaluator import evaluate, batch_evaluate
 from modules.ocr import (
