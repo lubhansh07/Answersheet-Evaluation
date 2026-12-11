@@ -1,0 +1,1448 @@
+[
+  {
+    "question": "What is machine learning?",
+    "model_answer": "Machine learning is a subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. Machine learning algorithms build mathematical models based on training data to make predictions or decisions, using techniques such as supervised learning, unsupervised learning, and reinforcement learning.",
+    "student_answer": "Machine learning is a subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that access data and use it to learn. ML algorithms build mathematical models based on training data to make predictions or decisions using supervised, unsupervised, and reinforcement learning.",
+    "score": 0.97
+  },
+  {
+    "question": "What is machine learning?",
+    "model_answer": "Machine learning is a subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. Machine learning algorithms build mathematical models based on training data to make predictions or decisions, using techniques such as supervised learning, unsupervised learning, and reinforcement learning.",
+    "student_answer": "Machine learning is a type of artificial intelligence where computers learn from data to make predictions or decisions without being explicitly programmed. It uses algorithms that improve through experience and training data to build models for classification, regression, and clustering tasks.",
+    "score": 0.82
+  },
+  {
+    "question": "What is machine learning?",
+    "model_answer": "Machine learning is a subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. Machine learning algorithms build mathematical models based on training data to make predictions or decisions, using techniques such as supervised learning, unsupervised learning, and reinforcement learning.",
+    "student_answer": "Machine learning is when computers learn from data automatically. It is a part of AI that helps machines improve their performance on tasks. There are different types like supervised and unsupervised learning.",
+    "score": 0.58
+  },
+  {
+    "question": "What is machine learning?",
+    "model_answer": "Machine learning is a subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. Machine learning algorithms build mathematical models based on training data to make predictions or decisions, using techniques such as supervised learning, unsupervised learning, and reinforcement learning.",
+    "student_answer": "Machine learning is a computer technique where the machine learns things by itself from examples. It is used in many applications like spam detection and image recognition.",
+    "score": 0.38
+  },
+  {
+    "question": "What is machine learning?",
+    "model_answer": "Machine learning is a subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. Machine learning algorithms build mathematical models based on training data to make predictions or decisions, using techniques such as supervised learning, unsupervised learning, and reinforcement learning.",
+    "student_answer": "Machine learning is a type of software. It is related to computers and data. Scientists use it for various purposes.",
+    "score": 0.12
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "model_answer": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and random fluctuations, resulting in poor generalization to new, unseen data. An overfitted model has high accuracy on training data but performs poorly on test data. It is caused by model complexity being too high relative to the amount of training data. Prevention techniques include regularization (L1/L2), cross-validation, dropout in neural networks, pruning, and using more training data.",
+    "student_answer": "Overfitting happens when a machine learning model learns the training data too well, including noise and fluctuations, leading to poor generalization on unseen data. The model has high training accuracy but low test accuracy. It is caused by excessive model complexity relative to data size. It can be prevented using regularization, cross-validation, dropout, pruning, and collecting more training data.",
+    "score": 0.96
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "model_answer": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and random fluctuations, resulting in poor generalization to new, unseen data. An overfitted model has high accuracy on training data but performs poorly on test data. It is caused by model complexity being too high relative to the amount of training data. Prevention techniques include regularization (L1/L2), cross-validation, dropout in neural networks, pruning, and using more training data.",
+    "student_answer": "Overfitting is when a model is trained too well on the training dataset and fails to generalize to new data. The model memorizes the training examples including noise. This leads to high training accuracy but poor test accuracy. It can be prevented by using regularization techniques, dropout, and cross-validation.",
+    "score": 0.85
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "model_answer": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and random fluctuations, resulting in poor generalization to new, unseen data. An overfitted model has high accuracy on training data but performs poorly on test data. It is caused by model complexity being too high relative to the amount of training data. Prevention techniques include regularization (L1/L2), cross-validation, dropout in neural networks, pruning, and using more training data.",
+    "student_answer": "Overfitting is when a model performs very well on training data but poorly on test data. The model becomes too complex and memorizes training examples. We can avoid it using regularization and more data.",
+    "score": 0.62
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "model_answer": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and random fluctuations, resulting in poor generalization to new, unseen data. An overfitted model has high accuracy on training data but performs poorly on test data. It is caused by model complexity being too high relative to the amount of training data. Prevention techniques include regularization (L1/L2), cross-validation, dropout in neural networks, pruning, and using more training data.",
+    "student_answer": "Overfitting means the model is too trained and does not work on other data. It is a common problem in ML. We need to solve it by using better techniques.",
+    "score": 0.28
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "model_answer": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and random fluctuations, resulting in poor generalization to new, unseen data. An overfitted model has high accuracy on training data but performs poorly on test data. It is caused by model complexity being too high relative to the amount of training data. Prevention techniques include regularization (L1/L2), cross-validation, dropout in neural networks, pruning, and using more training data.",
+    "student_answer": "Overfitting is a problem in data science. It happens during training phase of the model. The model fits the data.",
+    "score": 0.10
+  },
+  {
+    "question": "Explain supervised learning with examples.",
+    "model_answer": "Supervised learning is a type of machine learning where an algorithm is trained on a labeled dataset, meaning each training example has an input and a corresponding correct output label. The algorithm learns to map inputs to outputs by finding patterns in the labeled data. Examples include: Email spam detection (input: email content, label: spam/not spam), Image classification (input: image, label: cat/dog), House price prediction (input: features, label: price), and Medical diagnosis (input: symptoms, label: disease). Common algorithms include linear regression, logistic regression, SVM, decision trees, and neural networks.",
+    "student_answer": "Supervised learning is a machine learning approach where the algorithm is trained on labeled data. Each training sample has an input and a correct output label. The model learns to map inputs to correct outputs. Examples are spam email detection where the label is spam or not spam, image classification such as cat or dog recognition, house price prediction using features like size and location, and medical diagnosis from symptoms. Algorithms used include linear regression, logistic regression, SVM, decision trees, and neural networks.",
+    "score": 0.95
+  },
+  {
+    "question": "Explain supervised learning with examples.",
+    "model_answer": "Supervised learning is a type of machine learning where an algorithm is trained on a labeled dataset, meaning each training example has an input and a corresponding correct output label. The algorithm learns to map inputs to outputs by finding patterns in the labeled data. Examples include: Email spam detection (input: email content, label: spam/not spam), Image classification (input: image, label: cat/dog), House price prediction (input: features, label: price), and Medical diagnosis (input: symptoms, label: disease). Common algorithms include linear regression, logistic regression, SVM, decision trees, and neural networks.",
+    "student_answer": "Supervised learning uses labeled training data where each example has an input and a correct output. The model learns to predict outputs from inputs. Common examples include spam detection in emails, image recognition to classify objects, and predicting house prices. Algorithms like decision trees and linear regression are used.",
+    "score": 0.75
+  },
+  {
+    "question": "Explain supervised learning with examples.",
+    "model_answer": "Supervised learning is a type of machine learning where an algorithm is trained on a labeled dataset, meaning each training example has an input and a corresponding correct output label. The algorithm learns to map inputs to outputs by finding patterns in the labeled data. Examples include: Email spam detection (input: email content, label: spam/not spam), Image classification (input: image, label: cat/dog), House price prediction (input: features, label: price), and Medical diagnosis (input: symptoms, label: disease). Common algorithms include linear regression, logistic regression, SVM, decision trees, and neural networks.",
+    "student_answer": "In supervised learning, the model is trained using labeled data. The model learns from examples that have correct answers. Email spam detection and image classification are examples of supervised learning.",
+    "score": 0.55
+  },
+  {
+    "question": "Explain supervised learning with examples.",
+    "model_answer": "Supervised learning is a type of machine learning where an algorithm is trained on a labeled dataset, meaning each training example has an input and a corresponding correct output label. The algorithm learns to map inputs to outputs by finding patterns in the labeled data. Examples include: Email spam detection (input: email content, label: spam/not spam), Image classification (input: image, label: cat/dog), House price prediction (input: features, label: price), and Medical diagnosis (input: symptoms, label: disease). Common algorithms include linear regression, logistic regression, SVM, decision trees, and neural networks.",
+    "student_answer": "Supervised learning is a method where the computer is supervised during training. It uses data that is labeled. One example is classifying emails.",
+    "score": 0.30
+  },
+  {
+    "question": "What is gradient descent?",
+    "model_answer": "Gradient descent is an optimization algorithm used to minimize a function by iteratively moving in the direction of steepest descent, defined by the negative of the gradient. In machine learning, it is used to minimize the loss function by updating model parameters iteratively. The update rule is: parameter = parameter - learning_rate * gradient. Variants include Batch Gradient Descent, Stochastic Gradient Descent (SGD), and Mini-Batch Gradient Descent. The learning rate controls the step size and is a critical hyperparameter.",
+    "student_answer": "Gradient descent is an optimization algorithm that minimizes a function by moving in the direction of steepest descent, i.e., the negative gradient. In ML, it minimizes the loss function by updating parameters using: param = param - lr * gradient. Variants include Batch GD, Stochastic GD, and Mini-Batch GD. The learning rate is a critical hyperparameter controlling step size.",
+    "score": 0.96
+  },
+  {
+    "question": "What is gradient descent?",
+    "model_answer": "Gradient descent is an optimization algorithm used to minimize a function by iteratively moving in the direction of steepest descent, defined by the negative of the gradient. In machine learning, it is used to minimize the loss function by updating model parameters iteratively. The update rule is: parameter = parameter - learning_rate * gradient. Variants include Batch Gradient Descent, Stochastic Gradient Descent (SGD), and Mini-Batch Gradient Descent. The learning rate controls the step size and is a critical hyperparameter.",
+    "student_answer": "Gradient descent is an optimization technique used in machine learning to minimize the loss function. It updates model parameters by moving in the opposite direction of the gradient. The learning rate determines how large each step is. There are three variants: batch, stochastic, and mini-batch gradient descent.",
+    "score": 0.83
+  },
+  {
+    "question": "What is gradient descent?",
+    "model_answer": "Gradient descent is an optimization algorithm used to minimize a function by iteratively moving in the direction of steepest descent, defined by the negative of the gradient. In machine learning, it is used to minimize the loss function by updating model parameters iteratively. The update rule is: parameter = parameter - learning_rate * gradient. Variants include Batch Gradient Descent, Stochastic Gradient Descent (SGD), and Mini-Batch Gradient Descent. The learning rate controls the step size and is a critical hyperparameter.",
+    "student_answer": "Gradient descent is a way to find the minimum of a function. It is used in training machine learning models. It updates parameters step by step using the gradient. The learning rate is important in this process.",
+    "score": 0.55
+  },
+  {
+    "question": "What is gradient descent?",
+    "model_answer": "Gradient descent is an optimization algorithm used to minimize a function by iteratively moving in the direction of steepest descent, defined by the negative of the gradient. In machine learning, it is used to minimize the loss function by updating model parameters iteratively. The update rule is: parameter = parameter - learning_rate * gradient. Variants include Batch Gradient Descent, Stochastic Gradient Descent (SGD), and Mini-Batch Gradient Descent. The learning rate controls the step size and is a critical hyperparameter.",
+    "student_answer": "Gradient descent is an algorithm used in machine learning. It helps improve the model by adjusting parameters. It uses gradients to find better solutions.",
+    "score": 0.32
+  },
+  {
+    "question": "What is gradient descent?",
+    "model_answer": "Gradient descent is an optimization algorithm used to minimize a function by iteratively moving in the direction of steepest descent, defined by the negative of the gradient. In machine learning, it is used to minimize the loss function by updating model parameters iteratively. The update rule is: parameter = parameter - learning_rate * gradient. Variants include Batch Gradient Descent, Stochastic Gradient Descent (SGD), and Mini-Batch Gradient Descent. The learning rate controls the step size and is a critical hyperparameter.",
+    "student_answer": "Gradient descent is a mathematical concept related to calculus and optimization. It is used in data science for some purpose.",
+    "score": 0.10
+  },
+  {
+    "question": "What is a neural network?",
+    "model_answer": "A neural network is a computational model inspired by the structure and function of biological neurons in the human brain. It consists of layers of interconnected nodes or neurons: an input layer, one or more hidden layers, and an output layer. Each connection has a weight that is adjusted during training through backpropagation. Activation functions like ReLU, sigmoid, and tanh introduce non-linearity. Neural networks learn hierarchical representations of data and are used in image recognition, NLP, speech recognition, and many other tasks.",
+    "student_answer": "A neural network is a computational model inspired by the human brain. It has an input layer, hidden layers, and an output layer with interconnected neurons. Each connection has a weight adjusted through backpropagation. Activation functions like ReLU, sigmoid, and tanh add non-linearity. Neural networks learn hierarchical features from data and are used in image recognition, NLP, and speech recognition.",
+    "score": 0.96
+  },
+  {
+    "question": "What is a neural network?",
+    "model_answer": "A neural network is a computational model inspired by the structure and function of biological neurons in the human brain. It consists of layers of interconnected nodes or neurons: an input layer, one or more hidden layers, and an output layer. Each connection has a weight that is adjusted during training through backpropagation. Activation functions like ReLU, sigmoid, and tanh introduce non-linearity. Neural networks learn hierarchical representations of data and are used in image recognition, NLP, speech recognition, and many other tasks.",
+    "student_answer": "A neural network is inspired by the human brain and consists of multiple layers of neurons. It has input, hidden, and output layers. Weights are adjusted during training. It is used for complex tasks like image recognition and language processing.",
+    "score": 0.78
+  },
+  {
+    "question": "What is a neural network?",
+    "model_answer": "A neural network is a computational model inspired by the structure and function of biological neurons in the human brain. It consists of layers of interconnected nodes or neurons: an input layer, one or more hidden layers, and an output layer. Each connection has a weight that is adjusted during training through backpropagation. Activation functions like ReLU, sigmoid, and tanh introduce non-linearity. Neural networks learn hierarchical representations of data and are used in image recognition, NLP, speech recognition, and many other tasks.",
+    "student_answer": "A neural network is a type of AI model that works like the brain. It has layers of nodes connected to each other. It learns patterns from data and is used in deep learning.",
+    "score": 0.52
+  },
+  {
+    "question": "What is a neural network?",
+    "model_answer": "A neural network is a computational model inspired by the structure and function of biological neurons in the human brain. It consists of layers of interconnected nodes or neurons: an input layer, one or more hidden layers, and an output layer. Each connection has a weight that is adjusted during training through backpropagation. Activation functions like ReLU, sigmoid, and tanh introduce non-linearity. Neural networks learn hierarchical representations of data and are used in image recognition, NLP, speech recognition, and many other tasks.",
+    "student_answer": "A neural network is a model used in computers that resembles the brain. It is used for image processing and other tasks.",
+    "score": 0.28
+  },
+  {
+    "question": "What is deep learning?",
+    "model_answer": "Deep learning is a subfield of machine learning based on artificial neural networks with multiple layers (deep neural networks). It uses many layers to progressively extract higher-level features from raw input. Key architectures include Convolutional Neural Networks (CNNs) for image processing, Recurrent Neural Networks (RNNs) for sequential data, Long Short-Term Memory (LSTM) networks, and Transformers for NLP tasks. Deep learning has achieved state-of-the-art results in computer vision, natural language processing, speech recognition, and game playing (AlphaGo).",
+    "student_answer": "Deep learning is a subset of machine learning that uses artificial neural networks with many layers. These deep architectures extract progressively higher-level features from raw input. Key architectures include CNNs for images, RNNs and LSTMs for sequential data, and Transformers for NLP. Deep learning achieves state-of-the-art results in computer vision, NLP, speech recognition, and game-playing AI like AlphaGo.",
+    "score": 0.97
+  },
+  {
+    "question": "What is deep learning?",
+    "model_answer": "Deep learning is a subfield of machine learning based on artificial neural networks with multiple layers (deep neural networks). It uses many layers to progressively extract higher-level features from raw input. Key architectures include Convolutional Neural Networks (CNNs) for image processing, Recurrent Neural Networks (RNNs) for sequential data, Long Short-Term Memory (LSTM) networks, and Transformers for NLP tasks. Deep learning has achieved state-of-the-art results in computer vision, natural language processing, speech recognition, and game playing (AlphaGo).",
+    "student_answer": "Deep learning uses deep neural networks with many layers to learn representations from data. CNN is used for images and RNN for sequential data. It achieves excellent results in computer vision and NLP tasks.",
+    "score": 0.76
+  },
+  {
+    "question": "What is deep learning?",
+    "model_answer": "Deep learning is a subfield of machine learning based on artificial neural networks with multiple layers (deep neural networks). It uses many layers to progressively extract higher-level features from raw input. Key architectures include Convolutional Neural Networks (CNNs) for image processing, Recurrent Neural Networks (RNNs) for sequential data, Long Short-Term Memory (LSTM) networks, and Transformers for NLP tasks. Deep learning has achieved state-of-the-art results in computer vision, natural language processing, speech recognition, and game playing (AlphaGo).",
+    "student_answer": "Deep learning is machine learning with deep neural networks. It has many layers and can learn from large amounts of data. It is used in image and speech recognition.",
+    "score": 0.55
+  },
+  {
+    "question": "What is deep learning?",
+    "model_answer": "Deep learning is a subfield of machine learning based on artificial neural networks with multiple layers (deep neural networks). It uses many layers to progressively extract higher-level features from raw input. Key architectures include Convolutional Neural Networks (CNNs) for image processing, Recurrent Neural Networks (RNNs) for sequential data, Long Short-Term Memory (LSTM) networks, and Transformers for NLP tasks. Deep learning has achieved state-of-the-art results in computer vision, natural language processing, speech recognition, and game playing (AlphaGo).",
+    "student_answer": "Deep learning is a very advanced form of machine learning. It uses neural networks and is used by companies like Google and Facebook.",
+    "score": 0.22
+  },
+  {
+    "question": "What is Natural Language Processing (NLP)?",
+    "model_answer": "Natural Language Processing (NLP) is a branch of artificial intelligence that deals with the interaction between computers and humans using natural language. It enables computers to understand, interpret, and generate human language. Key tasks in NLP include tokenization, part-of-speech tagging, named entity recognition, sentiment analysis, machine translation, question answering, and text summarization. Techniques include rule-based methods, statistical models, and deep learning approaches like transformers (BERT, GPT). NLP is used in chatbots, virtual assistants, search engines, and spam detection.",
+    "student_answer": "Natural Language Processing is an AI field that enables computers to understand, interpret, and generate human language. It involves tasks like tokenization, POS tagging, named entity recognition, sentiment analysis, machine translation, and text summarization. NLP uses rule-based methods, statistical models, and transformer-based deep learning models like BERT and GPT. Applications include chatbots, virtual assistants, search engines, and spam filters.",
+    "score": 0.96
+  },
+  {
+    "question": "What is Natural Language Processing (NLP)?",
+    "model_answer": "Natural Language Processing (NLP) is a branch of artificial intelligence that deals with the interaction between computers and humans using natural language. It enables computers to understand, interpret, and generate human language. Key tasks in NLP include tokenization, part-of-speech tagging, named entity recognition, sentiment analysis, machine translation, question answering, and text summarization. Techniques include rule-based methods, statistical models, and deep learning approaches like transformers (BERT, GPT). NLP is used in chatbots, virtual assistants, search engines, and spam detection.",
+    "student_answer": "NLP is a field of AI that allows computers to process and understand human language. It performs tasks like sentiment analysis, machine translation, and text summarization. Deep learning models like BERT are used in NLP for many applications.",
+    "score": 0.72
+  },
+  {
+    "question": "What is Natural Language Processing (NLP)?",
+    "model_answer": "Natural Language Processing (NLP) is a branch of artificial intelligence that deals with the interaction between computers and humans using natural language. It enables computers to understand, interpret, and generate human language. Key tasks in NLP include tokenization, part-of-speech tagging, named entity recognition, sentiment analysis, machine translation, question answering, and text summarization. Techniques include rule-based methods, statistical models, and deep learning approaches like transformers (BERT, GPT). NLP is used in chatbots, virtual assistants, search engines, and spam detection.",
+    "student_answer": "NLP is about making computers understand human language. It is used in applications like Google Translate and chatbots. It involves text processing and analysis.",
+    "score": 0.48
+  },
+  {
+    "question": "What is Natural Language Processing (NLP)?",
+    "model_answer": "Natural Language Processing (NLP) is a branch of artificial intelligence that deals with the interaction between computers and humans using natural language. It enables computers to understand, interpret, and generate human language. Key tasks in NLP include tokenization, part-of-speech tagging, named entity recognition, sentiment analysis, machine translation, question answering, and text summarization. Techniques include rule-based methods, statistical models, and deep learning approaches like transformers (BERT, GPT). NLP is used in chatbots, virtual assistants, search engines, and spam detection.",
+    "student_answer": "NLP stands for Natural Language Processing. It is related to artificial intelligence and language. Computers use NLP to process text.",
+    "score": 0.22
+  },
+  {
+    "question": "What is TF-IDF?",
+    "model_answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a numerical statistic used to reflect the importance of a word in a document relative to a collection of documents. TF measures how frequently a term appears in a document (Term Frequency = count of term in doc / total terms in doc). IDF measures how rare a term is across all documents (IDF = log(total docs / docs containing term)). The TF-IDF score = TF × IDF. Words that appear frequently in a document but rarely across documents get high scores. It is widely used in information retrieval, text mining, and NLP feature extraction.",
+    "student_answer": "TF-IDF is Term Frequency-Inverse Document Frequency. TF measures how often a word appears in a document, and IDF measures how rare the word is across all documents. TF-IDF = TF * IDF. High scores go to words that are frequent in a document but rare overall. It is used in information retrieval, text mining, and NLP as a feature extraction technique.",
+    "score": 0.93
+  },
+  {
+    "question": "What is TF-IDF?",
+    "model_answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a numerical statistic used to reflect the importance of a word in a document relative to a collection of documents. TF measures how frequently a term appears in a document (Term Frequency = count of term in doc / total terms in doc). IDF measures how rare a term is across all documents (IDF = log(total docs / docs containing term)). The TF-IDF score = TF × IDF. Words that appear frequently in a document but rarely across documents get high scores. It is widely used in information retrieval, text mining, and NLP feature extraction.",
+    "student_answer": "TF-IDF measures the importance of words in a document relative to a corpus. TF is the frequency of a term in a document and IDF is the inverse of how common the term is across all documents. The product TF * IDF gives the importance score. It is used in text processing and information retrieval.",
+    "score": 0.80
+  },
+  {
+    "question": "What is TF-IDF?",
+    "model_answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a numerical statistic used to reflect the importance of a word in a document relative to a collection of documents. TF measures how frequently a term appears in a document (Term Frequency = count of term in doc / total terms in doc). IDF measures how rare a term is across all documents (IDF = log(total docs / docs containing term)). The TF-IDF score = TF × IDF. Words that appear frequently in a document but rarely across documents get high scores. It is widely used in information retrieval, text mining, and NLP feature extraction.",
+    "student_answer": "TF-IDF is a technique used in NLP to find important words in documents. TF means how often a word appears and IDF is about rarity. Common words like 'the' get low scores.",
+    "score": 0.55
+  },
+  {
+    "question": "What is TF-IDF?",
+    "model_answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a numerical statistic used to reflect the importance of a word in a document relative to a collection of documents. TF measures how frequently a term appears in a document (Term Frequency = count of term in doc / total terms in doc). IDF measures how rare a term is across all documents (IDF = log(total docs / docs containing term)). The TF-IDF score = TF × IDF. Words that appear frequently in a document but rarely across documents get high scores. It is widely used in information retrieval, text mining, and NLP feature extraction.",
+    "student_answer": "TF-IDF is a formula used in text analysis to score words. It uses frequency of terms in documents to determine importance.",
+    "score": 0.30
+  },
+  {
+    "question": "What is a binary search tree (BST)?",
+    "model_answer": "A binary search tree is a binary tree data structure where each node has at most two children, referred to as the left and right child. For any node, all values in its left subtree are less than the node's value, and all values in its right subtree are greater. This property allows for efficient searching, insertion, and deletion in O(log n) time for a balanced BST. In-order traversal of a BST gives elements in sorted order. BST degenerates to O(n) when unbalanced. Self-balancing variants include AVL trees and Red-Black trees.",
+    "student_answer": "A binary search tree is a binary tree where each node has at most two children. For every node, all left subtree values are smaller and all right subtree values are larger. This allows searching, insertion, and deletion in O(log n) time for balanced trees. In-order traversal produces sorted output. It becomes O(n) when unbalanced. AVL trees and Red-Black trees are self-balancing BST variants.",
+    "score": 0.97
+  },
+  {
+    "question": "What is a binary search tree (BST)?",
+    "model_answer": "A binary search tree is a binary tree data structure where each node has at most two children, referred to as the left and right child. For any node, all values in its left subtree are less than the node's value, and all values in its right subtree are greater. This property allows for efficient searching, insertion, and deletion in O(log n) time for a balanced BST. In-order traversal of a BST gives elements in sorted order. BST degenerates to O(n) when unbalanced. Self-balancing variants include AVL trees and Red-Black trees.",
+    "student_answer": "A BST is a binary tree where left children have smaller values and right children have larger values than the parent node. Searching takes O(log n) time in a balanced tree. In-order traversal gives sorted values. AVL and Red-Black trees are balanced variants.",
+    "score": 0.83
+  },
+  {
+    "question": "What is a binary search tree (BST)?",
+    "model_answer": "A binary search tree is a binary tree data structure where each node has at most two children, referred to as the left and right child. For any node, all values in its left subtree are less than the node's value, and all values in its right subtree are greater. This property allows for efficient searching, insertion, and deletion in O(log n) time for a balanced BST. In-order traversal of a BST gives elements in sorted order. BST degenerates to O(n) when unbalanced. Self-balancing variants include AVL trees and Red-Black trees.",
+    "student_answer": "A binary search tree is a tree where each node has two children. Left child is smaller and right child is greater. Searching is efficient in this structure.",
+    "score": 0.55
+  },
+  {
+    "question": "What is a binary search tree (BST)?",
+    "model_answer": "A binary search tree is a binary tree data structure where each node has at most two children, referred to as the left and right child. For any node, all values in its left subtree are less than the node's value, and all values in its right subtree are greater. This property allows for efficient searching, insertion, and deletion in O(log n) time for a balanced BST. In-order traversal of a BST gives elements in sorted order. BST degenerates to O(n) when unbalanced. Self-balancing variants include AVL trees and Red-Black trees.",
+    "student_answer": "A binary search tree is a data structure that stores values in a tree-like format. It has nodes and links between them. Searching can be done efficiently.",
+    "score": 0.30
+  },
+  {
+    "question": "What is a stack data structure?",
+    "model_answer": "A stack is a linear data structure that follows the Last In First Out (LIFO) principle, where the element inserted last is removed first. Primary operations are: Push (insert element at top), Pop (remove element from top), Peek/Top (view top element without removing), and isEmpty (check if stack is empty). All operations are O(1). Stacks are implemented using arrays or linked lists. Applications include: function call management (call stack), expression evaluation and conversion (infix to postfix), undo operations, browser history navigation, and balanced parentheses checking.",
+    "student_answer": "A stack is a linear data structure that follows LIFO (Last In First Out) principle. Main operations are push (insert), pop (remove), and peek (view top). All operations are O(1). It is implemented using arrays or linked lists. Applications include function call stack, expression evaluation, undo operations, and browser history.",
+    "score": 0.93
+  },
+  {
+    "question": "What is a stack data structure?",
+    "model_answer": "A stack is a linear data structure that follows the Last In First Out (LIFO) principle, where the element inserted last is removed first. Primary operations are: Push (insert element at top), Pop (remove element from top), Peek/Top (view top element without removing), and isEmpty (check if stack is empty). All operations are O(1). Stacks are implemented using arrays or linked lists. Applications include: function call management (call stack), expression evaluation and conversion (infix to postfix), undo operations, browser history navigation, and balanced parentheses checking.",
+    "student_answer": "A stack uses LIFO order - last element in is first out. Operations are push (add) and pop (remove). It is used for function calls, expression evaluation, and tracking undo operations.",
+    "score": 0.74
+  },
+  {
+    "question": "What is a stack data structure?",
+    "model_answer": "A stack is a linear data structure that follows the Last In First Out (LIFO) principle, where the element inserted last is removed first. Primary operations are: Push (insert element at top), Pop (remove element from top), Peek/Top (view top element without removing), and isEmpty (check if stack is empty). All operations are O(1). Stacks are implemented using arrays or linked lists. Applications include: function call management (call stack), expression evaluation and conversion (infix to postfix), undo operations, browser history navigation, and balanced parentheses checking.",
+    "student_answer": "A stack is a data structure that stores elements in LIFO order. You can push elements onto the stack and pop them off. The last inserted element is removed first.",
+    "score": 0.55
+  },
+  {
+    "question": "What is a stack data structure?",
+    "model_answer": "A stack is a linear data structure that follows the Last In First Out (LIFO) principle, where the element inserted last is removed first. Primary operations are: Push (insert element at top), Pop (remove element from top), Peek/Top (view top element without removing), and isEmpty (check if stack is empty). All operations are O(1). Stacks are implemented using arrays or linked lists. Applications include: function call management (call stack), expression evaluation and conversion (infix to postfix), undo operations, browser history navigation, and balanced parentheses checking.",
+    "student_answer": "A stack is a collection of elements. Elements are added and removed from the top. It follows a specific order.",
+    "score": 0.30
+  },
+  {
+    "question": "What is dynamic programming?",
+    "model_answer": "Dynamic programming (DP) is an algorithmic technique for solving problems by breaking them into overlapping subproblems and storing the results of subproblems to avoid redundant computations. It applies the principle of optimal substructure (optimal solution contains optimal solutions to subproblems) and overlapping subproblems. Two approaches: Memoization (top-down, recursion with caching) and Tabulation (bottom-up, iterative with table). Classic examples include Fibonacci sequence, Longest Common Subsequence, 0/1 Knapsack, Matrix Chain Multiplication, and Shortest Path problems. DP reduces exponential time to polynomial time.",
+    "student_answer": "Dynamic programming solves problems by breaking them into overlapping subproblems and storing results to avoid recomputation. It uses optimal substructure and overlapping subproblems properties. Approaches: Memoization (top-down recursion with cache) and Tabulation (bottom-up iteration). Examples: Fibonacci, Longest Common Subsequence, Knapsack, and shortest path. DP reduces exponential complexity to polynomial.",
+    "score": 0.96
+  },
+  {
+    "question": "What is dynamic programming?",
+    "model_answer": "Dynamic programming (DP) is an algorithmic technique for solving problems by breaking them into overlapping subproblems and storing the results of subproblems to avoid redundant computations. It applies the principle of optimal substructure (optimal solution contains optimal solutions to subproblems) and overlapping subproblems. Two approaches: Memoization (top-down, recursion with caching) and Tabulation (bottom-up, iterative with table). Classic examples include Fibonacci sequence, Longest Common Subsequence, 0/1 Knapsack, Matrix Chain Multiplication, and Shortest Path problems. DP reduces exponential time to polynomial time.",
+    "student_answer": "Dynamic programming divides a problem into smaller subproblems and stores results to avoid solving the same subproblem again. It uses memoization or tabulation approach. Famous examples are Fibonacci numbers and the Knapsack problem.",
+    "score": 0.72
+  },
+  {
+    "question": "What is dynamic programming?",
+    "model_answer": "Dynamic programming (DP) is an algorithmic technique for solving problems by breaking them into overlapping subproblems and storing the results of subproblems to avoid redundant computations. It applies the principle of optimal substructure (optimal solution contains optimal solutions to subproblems) and overlapping subproblems. Two approaches: Memoization (top-down, recursion with caching) and Tabulation (bottom-up, iterative with table). Classic examples include Fibonacci sequence, Longest Common Subsequence, 0/1 Knapsack, Matrix Chain Multiplication, and Shortest Path problems. DP reduces exponential time to polynomial time.",
+    "student_answer": "Dynamic programming is a technique that solves complex problems by breaking them down into subproblems. Results are stored so they don't need to be recalculated. It improves efficiency of algorithms.",
+    "score": 0.52
+  },
+  {
+    "question": "What is dynamic programming?",
+    "model_answer": "Dynamic programming (DP) is an algorithmic technique for solving problems by breaking them into overlapping subproblems and storing the results of subproblems to avoid redundant computations. It applies the principle of optimal substructure (optimal solution contains optimal solutions to subproblems) and overlapping subproblems. Two approaches: Memoization (top-down, recursion with caching) and Tabulation (bottom-up, iterative with table). Classic examples include Fibonacci sequence, Longest Common Subsequence, 0/1 Knapsack, Matrix Chain Multiplication, and Shortest Path problems. DP reduces exponential time to polynomial time.",
+    "student_answer": "Dynamic programming is an algorithm design technique. It is used when problems have repeated subproblems. It stores computed results for reuse.",
+    "score": 0.30
+  },
+  {
+    "question": "What is the TCP/IP model?",
+    "model_answer": "The TCP/IP model is a concise networking framework with four layers: Application Layer (HTTP, FTP, DNS, SMTP), Transport Layer (TCP, UDP), Internet Layer (IP, ICMP, ARP), and Network Access Layer (Ethernet, Wi-Fi). TCP (Transmission Control Protocol) is a connection-oriented, reliable protocol that ensures data delivery with error checking, flow control, and congestion control. IP (Internet Protocol) handles addressing and routing of packets across networks using IP addresses. The model is the foundation of the modern internet and defines how data is transmitted across interconnected networks.",
+    "student_answer": "The TCP/IP model has four layers: Application (HTTP, FTP, DNS), Transport (TCP, UDP), Internet (IP, ICMP), and Network Access. TCP is connection-oriented and reliable, providing error checking, flow control, and congestion control. IP handles addressing and packet routing across networks. This model is the foundation of the internet.",
+    "score": 0.94
+  },
+  {
+    "question": "What is the TCP/IP model?",
+    "model_answer": "The TCP/IP model is a concise networking framework with four layers: Application Layer (HTTP, FTP, DNS, SMTP), Transport Layer (TCP, UDP), Internet Layer (IP, ICMP, ARP), and Network Access Layer (Ethernet, Wi-Fi). TCP (Transmission Control Protocol) is a connection-oriented, reliable protocol that ensures data delivery with error checking, flow control, and congestion control. IP (Internet Protocol) handles addressing and routing of packets across networks using IP addresses. The model is the foundation of the modern internet and defines how data is transmitted across interconnected networks.",
+    "student_answer": "TCP/IP is a networking model with four layers: Application, Transport, Internet, and Network Access. TCP is reliable and connection-oriented. IP provides packet addressing and routing. This model is the basis of internet communication.",
+    "score": 0.80
+  },
+  {
+    "question": "What is the TCP/IP model?",
+    "model_answer": "The TCP/IP model is a concise networking framework with four layers: Application Layer (HTTP, FTP, DNS, SMTP), Transport Layer (TCP, UDP), Internet Layer (IP, ICMP, ARP), and Network Access Layer (Ethernet, Wi-Fi). TCP (Transmission Control Protocol) is a connection-oriented, reliable protocol that ensures data delivery with error checking, flow control, and congestion control. IP (Internet Protocol) handles addressing and routing of packets across networks using IP addresses. The model is the foundation of the modern internet and defines how data is transmitted across interconnected networks.",
+    "student_answer": "TCP/IP is a set of protocols for internet communication. It consists of multiple layers. TCP ensures reliable data transmission and IP routes data across the network.",
+    "score": 0.55
+  },
+  {
+    "question": "What is the TCP/IP model?",
+    "model_answer": "The TCP/IP model is a concise networking framework with four layers: Application Layer (HTTP, FTP, DNS, SMTP), Transport Layer (TCP, UDP), Internet Layer (IP, ICMP, ARP), and Network Access Layer (Ethernet, Wi-Fi). TCP (Transmission Control Protocol) is a connection-oriented, reliable protocol that ensures data delivery with error checking, flow control, and congestion control. IP (Internet Protocol) handles addressing and routing of packets across networks using IP addresses. The model is the foundation of the modern internet and defines how data is transmitted across interconnected networks.",
+    "student_answer": "TCP/IP is a protocol for networks. It is used on the internet for communication between computers.",
+    "score": 0.22
+  },
+  {
+    "question": "What is DNS?",
+    "model_answer": "DNS (Domain Name System) is a hierarchical, decentralized naming system for computers, services, and resources connected to the internet. It translates human-readable domain names (e.g., www.google.com) into machine-readable IP addresses (e.g., 142.250.190.100). The DNS resolution process involves: DNS resolver, Root nameservers, TLD nameservers, and Authoritative nameservers. Common DNS record types include A (IPv4 address), AAAA (IPv6), CNAME (canonical name), MX (mail exchange), and NS (nameserver). DNS uses UDP on port 53 by default.",
+    "student_answer": "DNS or Domain Name System translates human-readable domain names like www.google.com into IP addresses. The resolution involves a DNS resolver, root nameservers, TLD nameservers, and authoritative nameservers. Common record types include A for IPv4, AAAA for IPv6, CNAME, MX for mail, and NS. DNS uses UDP on port 53.",
+    "score": 0.95
+  },
+  {
+    "question": "What is DNS?",
+    "model_answer": "DNS (Domain Name System) is a hierarchical, decentralized naming system for computers, services, and resources connected to the internet. It translates human-readable domain names (e.g., www.google.com) into machine-readable IP addresses (e.g., 142.250.190.100). The DNS resolution process involves: DNS resolver, Root nameservers, TLD nameservers, and Authoritative nameservers. Common DNS record types include A (IPv4 address), AAAA (IPv6), CNAME (canonical name), MX (mail exchange), and NS (nameserver). DNS uses UDP on port 53 by default.",
+    "student_answer": "DNS stands for Domain Name System. It converts domain names to IP addresses so computers can find each other on the internet. It is a distributed system using nameservers. DNS uses UDP port 53.",
+    "score": 0.72
+  },
+  {
+    "question": "What is DNS?",
+    "model_answer": "DNS (Domain Name System) is a hierarchical, decentralized naming system for computers, services, and resources connected to the internet. It translates human-readable domain names (e.g., www.google.com) into machine-readable IP addresses (e.g., 142.250.190.100). The DNS resolution process involves: DNS resolver, Root nameservers, TLD nameservers, and Authoritative nameservers. Common DNS record types include A (IPv4 address), AAAA (IPv6), CNAME (canonical name), MX (mail exchange), and NS (nameserver). DNS uses UDP on port 53 by default.",
+    "student_answer": "DNS translates website names into IP addresses. Without DNS we would have to remember IP addresses to visit websites. It is a system of servers that handle these conversions.",
+    "score": 0.50
+  },
+  {
+    "question": "What is DNS?",
+    "model_answer": "DNS (Domain Name System) is a hierarchical, decentralized naming system for computers, services, and resources connected to the internet. It translates human-readable domain names (e.g., www.google.com) into machine-readable IP addresses (e.g., 142.250.190.100). The DNS resolution process involves: DNS resolver, Root nameservers, TLD nameservers, and Authoritative nameservers. Common DNS record types include A (IPv4 address), AAAA (IPv6), CNAME (canonical name), MX (mail exchange), and NS (nameserver). DNS uses UDP on port 53 by default.",
+    "student_answer": "DNS is a system used on the internet. It is related to network communication and website access.",
+    "score": 0.15
+  },
+  {
+    "question": "What is deadlock in operating systems?",
+    "model_answer": "Deadlock is a situation in an operating system where two or more processes are permanently blocked, each waiting for a resource held by another process. Four necessary conditions (Coffman conditions) for deadlock are: Mutual Exclusion (resources not shared), Hold and Wait (process holds resources while waiting), No Preemption (resources cannot be forcibly taken), and Circular Wait (circular chain of processes waiting). Prevention: eliminate one Coffman condition. Avoidance: Banker's algorithm. Detection: resource allocation graphs. Recovery: process termination or resource preemption.",
+    "student_answer": "Deadlock occurs when two or more processes block each other, each waiting for resources held by the other. The four necessary conditions are mutual exclusion, hold and wait, no preemption, and circular wait. Prevention eliminates a condition; avoidance uses the Banker's algorithm; detection uses resource allocation graphs; recovery involves terminating processes or preempting resources.",
+    "score": 0.96
+  },
+  {
+    "question": "What is deadlock in operating systems?",
+    "model_answer": "Deadlock is a situation in an operating system where two or more processes are permanently blocked, each waiting for a resource held by another process. Four necessary conditions (Coffman conditions) for deadlock are: Mutual Exclusion (resources not shared), Hold and Wait (process holds resources while waiting), No Preemption (resources cannot be forcibly taken), and Circular Wait (circular chain of processes waiting). Prevention: eliminate one Coffman condition. Avoidance: Banker's algorithm. Recovery: process termination or resource preemption.",
+    "student_answer": "Deadlock is when processes are stuck waiting for each other and none can proceed. It requires four conditions: mutual exclusion, hold and wait, no preemption, and circular wait. It can be prevented, avoided using the Banker's algorithm, or recovered from.",
+    "score": 0.82
+  },
+  {
+    "question": "What is deadlock in operating systems?",
+    "model_answer": "Deadlock is a situation in an operating system where two or more processes are permanently blocked, each waiting for a resource held by another process. Four necessary conditions (Coffman conditions) for deadlock are: Mutual Exclusion (resources not shared), Hold and Wait (process holds resources while waiting), No Preemption (resources cannot be forcibly taken), and Circular Wait (circular chain of processes waiting). Prevention: eliminate one Coffman condition. Avoidance: Banker's algorithm. Recovery: process termination or resource preemption.",
+    "student_answer": "Deadlock is a state where processes are blocked and cannot continue. Multiple processes wait for resources held by each other. The system gets stuck. Operating systems have mechanisms to handle deadlock.",
+    "score": 0.50
+  },
+  {
+    "question": "What is deadlock in operating systems?",
+    "model_answer": "Deadlock is a situation in an operating system where two or more processes are permanently blocked, each waiting for a resource held by another process. Four necessary conditions (Coffman conditions) for deadlock are: Mutual Exclusion (resources not shared), Hold and Wait (process holds resources while waiting), No Preemption (resources cannot be forcibly taken), and Circular Wait (circular chain of processes waiting). Prevention: eliminate one Coffman condition. Avoidance: Banker's algorithm. Recovery: process termination or resource preemption.",
+    "student_answer": "Deadlock is when a computer process cannot proceed because it is waiting. It is a problem in operating systems that needs to be avoided.",
+    "score": 0.25
+  },
+  {
+    "question": "What is virtual memory?",
+    "model_answer": "Virtual memory is a memory management technique that creates an illusion to programs that they have access to a large, contiguous memory space, even though physical memory (RAM) may be limited. It uses a combination of RAM and disk storage (swap space). Key concepts include: paging (dividing memory into fixed-size pages), page tables (mapping virtual to physical addresses), page faults (accessing a page not in RAM), and demand paging (loading pages only when needed). Benefits include process isolation, efficient use of memory, and the ability to run programs larger than available RAM.",
+    "student_answer": "Virtual memory creates an illusion of larger memory by using both RAM and disk storage. It uses paging to divide memory into fixed-size pages, page tables to map virtual to physical addresses, and handles page faults when a page is not in RAM. Demand paging loads pages only when needed. Benefits include process isolation and running programs larger than available RAM.",
+    "score": 0.95
+  },
+  {
+    "question": "What is virtual memory?",
+    "model_answer": "Virtual memory is a memory management technique that creates an illusion to programs that they have access to a large, contiguous memory space, even though physical memory (RAM) may be limited. It uses a combination of RAM and disk storage (swap space). Key concepts include: paging (dividing memory into fixed-size pages), page tables (mapping virtual to physical addresses), page faults (accessing a page not in RAM), and demand paging (loading pages only when needed). Benefits include process isolation, efficient use of memory, and the ability to run programs larger than available RAM.",
+    "student_answer": "Virtual memory uses disk space as an extension of RAM. Programs see a large address space that may exceed physical memory. It uses pages and page tables for address translation. Page faults occur when needed pages are not in memory.",
+    "score": 0.78
+  },
+  {
+    "question": "What is virtual memory?",
+    "model_answer": "Virtual memory is a memory management technique that creates an illusion to programs that they have access to a large, contiguous memory space, even though physical memory (RAM) may be limited. It uses a combination of RAM and disk storage (swap space). Key concepts include: paging (dividing memory into fixed-size pages), page tables (mapping virtual to physical addresses), page faults (accessing a page not in RAM), and demand paging (loading pages only when needed). Benefits include process isolation, efficient use of memory, and the ability to run programs larger than available RAM.",
+    "student_answer": "Virtual memory allows programs to use more memory than is physically available. It stores some memory on the hard disk. The OS manages memory using paging techniques.",
+    "score": 0.55
+  },
+  {
+    "question": "What is virtual memory?",
+    "model_answer": "Virtual memory is a memory management technique that creates an illusion to programs that they have access to a large, contiguous memory space, even though physical memory (RAM) may be limited. It uses a combination of RAM and disk storage (swap space). Key concepts include: paging (dividing memory into fixed-size pages), page tables (mapping virtual to physical addresses), page faults (accessing a page not in RAM), and demand paging (loading pages only when needed). Benefits include process isolation, efficient use of memory, and the ability to run programs larger than available RAM.",
+    "student_answer": "Virtual memory is a technique used in computers to manage memory. It allows the system to use more memory than available in RAM.",
+    "score": 0.28
+  },
+  {
+    "question": "What is database normalization?",
+    "model_answer": "Database normalization is the process of organizing a relational database schema to reduce data redundancy and improve data integrity. It involves decomposing tables into smaller tables and defining relationships. Normal forms: 1NF (eliminate repeating groups, atomic values), 2NF (1NF + no partial dependency on composite key), 3NF (2NF + no transitive dependency), BCNF (stronger 3NF). Benefits: reduced data redundancy, improved data consistency, better data integrity, and simplified maintenance. Denormalization may be used for performance optimization at the cost of redundancy.",
+    "student_answer": "Database normalization organizes a relational database to reduce redundancy and improve integrity. It decomposes tables using normal forms: 1NF removes repeating groups and ensures atomic values, 2NF removes partial dependencies, 3NF removes transitive dependencies, and BCNF is a stricter form. Benefits include reduced redundancy, consistent data, and better integrity.",
+    "score": 0.94
+  },
+  {
+    "question": "What is database normalization?",
+    "model_answer": "Database normalization is the process of organizing a relational database schema to reduce data redundancy and improve data integrity. It involves decomposing tables into smaller tables and defining relationships. Normal forms: 1NF (eliminate repeating groups, atomic values), 2NF (1NF + no partial dependency on composite key), 3NF (2NF + no transitive dependency), BCNF (stronger 3NF). Benefits: reduced data redundancy, improved data consistency, better data integrity, and simplified maintenance. Denormalization may be used for performance optimization at the cost of redundancy.",
+    "student_answer": "Normalization organizes a database to reduce redundancy and improve data integrity. It uses 1NF, 2NF, 3NF, and BCNF normal forms. Each form eliminates specific types of data anomalies and dependencies.",
+    "score": 0.76
+  },
+  {
+    "question": "What is database normalization?",
+    "model_answer": "Database normalization is the process of organizing a relational database schema to reduce data redundancy and improve data integrity. It involves decomposing tables into smaller tables and defining relationships. Normal forms: 1NF (eliminate repeating groups, atomic values), 2NF (1NF + no partial dependency on composite key), 3NF (2NF + no transitive dependency), BCNF (stronger 3NF). Benefits: reduced data redundancy, improved data consistency, better data integrity, and simplified maintenance. Denormalization may be used for performance optimization at the cost of redundancy.",
+    "student_answer": "Normalization is the process of organizing a database to reduce duplication of data. It involves splitting tables into smaller ones. Normal forms like 1NF and 2NF are used.",
+    "score": 0.55
+  },
+  {
+    "question": "What is database normalization?",
+    "model_answer": "Database normalization is the process of organizing a relational database schema to reduce data redundancy and improve data integrity. It involves decomposing tables into smaller tables and defining relationships. Normal forms: 1NF (eliminate repeating groups, atomic values), 2NF (1NF + no partial dependency on composite key), 3NF (2NF + no transitive dependency), BCNF (stronger 3NF). Benefits: reduced data redundancy, improved data consistency, better data integrity, and simplified maintenance. Denormalization may be used for performance optimization at the cost of redundancy.",
+    "student_answer": "Database normalization is a process used in database design. It helps in better organizing data in tables.",
+    "score": 0.22
+  },
+  {
+    "question": "What is SQL and what are its sublanguages?",
+    "model_answer": "SQL (Structured Query Language) is a standard programming language for managing and manipulating relational databases. SQL has four main sublanguages: DDL (Data Definition Language) - CREATE, ALTER, DROP, TRUNCATE for defining schema; DML (Data Manipulation Language) - SELECT, INSERT, UPDATE, DELETE for data operations; DCL (Data Control Language) - GRANT, REVOKE for access control; and TCL (Transaction Control Language) - COMMIT, ROLLBACK, SAVEPOINT for managing transactions. SQL is used in MySQL, PostgreSQL, Oracle, SQL Server, and SQLite databases.",
+    "student_answer": "SQL is Structured Query Language for managing relational databases. It has four sublanguages: DDL (CREATE, ALTER, DROP) for schema definition, DML (SELECT, INSERT, UPDATE, DELETE) for data manipulation, DCL (GRANT, REVOKE) for access control, and TCL (COMMIT, ROLLBACK) for transactions. SQL is used in MySQL, PostgreSQL, Oracle, and SQL Server.",
+    "score": 0.96
+  },
+  {
+    "question": "What is SQL and what are its sublanguages?",
+    "model_answer": "SQL (Structured Query Language) is a standard programming language for managing and manipulating relational databases. SQL has four main sublanguages: DDL (Data Definition Language) - CREATE, ALTER, DROP, TRUNCATE for defining schema; DML (Data Manipulation Language) - SELECT, INSERT, UPDATE, DELETE for data operations; DCL (Data Control Language) - GRANT, REVOKE for access control; and TCL (Transaction Control Language) - COMMIT, ROLLBACK, SAVEPOINT for managing transactions. SQL is used in MySQL, PostgreSQL, Oracle, SQL Server, and SQLite databases.",
+    "student_answer": "SQL is a language for managing relational databases. It includes DDL for creating tables, DML for inserting and querying data, DCL for permissions, and TCL for transactions. Commands like SELECT, INSERT, UPDATE, and DELETE are commonly used.",
+    "score": 0.80
+  },
+  {
+    "question": "What is SQL and what are its sublanguages?",
+    "model_answer": "SQL (Structured Query Language) is a standard programming language for managing and manipulating relational databases. SQL has four main sublanguages: DDL (Data Definition Language) - CREATE, ALTER, DROP, TRUNCATE for defining schema; DML (Data Manipulation Language) - SELECT, INSERT, UPDATE, DELETE for data operations; DCL (Data Control Language) - GRANT, REVOKE for access control; and TCL (Transaction Control Language) - COMMIT, ROLLBACK, SAVEPOINT for managing transactions.",
+    "student_answer": "SQL is used to manage relational databases. It has commands for creating tables and querying data. SELECT is used to retrieve data and INSERT to add records.",
+    "score": 0.48
+  },
+  {
+    "question": "What is SQL and what are its sublanguages?",
+    "model_answer": "SQL (Structured Query Language) is a standard programming language for managing and manipulating relational databases. SQL has four main sublanguages: DDL, DML, DCL, and TCL.",
+    "student_answer": "SQL is a database language. It is used in relational databases to store and retrieve data.",
+    "score": 0.28
+  },
+  {
+    "question": "State Newton's second law of motion.",
+    "model_answer": "Newton's second law of motion states that the net force acting on an object is equal to the product of its mass and acceleration. Mathematically: F = ma, where F is the net force (in Newtons), m is the mass (in kilograms), and a is the acceleration (in m/s²). The direction of acceleration is the same as the direction of the net force. The law implies that: greater force produces greater acceleration, greater mass requires greater force for the same acceleration, and force is a vector quantity. It is the quantitative definition of force.",
+    "student_answer": "Newton's second law states that the net force on an object equals its mass times acceleration: F = ma. F is in Newtons, m in kilograms, and a in m/s². Acceleration is in the same direction as the net force. Greater force causes greater acceleration, and greater mass requires more force for the same acceleration.",
+    "score": 0.93
+  },
+  {
+    "question": "State Newton's second law of motion.",
+    "model_answer": "Newton's second law of motion states that the net force acting on an object is equal to the product of its mass and acceleration. Mathematically: F = ma, where F is the net force (in Newtons), m is the mass (in kilograms), and a is the acceleration (in m/s²). The direction of acceleration is the same as the direction of the net force. The law implies that: greater force produces greater acceleration, greater mass requires greater force for the same acceleration, and force is a vector quantity.",
+    "student_answer": "Newton's second law says force equals mass multiplied by acceleration, F = ma. The acceleration is in the direction of the applied force. More mass needs more force to achieve the same acceleration.",
+    "score": 0.78
+  },
+  {
+    "question": "State Newton's second law of motion.",
+    "model_answer": "Newton's second law of motion states that the net force acting on an object is equal to the product of its mass and acceleration. Mathematically: F = ma.",
+    "student_answer": "Newton's second law states that force is related to mass and acceleration. F equals m times a. A heavier object needs more force to accelerate.",
+    "score": 0.62
+  },
+  {
+    "question": "State Newton's second law of motion.",
+    "model_answer": "Newton's second law of motion states that the net force acting on an object is equal to the product of its mass and acceleration. Mathematically: F = ma.",
+    "student_answer": "Newton's second law is about force. It relates force to motion. The heavier the object the harder it is to move.",
+    "score": 0.30
+  },
+  {
+    "question": "State Newton's second law of motion.",
+    "model_answer": "Newton's second law of motion states that the net force acting on an object is equal to the product of its mass and acceleration. Mathematically: F = ma.",
+    "student_answer": "Newton gave three laws of motion. The second law is one of them. It is used in physics problems.",
+    "score": 0.08
+  },
+  {
+    "question": "What is kinetic energy and what is its formula?",
+    "model_answer": "Kinetic energy is the energy that an object possesses due to its motion. Any moving object with mass has kinetic energy. The formula is: KE = (1/2)mv², where m is the mass of the object (in kg) and v is the velocity (in m/s). Kinetic energy is measured in Joules (J). Key properties: it is always positive, it depends on the square of velocity (doubling velocity quadruples KE), and it is a scalar quantity. The work-energy theorem states that net work done on an object equals its change in kinetic energy.",
+    "student_answer": "Kinetic energy is the energy of a moving object. Its formula is KE = (1/2)mv² where m is mass in kg and v is velocity in m/s. KE is measured in Joules. It is always positive and depends on the square of velocity, so doubling velocity quadruples kinetic energy. The work-energy theorem says net work equals change in kinetic energy.",
+    "score": 0.96
+  },
+  {
+    "question": "What is kinetic energy and what is its formula?",
+    "model_answer": "Kinetic energy is the energy that an object possesses due to its motion. The formula is: KE = (1/2)mv², where m is mass (kg) and v is velocity (m/s). Kinetic energy is measured in Joules.",
+    "student_answer": "Kinetic energy is the energy of motion. The formula is KE = half times mass times velocity squared. It increases with speed and mass. Faster objects have more kinetic energy.",
+    "score": 0.78
+  },
+  {
+    "question": "What is kinetic energy and what is its formula?",
+    "model_answer": "Kinetic energy is the energy that an object possesses due to its motion. The formula is: KE = (1/2)mv².",
+    "student_answer": "Kinetic energy is energy due to motion. The formula involves mass and velocity. It is measured in Joules.",
+    "score": 0.55
+  },
+  {
+    "question": "What is kinetic energy and what is its formula?",
+    "model_answer": "Kinetic energy is the energy that an object possesses due to its motion. The formula is: KE = (1/2)mv².",
+    "student_answer": "Kinetic energy is a type of energy related to moving objects. Every moving object has it.",
+    "score": 0.28
+  },
+  {
+    "question": "What is photosynthesis?",
+    "model_answer": "Photosynthesis is the biological process by which green plants, algae, and some bacteria convert light energy (usually from sunlight) into chemical energy stored as glucose. The overall equation is: 6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂. It occurs in the chloroplasts. Two stages: Light-dependent reactions (in thylakoid membranes, produce ATP and NADPH, release O₂) and Light-independent reactions / Calvin cycle (in stroma, use ATP and NADPH to convert CO₂ into glucose). Chlorophyll is the primary pigment that absorbs light.",
+    "student_answer": "Photosynthesis is the process where plants convert light energy into chemical energy (glucose) using carbon dioxide and water. The equation is 6CO2 + 6H2O + light -> C6H12O6 + 6O2. It occurs in chloroplasts. Two stages: light-dependent reactions in thylakoid membranes produce ATP and NADPH and release oxygen, and the Calvin cycle in the stroma uses these to produce glucose.",
+    "score": 0.95
+  },
+  {
+    "question": "What is photosynthesis?",
+    "model_answer": "Photosynthesis is the biological process where plants convert light energy into glucose using CO₂ and water. Equation: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂. It occurs in chloroplasts.",
+    "student_answer": "Photosynthesis is how plants make food using sunlight. Plants take in carbon dioxide and water and produce glucose and oxygen. The process happens in the chloroplasts using chlorophyll.",
+    "score": 0.78
+  },
+  {
+    "question": "What is photosynthesis?",
+    "model_answer": "Photosynthesis is the process where plants use sunlight, water, and carbon dioxide to produce glucose and oxygen.",
+    "student_answer": "Photosynthesis is how plants make their food. They use sunlight and water. Plants produce oxygen as a byproduct.",
+    "score": 0.60
+  },
+  {
+    "question": "What is photosynthesis?",
+    "model_answer": "Photosynthesis is the process where plants use sunlight, water, and carbon dioxide to produce glucose and oxygen.",
+    "student_answer": "Photosynthesis is a process done by plants. It involves light and produces energy for the plant.",
+    "score": 0.35
+  },
+  {
+    "question": "What is photosynthesis?",
+    "model_answer": "Photosynthesis is the process where plants use sunlight, water, and carbon dioxide to produce glucose and oxygen.",
+    "student_answer": "Photosynthesis is something plants do. It is a biological process.",
+    "score": 0.10
+  },
+  {
+    "question": "What is DNA and what is its structure?",
+    "model_answer": "DNA (Deoxyribonucleic Acid) is the molecule that carries genetic information in all living organisms and many viruses. It is a double-stranded helix structure composed of nucleotides. Each nucleotide consists of a deoxyribose sugar, a phosphate group, and one of four nitrogenous bases: Adenine (A), Thymine (T), Guanine (G), and Cytosine (C). Base pairing rules: A pairs with T (2 hydrogen bonds) and G pairs with C (3 hydrogen bonds). The two strands run antiparallel. DNA stores genetic instructions for the development, functioning, growth, and reproduction of organisms.",
+    "student_answer": "DNA stands for Deoxyribonucleic Acid. It is a double-stranded helix made of nucleotides. Each nucleotide has a deoxyribose sugar, phosphate group, and a nitrogenous base (A, T, G, or C). A pairs with T and G pairs with C via hydrogen bonds. The two strands are antiparallel. DNA carries genetic information for development, functioning, and reproduction.",
+    "score": 0.96
+  },
+  {
+    "question": "What is DNA and what is its structure?",
+    "model_answer": "DNA is a double-stranded helix molecule that carries genetic information. It is made of nucleotides containing deoxyribose sugar, phosphate, and bases A, T, G, C. A pairs with T and G pairs with C.",
+    "student_answer": "DNA is a double helix that carries genetic information. It is made of four bases: A, T, G, and C. A bonds with T and G bonds with C. The molecule is found in the nucleus of cells.",
+    "score": 0.80
+  },
+  {
+    "question": "What is DNA and what is its structure?",
+    "model_answer": "DNA is a double-stranded helix that carries genetic information, made of nucleotides with bases A, T, G, C.",
+    "student_answer": "DNA is a molecule found in cells that carries genetic information. It has a double helix shape. It contains genetic code for all living things.",
+    "score": 0.60
+  },
+  {
+    "question": "What is DNA and what is its structure?",
+    "model_answer": "DNA is a double-stranded helix that carries genetic information.",
+    "student_answer": "DNA is the genetic material of living organisms. It is found in the nucleus.",
+    "score": 0.40
+  },
+  {
+    "question": "What is inflation?",
+    "model_answer": "Inflation is the rate at which the general level of prices for goods and services rises over time, causing a decrease in purchasing power of money. It is measured by the Consumer Price Index (CPI) or Producer Price Index (PPI). Causes include: demand-pull inflation (excess demand), cost-push inflation (rising production costs), and built-in inflation (wage-price spiral). Effects: erodes savings, reduces purchasing power, creates uncertainty, but mild inflation can stimulate economic growth. Central banks use monetary policy (interest rates) to control inflation. A common target is 2% annual inflation.",
+    "student_answer": "Inflation is the rise in general price levels over time, reducing the purchasing power of money. It is measured using CPI or PPI. Causes include demand-pull (excess demand), cost-push (rising costs), and built-in inflation. Effects include reduced purchasing power and eroded savings. Central banks control inflation through interest rate adjustments targeting around 2% annually.",
+    "score": 0.94
+  },
+  {
+    "question": "What is inflation?",
+    "model_answer": "Inflation is the rate at which the general level of prices rises, reducing purchasing power. Measured by CPI. Caused by excess demand, rising costs, or monetary expansion.",
+    "student_answer": "Inflation means prices are rising over time. When inflation is high, people can buy less with the same money. It is measured by the Consumer Price Index. Central banks try to control it.",
+    "score": 0.72
+  },
+  {
+    "question": "What is inflation?",
+    "model_answer": "Inflation is the general rise in price levels, reducing money's purchasing power.",
+    "student_answer": "Inflation is when prices go up. It means things become more expensive over time. The economy is affected by inflation.",
+    "score": 0.52
+  },
+  {
+    "question": "What is inflation?",
+    "model_answer": "Inflation is the general rise in price levels, reducing money's purchasing power.",
+    "student_answer": "Inflation is an economic term related to prices and money.",
+    "score": 0.18
+  },
+  {
+    "question": "What is GDP?",
+    "model_answer": "Gross Domestic Product (GDP) is the total monetary or market value of all finished goods and services produced within a country's borders in a specific time period, typically one year. It is the most comprehensive measure of a nation's economic output. Three methods: Expenditure method (GDP = C + I + G + NX), Income method (sum of all incomes), and Production method (sum of value added). Types: Nominal GDP (current prices), Real GDP (adjusted for inflation), GDP per capita (per person). GDP growth indicates economic expansion; negative GDP growth indicates recession.",
+    "student_answer": "GDP stands for Gross Domestic Product. It is the total value of all goods and services produced in a country in a year. It is calculated using the expenditure method: GDP = C + I + G + NX. Nominal GDP uses current prices while real GDP is adjusted for inflation. GDP per capita measures economic output per person. GDP growth indicates economic expansion.",
+    "score": 0.93
+  },
+  {
+    "question": "What is GDP?",
+    "model_answer": "GDP is the total market value of all goods and services produced in a country in a year. It is the main measure of economic output.",
+    "student_answer": "GDP or Gross Domestic Product measures a country's total economic output. It adds up all goods and services produced. It is used to compare economies and measure economic growth.",
+    "score": 0.75
+  },
+  {
+    "question": "What is GDP?",
+    "model_answer": "GDP is the total market value of all goods and services produced in a country per year.",
+    "student_answer": "GDP measures the economic size of a country. It shows how much a country produces. Higher GDP means stronger economy.",
+    "score": 0.52
+  },
+  {
+    "question": "What is GDP?",
+    "model_answer": "GDP is the total market value of all goods and services produced in a country per year.",
+    "student_answer": "GDP is an economic indicator used by economists and governments to measure the economy.",
+    "score": 0.22
+  },
+  {
+    "question": "What is the Pythagorean theorem?",
+    "model_answer": "The Pythagorean theorem states that in a right-angled triangle, the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the other two sides. Mathematically: a² + b² = c², where c is the hypotenuse and a and b are the other two sides (legs). It is used to find the length of any side when two sides are known. Applications include: distance calculation, navigation, architecture, trigonometry, and the distance formula in coordinate geometry: d = √((x₂-x₁)² + (y₂-y₁)²).",
+    "student_answer": "The Pythagorean theorem states that in a right-angled triangle, the square of the hypotenuse equals the sum of squares of the other two sides: a² + b² = c². c is the hypotenuse. It is used to find missing sides and has applications in distance calculation, navigation, architecture, and the coordinate geometry distance formula.",
+    "score": 0.95
+  },
+  {
+    "question": "What is the Pythagorean theorem?",
+    "model_answer": "The Pythagorean theorem states: a² + b² = c² in a right triangle, where c is the hypotenuse.",
+    "student_answer": "The Pythagorean theorem is about right triangles. The sum of squares of the two shorter sides equals the square of the longest side. It is written as a squared plus b squared equals c squared.",
+    "score": 0.80
+  },
+  {
+    "question": "What is the Pythagorean theorem?",
+    "model_answer": "The Pythagorean theorem states: a² + b² = c² in a right triangle, where c is the hypotenuse.",
+    "student_answer": "The Pythagorean theorem is a rule in geometry about triangles. It involves squares of the sides. It is useful for finding the length of a side.",
+    "score": 0.48
+  },
+  {
+    "question": "What is the Pythagorean theorem?",
+    "model_answer": "The Pythagorean theorem states: a² + b² = c² in a right triangle.",
+    "student_answer": "The Pythagorean theorem is a famous theorem in mathematics by Pythagoras.",
+    "score": 0.15
+  },
+  {
+    "question": "What is covalent bonding?",
+    "model_answer": "Covalent bonding is a type of chemical bond where two atoms share one or more pairs of electrons to achieve a stable electron configuration (usually a full outer shell, following the octet rule). It typically occurs between nonmetal atoms. Types: single bond (1 pair), double bond (2 pairs), triple bond (3 pairs). Polar covalent bonds form when electrons are unequally shared due to electronegativity differences. Nonpolar covalent bonds form when electrons are equally shared. Examples: H₂O (water), CO₂, CH₄ (methane), N₂. Covalent compounds generally have lower melting points than ionic compounds.",
+    "student_answer": "Covalent bonding occurs when two atoms share electron pairs to achieve stable configurations. It typically occurs between nonmetals. Single bonds share one pair, double bonds share two, and triple bonds share three pairs. Polar covalent bonds have unequal sharing due to electronegativity differences. Examples include water H2O, CO2, and methane CH4.",
+    "score": 0.93
+  },
+  {
+    "question": "What is covalent bonding?",
+    "model_answer": "Covalent bonding is sharing of electron pairs between atoms to achieve stable configuration. Types: single, double, triple bonds.",
+    "student_answer": "Covalent bonds form when atoms share electrons. This happens between nonmetal atoms. Sharing electrons helps both atoms become stable by having full outer shells.",
+    "score": 0.75
+  },
+  {
+    "question": "What is covalent bonding?",
+    "model_answer": "Covalent bonding is sharing of electron pairs between atoms to form a stable molecule.",
+    "student_answer": "Covalent bonding is a type of chemical bond. It involves sharing of electrons between atoms. Water and methane have covalent bonds.",
+    "score": 0.55
+  },
+  {
+    "question": "What is covalent bonding?",
+    "model_answer": "Covalent bonding is sharing of electron pairs between atoms.",
+    "student_answer": "Covalent bonding is a bond between atoms. It is used in chemistry to describe how molecules form.",
+    "score": 0.28
+  },
+  {
+    "question": "What is oxidation in chemistry?",
+    "model_answer": "Oxidation is a chemical process in which a substance loses electrons, resulting in an increase in its oxidation state. In the context of redox reactions, oxidation always occurs alongside reduction (the gain of electrons). Mnemonic: OIL RIG - Oxidation Is Loss, Reduction Is Gain. Originally, oxidation referred to the combination with oxygen (e.g., rusting of iron: 4Fe + 3O₂ → 2Fe₂O₃). Oxidizing agents accept electrons and are themselves reduced. Examples: burning of magnesium (Mg → Mg²⁺ + 2e⁻), corrosion, and combustion reactions.",
+    "student_answer": "Oxidation is the loss of electrons from a substance, causing an increase in oxidation state. It always occurs with reduction in redox reactions. OIL RIG: Oxidation Is Loss, Reduction Is Gain. Examples include rusting of iron and combustion. Oxidizing agents accept electrons and get reduced themselves.",
+    "score": 0.94
+  },
+  {
+    "question": "What is oxidation in chemistry?",
+    "model_answer": "Oxidation is the loss of electrons, increasing the oxidation state. It occurs alongside reduction in redox reactions.",
+    "student_answer": "Oxidation is when a substance loses electrons. It increases the oxidation number. Rusting is an example of oxidation of iron. It is the opposite of reduction.",
+    "score": 0.78
+  },
+  {
+    "question": "What is oxidation in chemistry?",
+    "model_answer": "Oxidation is the loss of electrons from a substance.",
+    "student_answer": "Oxidation happens when something reacts with oxygen. For example, iron rusts when oxidized. It involves a chemical change.",
+    "score": 0.50
+  },
+  {
+    "question": "What is oxidation in chemistry?",
+    "model_answer": "Oxidation is the loss of electrons from a substance.",
+    "student_answer": "Oxidation is a chemistry reaction. It changes the properties of a material.",
+    "score": 0.20
+  },
+  {
+    "question": "What is object-oriented programming?",
+    "model_answer": "Object-Oriented Programming (OOP) is a programming paradigm based on the concept of objects, which combine data (attributes/fields) and behavior (methods/functions). The four main principles are: Encapsulation (bundling data and methods within objects, hiding implementation details), Inheritance (allowing a class to derive properties and behavior from a parent class), Polymorphism (same interface for different data types; method overloading and overriding), and Abstraction (hiding complex implementation, showing only essential features). OOP languages include Java, C++, Python, and C#. Advantages: code reusability, modularity, easier maintenance, and scalability.",
+    "student_answer": "OOP is a programming paradigm based on objects that contain data and behavior. The four main principles are encapsulation (hiding data inside objects), inheritance (child classes inherit from parent classes), polymorphism (same interface for different types), and abstraction (hiding implementation details). Java, C++, Python, and C# are OOP languages. Benefits include code reuse, modularity, and maintainability.",
+    "score": 0.95
+  },
+  {
+    "question": "What is object-oriented programming?",
+    "model_answer": "OOP is based on objects combining data and methods. Key principles: encapsulation, inheritance, polymorphism, abstraction.",
+    "student_answer": "Object-oriented programming organizes code into objects. Objects have properties and methods. The main concepts are encapsulation, inheritance, and polymorphism. Java and C++ are OOP languages.",
+    "score": 0.78
+  },
+  {
+    "question": "What is object-oriented programming?",
+    "model_answer": "OOP organizes programs using objects with data and methods. Key principles: encapsulation, inheritance, polymorphism, abstraction.",
+    "student_answer": "OOP is a way of writing programs using objects. Objects have data and functions. Inheritance allows code reuse. Python is an OOP language.",
+    "score": 0.58
+  },
+  {
+    "question": "What is object-oriented programming?",
+    "model_answer": "OOP organizes programs using objects with data and methods.",
+    "student_answer": "OOP is a programming technique. It uses objects and classes to organize code.",
+    "score": 0.32
+  },
+  {
+    "question": "What is the OSI model?",
+    "model_answer": "The OSI (Open Systems Interconnection) model is a conceptual framework with 7 layers that standardizes network communication functions: Physical (Layer 1, bits, hardware), Data Link (Layer 2, frames, MAC addresses, error detection), Network (Layer 3, packets, IP routing), Transport (Layer 4, segments, TCP/UDP, end-to-end delivery), Session (Layer 5, session management), Presentation (Layer 6, data format, encryption, compression), Application (Layer 7, HTTP, FTP, user interface). Mnemonic: Please Do Not Throw Sausage Pizza Away. Each layer communicates with the layers above and below it.",
+    "student_answer": "The OSI model has 7 layers: Physical (bits), Data Link (frames, MAC), Network (packets, IP), Transport (TCP/UDP), Session, Presentation (encryption, formatting), and Application (HTTP, FTP). Mnemonic: Please Do Not Throw Sausage Pizza Away. Each layer provides services to the layer above and uses services from the layer below.",
+    "score": 0.96
+  },
+  {
+    "question": "What is the OSI model?",
+    "model_answer": "OSI model has 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application. Used to standardize network communication.",
+    "student_answer": "The OSI model has seven layers that describe how network communication works. From bottom to top: Physical, Data Link, Network, Transport, Session, Presentation, and Application layers. It is a standard framework for networking.",
+    "score": 0.82
+  },
+  {
+    "question": "What is the OSI model?",
+    "model_answer": "OSI model has 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application.",
+    "student_answer": "The OSI model is a network model with several layers. It explains how data is transmitted. The layers include physical and application layers.",
+    "score": 0.50
+  },
+  {
+    "question": "What is the OSI model?",
+    "model_answer": "OSI model has 7 layers for network communication.",
+    "student_answer": "The OSI model is a networking standard. It is used to describe how networks work.",
+    "score": 0.22
+  },
+  {
+    "question": "What is process scheduling in operating systems?",
+    "model_answer": "Process scheduling is the OS mechanism that determines which process runs on the CPU at any given time. The scheduler manages the process queue to maximize CPU utilization and throughput. Scheduling algorithms include: FCFS (First Come First Serve - simple, no preemption), SJF (Shortest Job First - minimizes average wait time), SRTF (Shortest Remaining Time First - preemptive SJF), Round Robin (time quantum, preemptive, fair), Priority Scheduling, and Multilevel Queue. Key metrics: CPU utilization, throughput, turnaround time, waiting time, and response time. The process scheduler uses the ready queue to dispatch processes.",
+    "student_answer": "Process scheduling determines which process gets CPU time. Algorithms include FCFS, SJF (shortest job first), Round Robin (time quantum based), and priority scheduling. SRTF is the preemptive version of SJF. Key metrics are CPU utilization, throughput, turnaround time, and waiting time. The scheduler uses the ready queue to manage processes.",
+    "score": 0.92
+  },
+  {
+    "question": "What is process scheduling in operating systems?",
+    "model_answer": "Process scheduling selects which process uses the CPU. Common algorithms: FCFS, SJF, Round Robin, Priority Scheduling.",
+    "student_answer": "Process scheduling decides which process runs on the CPU at a given time. Common algorithms include Round Robin, FCFS, and SJF. It aims to maximize CPU utilization and fairness.",
+    "score": 0.75
+  },
+  {
+    "question": "What is process scheduling?",
+    "model_answer": "Process scheduling determines CPU allocation to processes using algorithms like FCFS, SJF, and Round Robin.",
+    "student_answer": "Process scheduling is how the OS manages multiple processes. It decides which process runs next on the processor.",
+    "score": 0.52
+  },
+  {
+    "question": "What is process scheduling?",
+    "model_answer": "Process scheduling allocates CPU to processes.",
+    "student_answer": "Process scheduling is an operating system concept related to running programs.",
+    "score": 0.20
+  },
+  {
+    "question": "What is the concept of recursion?",
+    "model_answer": "Recursion is a programming technique where a function calls itself directly or indirectly to solve a problem by breaking it into smaller instances of the same problem. Every recursive function must have: a base case (stopping condition to prevent infinite recursion) and a recursive case (the function calling itself with a simpler input). Each recursive call is added to the call stack. Examples: factorial (n! = n × (n-1)!), Fibonacci, tree traversal, binary search, merge sort, and Tower of Hanoi. Tail recursion can be optimized by compilers. Recursion can be replaced with iteration using a stack.",
+    "student_answer": "Recursion is when a function calls itself to solve a problem. It needs a base case to stop and a recursive case. Examples include factorial calculation, Fibonacci series, and tree traversal. Each call adds to the call stack. Tail recursion can be optimized. Recursion can be replaced with loops and a stack.",
+    "score": 0.93
+  },
+  {
+    "question": "What is the concept of recursion?",
+    "model_answer": "Recursion is a function calling itself with smaller inputs until a base case is reached. Examples: factorial, Fibonacci, tree traversal.",
+    "student_answer": "Recursion is when a function calls itself repeatedly. It must have a base case to stop. It is useful for problems that can be broken into smaller similar subproblems.",
+    "score": 0.75
+  },
+  {
+    "question": "What is recursion?",
+    "model_answer": "Recursion is when a function calls itself with a base case to prevent infinite loops.",
+    "student_answer": "Recursion means a function that calls itself. It is used in programming for repetitive tasks. A stopping condition is needed.",
+    "score": 0.60
+  },
+  {
+    "question": "What is recursion?",
+    "model_answer": "Recursion is when a function calls itself.",
+    "student_answer": "Recursion is a programming concept related to functions calling themselves over and over.",
+    "score": 0.38
+  },
+  {
+    "question": "What is recursion?",
+    "model_answer": "Recursion is when a function calls itself.",
+    "student_answer": "Recursion is a difficult topic in computer science related to loops.",
+    "score": 0.12
+  },
+  {
+    "question": "What is the difference between RAM and ROM?",
+    "model_answer": "RAM (Random Access Memory) is volatile memory that temporarily stores data and programs currently in use by the CPU. Data is lost when power is off. It is read-write memory and fast. ROM (Read-Only Memory) is non-volatile memory that permanently stores firmware and BIOS. Data persists without power. It is primarily read-only and slower. Types of RAM: SRAM (cache), DRAM (main memory). Types of ROM: PROM, EPROM, EEPROM, Flash memory. RAM capacity determines how many programs run simultaneously; ROM stores boot instructions and firmware permanently.",
+    "student_answer": "RAM is volatile read-write memory that stores current programs and data. Data is lost when power is off. ROM is non-volatile read-only memory storing firmware and BIOS permanently. RAM includes SRAM (cache) and DRAM (main memory). ROM includes PROM, EPROM, EEPROM, and flash memory. RAM affects multitasking; ROM stores boot instructions.",
+    "score": 0.95
+  },
+  {
+    "question": "What is the difference between RAM and ROM?",
+    "model_answer": "RAM is volatile read-write temporary storage. ROM is non-volatile read-only permanent storage.",
+    "student_answer": "RAM is temporary memory used while the computer is running. It loses data when powered off. ROM is permanent memory that stores startup instructions and cannot be easily changed.",
+    "score": 0.80
+  },
+  {
+    "question": "What is the difference between RAM and ROM?",
+    "model_answer": "RAM is volatile temporary memory; ROM is non-volatile permanent memory.",
+    "student_answer": "RAM stores temporary data and ROM stores permanent data. RAM is faster and ROM is used for storing the operating system.",
+    "score": 0.58
+  },
+  {
+    "question": "What is the difference between RAM and ROM?",
+    "model_answer": "RAM is volatile; ROM is non-volatile.",
+    "student_answer": "RAM and ROM are both types of computer memory. They are used in different ways by the computer.",
+    "score": 0.22
+  },
+  {
+    "question": "What is entropy in thermodynamics?",
+    "model_answer": "Entropy is a thermodynamic property that measures the degree of disorder or randomness in a system. The second law of thermodynamics states that the total entropy of an isolated system always increases over time (never decreases). Mathematically, ΔS = Q/T, where Q is heat added and T is temperature. Higher entropy means greater disorder. A perfectly ordered crystal at absolute zero has zero entropy (third law). Entropy explains why heat flows from hot to cold, why processes are irreversible, and why useful energy degrades to waste heat. It is measured in Joules per Kelvin (J/K).",
+    "student_answer": "Entropy measures the degree of disorder or randomness in a thermodynamic system. The second law states entropy of an isolated system always increases. Formula: ΔS = Q/T. Higher entropy means more disorder. Entropy explains why heat flows from hot to cold and why processes are irreversible. A perfect crystal at 0K has zero entropy (third law). Unit is J/K.",
+    "score": 0.96
+  },
+  {
+    "question": "What is entropy in thermodynamics?",
+    "model_answer": "Entropy measures disorder in a system. It always increases in isolated systems (second law of thermodynamics).",
+    "student_answer": "Entropy is a measure of disorder in a system. According to the second law of thermodynamics, entropy always increases. Systems naturally move toward disorder.",
+    "score": 0.78
+  },
+  {
+    "question": "What is entropy?",
+    "model_answer": "Entropy is a measure of disorder or randomness in a system, always increasing in isolated systems.",
+    "student_answer": "Entropy is the measure of randomness in a system. Thermodynamics studies entropy as related to energy and disorder.",
+    "score": 0.58
+  },
+  {
+    "question": "What is entropy?",
+    "model_answer": "Entropy measures disorder in a system.",
+    "student_answer": "Entropy is a physics concept related to heat and disorder in nature.",
+    "score": 0.28
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "model_answer": "Unsupervised learning is a type of machine learning where the algorithm learns patterns from unlabeled data without explicit guidance. Unlike supervised learning, there are no predefined correct answers. Common techniques include: Clustering (grouping similar data points - K-Means, DBSCAN, hierarchical clustering), Dimensionality Reduction (PCA, t-SNE, autoencoders - reducing feature space), Association Rule Mining (finding relationships - Apriori algorithm), and Anomaly Detection. Applications: customer segmentation, recommendation systems, gene expression analysis, image compression, and topic modeling. The algorithm discovers hidden structure in data.",
+    "student_answer": "Unsupervised learning trains on unlabeled data to discover hidden patterns without predefined correct answers. Techniques include clustering (K-Means, DBSCAN), dimensionality reduction (PCA, t-SNE), and association rule mining (Apriori). Applications include customer segmentation, recommendation systems, and anomaly detection. The algorithm finds structure in data independently.",
+    "score": 0.94
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "model_answer": "Unsupervised learning discovers patterns in unlabeled data using clustering and dimensionality reduction.",
+    "student_answer": "Unsupervised learning works on data without labels. The algorithm finds groups and patterns by itself. Clustering is a common unsupervised technique. K-Means is an example algorithm.",
+    "score": 0.75
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "model_answer": "Unsupervised learning finds patterns in unlabeled data without predefined outputs.",
+    "student_answer": "Unsupervised learning uses data that has no labels. The computer tries to find patterns on its own. It is used for grouping similar data.",
+    "score": 0.55
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "model_answer": "Unsupervised learning finds patterns in unlabeled data.",
+    "student_answer": "Unsupervised learning is machine learning without labels. The model learns from the data itself.",
+    "score": 0.35
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "model_answer": "Unsupervised learning finds patterns in unlabeled data.",
+    "student_answer": "Unsupervised means no supervision. The machine learns alone from data.",
+    "score": 0.15
+  },
+  {
+    "question": "Explain the concept of sorting algorithms and compare bubble sort and merge sort.",
+    "model_answer": "Sorting algorithms arrange elements in a specific order (ascending/descending). Bubble Sort is a simple comparison-based algorithm that repeatedly swaps adjacent elements if they are in wrong order. Time complexity: O(n²) average and worst case, O(n) best case (optimized). Space: O(1). Merge Sort uses divide and conquer: divides array into halves, recursively sorts each half, then merges them. Time complexity: O(n log n) in all cases. Space: O(n). Comparison: Merge sort is significantly faster for large datasets, but uses more memory. Bubble sort is simple but inefficient for large n. Merge sort is stable; both are comparison-based.",
+    "student_answer": "Sorting algorithms arrange data in order. Bubble sort compares adjacent elements and swaps them repeatedly. Its time complexity is O(n²) average case and O(n) best case. Merge sort uses divide and conquer - splits array, sorts recursively, and merges. Time complexity is O(n log n) in all cases. Merge sort is faster for large data but uses O(n) extra space, while bubble sort uses O(1) space. Merge sort is preferred for large datasets.",
+    "score": 0.92
+  },
+  {
+    "question": "Explain bubble sort and merge sort.",
+    "model_answer": "Bubble sort: O(n²), simple, compares adjacent elements. Merge sort: O(n log n), divide and conquer, better for large data.",
+    "student_answer": "Bubble sort compares adjacent elements and swaps them if needed, repeating until sorted. Merge sort divides the array into halves, sorts each, and merges them. Merge sort is faster with O(n log n) complexity while bubble sort is O(n squared).",
+    "score": 0.82
+  },
+  {
+    "question": "Compare bubble sort and merge sort.",
+    "model_answer": "Bubble sort: O(n²) time, O(1) space, simple. Merge sort: O(n log n) time, O(n) space, faster.",
+    "student_answer": "Bubble sort is simple but slow for large data. Merge sort is faster and uses divide and conquer. Merge sort has better time complexity.",
+    "score": 0.58
+  },
+  {
+    "question": "What is a primary key in a database?",
+    "model_answer": "A primary key is a column or set of columns in a database table that uniquely identifies each row in that table. Properties: unique (no two rows have the same value), not null (cannot be empty), immutable (should not change), and minimal (no unnecessary columns). A table can have only one primary key. Primary keys enforce entity integrity. Types: natural key (existing attribute), surrogate key (system-generated, e.g., auto-increment ID). Primary keys can be referenced by foreign keys in other tables to establish relationships.",
+    "student_answer": "A primary key uniquely identifies each record in a database table. It must be unique and cannot be null. A table has only one primary key. It can be a natural attribute or a surrogate key like an auto-increment ID. Primary keys are referenced by foreign keys to create table relationships and enforce entity integrity.",
+    "score": 0.93
+  },
+  {
+    "question": "What is a primary key?",
+    "model_answer": "A primary key uniquely identifies each row in a table. Must be unique and not null.",
+    "student_answer": "A primary key is a unique identifier for each record in a database table. It cannot be null or repeated. It is used to relate tables to each other.",
+    "score": 0.82
+  },
+  {
+    "question": "What is a primary key?",
+    "model_answer": "A primary key uniquely identifies each row in a database table.",
+    "student_answer": "A primary key is a special column in a database table that uniquely identifies each row. Every table should have one.",
+    "score": 0.65
+  },
+  {
+    "question": "What is a primary key?",
+    "model_answer": "A primary key uniquely identifies each row in a database table.",
+    "student_answer": "A primary key is used in databases to identify records. It is an important part of database design.",
+    "score": 0.35
+  },
+  {
+    "question": "What is cloud computing?",
+    "model_answer": "Cloud computing is the delivery of computing services—including servers, storage, databases, networking, software, analytics, and intelligence—over the internet to offer faster innovation, flexible resources, and economies of scale. Service models: IaaS (Infrastructure as a Service - AWS EC2, Azure VMs), PaaS (Platform as a Service - Heroku, Google App Engine), SaaS (Software as a Service - Gmail, Office 365). Deployment models: public cloud, private cloud, hybrid cloud, multi-cloud. Key characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. Benefits: cost savings, scalability, flexibility, and disaster recovery.",
+    "student_answer": "Cloud computing delivers computing services like servers, storage, databases, and software over the internet. Service models include IaaS (infrastructure), PaaS (platform), and SaaS (software). Deployment can be public, private, or hybrid. Key features are on-demand service, scalability, resource pooling, and elasticity. Benefits include cost savings, flexibility, and disaster recovery.",
+    "score": 0.93
+  },
+  {
+    "question": "What is cloud computing?",
+    "model_answer": "Cloud computing delivers IT services (servers, storage, databases, software) via internet. Models: IaaS, PaaS, SaaS.",
+    "student_answer": "Cloud computing allows users to access computing resources over the internet. AWS, Azure, and Google Cloud are major providers. It offers IaaS, PaaS, and SaaS services and reduces need for physical hardware.",
+    "score": 0.78
+  },
+  {
+    "question": "What is cloud computing?",
+    "model_answer": "Cloud computing delivers IT services over the internet on-demand.",
+    "student_answer": "Cloud computing means using internet to access storage, software, and computing. Companies use the cloud to store data without buying physical servers.",
+    "score": 0.58
+  },
+  {
+    "question": "What is cloud computing?",
+    "model_answer": "Cloud computing provides computing resources via the internet.",
+    "student_answer": "Cloud computing is when data and applications are stored on the internet instead of local computers. It is convenient and scalable.",
+    "score": 0.40
+  },
+  {
+    "question": "What is cloud computing?",
+    "model_answer": "Cloud computing delivers computing services via the internet.",
+    "student_answer": "Cloud computing is a modern technology. Companies use it to store data on servers online.",
+    "score": 0.20
+  },
+  {
+    "question": "What is a compiler?",
+    "model_answer": "A compiler is a software program that translates source code written in a high-level programming language (like C, Java) into machine code or an intermediate language that can be executed by a computer. Compilation phases: Lexical Analysis (tokenization), Syntax Analysis (parse tree), Semantic Analysis, Intermediate Code Generation, Code Optimization, and Code Generation. A compiler translates the entire program at once before execution, unlike an interpreter which executes line-by-line. Examples: GCC (C/C++), javac (Java). Benefits: faster execution of compiled code, early error detection.",
+    "student_answer": "A compiler translates high-level source code to machine code. Phases include lexical analysis, syntax analysis, semantic analysis, intermediate code generation, optimization, and code generation. Unlike interpreters, compilers translate the entire program before execution, resulting in faster runtime. Examples are GCC for C/C++ and javac for Java.",
+    "score": 0.95
+  },
+  {
+    "question": "What is a compiler?",
+    "model_answer": "A compiler converts high-level source code to machine code through analysis and code generation phases.",
+    "student_answer": "A compiler converts programming code into machine code. It analyzes the code for errors and translates it. The compiled program runs faster than interpreted code.",
+    "score": 0.72
+  },
+  {
+    "question": "What is a compiler?",
+    "model_answer": "A compiler translates source code to executable machine code.",
+    "student_answer": "A compiler is a program that converts code written in high-level languages to machine language so the computer can run it.",
+    "score": 0.58
+  },
+  {
+    "question": "What is a compiler?",
+    "model_answer": "A compiler translates source code to machine code.",
+    "student_answer": "A compiler is a tool used in programming. It converts programs into something computers can understand.",
+    "score": 0.32
+  },
+  {
+    "question": "What is supply and demand?",
+    "model_answer": "Supply and demand is a fundamental economic model describing how the price of goods is determined in a market. The law of demand states that as price increases, quantity demanded decreases (inverse relationship), ceteris paribus. The law of supply states that as price increases, quantity supplied increases (direct relationship). Market equilibrium occurs where supply equals demand, determining the equilibrium price and quantity. Shifts in demand (income, preferences, substitute prices) or supply (production costs, technology, input prices) change the equilibrium. The demand curve slopes downward; supply curve slopes upward.",
+    "student_answer": "Supply and demand determines market prices. The law of demand states price and quantity demanded have an inverse relationship. The law of supply states price and quantity supplied have a direct relationship. Equilibrium price is where supply equals demand. Shifts in demand or supply curves change the equilibrium. Demand curve slopes down, supply curve slopes up.",
+    "score": 0.93
+  },
+  {
+    "question": "What is supply and demand?",
+    "model_answer": "Supply and demand: higher price reduces demand (inverse) but increases supply (direct). Market equilibrium is where both balance.",
+    "student_answer": "Supply and demand is an economic theory. When prices go up, people buy less (demand falls) and producers make more (supply rises). The market balances at the equilibrium price.",
+    "score": 0.78
+  },
+  {
+    "question": "What is supply and demand?",
+    "model_answer": "Supply and demand: demand falls as price rises; supply rises as price rises. Equilibrium where they meet.",
+    "student_answer": "Supply and demand explains how prices are set. Higher prices mean lower demand and higher supply. The market finds a balance point.",
+    "score": 0.60
+  },
+  {
+    "question": "What is supply and demand?",
+    "model_answer": "Supply and demand determines prices in a market economy.",
+    "student_answer": "Supply and demand is a basic economic concept. It relates to how much is available and how much people want.",
+    "score": 0.30
+  },
+  {
+    "question": "What is osmosis?",
+    "model_answer": "Osmosis is the passive movement of water molecules through a selectively permeable (semipermeable) membrane from a region of lower solute concentration (higher water potential) to a region of higher solute concentration (lower water potential), until equilibrium is reached. Key terms: hypotonic (lower solute than cell - cell swells), hypertonic (higher solute - cell shrinks/plasmolysis), isotonic (equal concentrations - no net movement). Osmotic pressure is the pressure needed to stop osmosis. Applications: kidney function, plant water uptake through roots, food preservation with salt/sugar, dialysis machines.",
+    "student_answer": "Osmosis is the movement of water through a semipermeable membrane from low solute concentration to high solute concentration. A hypotonic solution causes cells to swell, hypertonic causes them to shrink, and isotonic causes no net movement. Osmotic pressure opposes osmosis. It is important in kidney function, plant water absorption, and food preservation.",
+    "score": 0.94
+  },
+  {
+    "question": "What is osmosis?",
+    "model_answer": "Osmosis is movement of water through a semipermeable membrane from low to high solute concentration.",
+    "student_answer": "Osmosis is when water moves through a membrane from where there is more water to where there is less water. It is passive movement and does not need energy.",
+    "score": 0.72
+  },
+  {
+    "question": "What is osmosis?",
+    "model_answer": "Osmosis: water movement through semipermeable membrane from low to high solute concentration.",
+    "student_answer": "Osmosis is diffusion of water through a membrane. It equalizes concentrations on both sides.",
+    "score": 0.58
+  },
+  {
+    "question": "What is osmosis?",
+    "model_answer": "Osmosis is water movement through a membrane due to concentration difference.",
+    "student_answer": "Osmosis is a biological process related to water movement in cells and plants.",
+    "score": 0.22
+  },
+  {
+    "question": "What is the difference between HTTP and HTTPS?",
+    "model_answer": "HTTP (HyperText Transfer Protocol) is the foundation of data communication on the web, transmitting data in plain text. HTTPS (HTTP Secure) is HTTP with SSL/TLS encryption for secure communication. Key differences: HTTPS encrypts data using SSL/TLS, protecting against man-in-the-middle attacks; HTTP sends data in plain text (insecure). HTTPS uses port 443; HTTP uses port 80. HTTPS requires an SSL/TLS certificate from a Certificate Authority. HTTPS provides authentication (server identity verified), data integrity, and confidentiality. Modern browsers mark HTTP sites as 'Not Secure'. HTTPS is mandatory for e-commerce, banking, and login pages.",
+    "student_answer": "HTTP transmits data in plain text while HTTPS uses SSL/TLS encryption for secure communication. HTTPS uses port 443; HTTP uses port 80. HTTPS requires an SSL certificate from a Certificate Authority. HTTPS provides encryption, authentication, and data integrity, protecting against man-in-the-middle attacks. It is essential for sensitive applications like banking and e-commerce.",
+    "score": 0.93
+  },
+  {
+    "question": "What is the difference between HTTP and HTTPS?",
+    "model_answer": "HTTP is unsecured (plain text); HTTPS is secured with SSL/TLS encryption. HTTPS uses port 443.",
+    "student_answer": "HTTPS is a secure version of HTTP. It encrypts data between browser and server using SSL. HTTP sends data without encryption, making it vulnerable to attacks. HTTPS is used for secure websites.",
+    "score": 0.80
+  },
+  {
+    "question": "What is the difference between HTTP and HTTPS?",
+    "model_answer": "HTTP sends plain text data; HTTPS encrypts data with SSL/TLS for security.",
+    "student_answer": "HTTP and HTTPS are protocols for web communication. HTTPS is secure because it encrypts data. Banks and shopping sites use HTTPS.",
+    "score": 0.58
+  },
+  {
+    "question": "Difference between HTTP and HTTPS?",
+    "model_answer": "HTTP is unsecure; HTTPS adds SSL/TLS encryption.",
+    "student_answer": "HTTPS has an S which stands for secure. It is better than HTTP for sensitive data.",
+    "score": 0.32
+  },
+  {
+    "question": "What is an operating system?",
+    "model_answer": "An operating system (OS) is system software that manages computer hardware and software resources and provides common services for computer programs. Functions: process management (CPU scheduling, process creation/termination), memory management (RAM allocation), file system management, device management (I/O), security and access control, and user interface (CLI or GUI). Examples: Windows, Linux (Ubuntu, Fedora), macOS, Android, iOS. The OS acts as an intermediary between users and hardware. The kernel is the core of the OS. Modern OSes support multitasking, multiprocessing, and multiuser environments.",
+    "student_answer": "An operating system manages hardware and software resources. Functions include process management, memory management, file system management, and device management. It provides security and a user interface (CLI or GUI). Examples: Windows, Linux, macOS, Android. The kernel is the core component. Modern OS supports multitasking and multiuser environments.",
+    "score": 0.93
+  },
+  {
+    "question": "What is an operating system?",
+    "model_answer": "An OS manages hardware and software, providing services for programs. Examples: Windows, Linux, macOS.",
+    "student_answer": "An operating system manages computer hardware and provides services to applications. It handles memory, processes, and files. Windows and Linux are common examples.",
+    "score": 0.78
+  },
+  {
+    "question": "What is an operating system?",
+    "model_answer": "An OS manages hardware resources and provides services for programs.",
+    "student_answer": "An operating system is the main software that runs on a computer. It manages programs, files, and hardware.",
+    "score": 0.60
+  },
+  {
+    "question": "What is an operating system?",
+    "model_answer": "An OS manages computer hardware and software resources.",
+    "student_answer": "An operating system is software that controls the computer. Windows is an operating system.",
+    "score": 0.35
+  },
+  {
+    "question": "What is a linked list?",
+    "model_answer": "A linked list is a linear data structure where elements (nodes) are not stored at contiguous memory locations. Each node contains data and a pointer/reference to the next node. Types: Singly linked list (one-directional), Doubly linked list (pointers to next and previous), Circular linked list (last node points to first). Operations: insertion (O(1) at head, O(n) at specific position), deletion (O(1) with reference), traversal (O(n)). Advantages over arrays: dynamic size, efficient insertion/deletion. Disadvantages: no random access, extra memory for pointers. Applications: stacks, queues, hash tables, adjacency lists.",
+    "student_answer": "A linked list consists of nodes where each node has data and a pointer to the next node. Types include singly, doubly, and circular linked lists. Insertion is O(1) at head, and traversal is O(n). Advantages over arrays are dynamic size and efficient insertion/deletion. Disadvantages are no random access and extra pointer memory. Used in stacks, queues, and graphs.",
+    "score": 0.94
+  },
+  {
+    "question": "What is a linked list?",
+    "model_answer": "A linked list stores data in nodes, each pointing to the next. Types: singly, doubly, circular.",
+    "student_answer": "A linked list is a data structure where each element points to the next. Unlike arrays, elements are not stored continuously in memory. It allows dynamic resizing.",
+    "score": 0.75
+  },
+  {
+    "question": "What is a linked list?",
+    "model_answer": "A linked list stores elements in nodes, each with a pointer to the next node.",
+    "student_answer": "A linked list is a chain of elements where each element has data and a link to the next element.",
+    "score": 0.60
+  },
+  {
+    "question": "What is a linked list?",
+    "model_answer": "A linked list stores data in nodes linked by pointers.",
+    "student_answer": "A linked list is a data structure. Elements are connected in a list format.",
+    "score": 0.28
+  },
+  {
+    "question": "What is the second law of thermodynamics?",
+    "model_answer": "The second law of thermodynamics states that the total entropy of an isolated system always increases over time, or remains constant in ideal reversible processes; it never decreases. This means natural processes are irreversible and tend toward thermodynamic equilibrium. Implications: heat flows spontaneously from hot to cold objects (not reverse), no heat engine is 100% efficient (Kelvin-Planck statement), refrigerators require work input to move heat from cold to hot (Clausius statement). The efficiency of a heat engine is limited by the Carnot efficiency: η = 1 - Tc/Th.",
+    "student_answer": "The second law states that entropy of an isolated system always increases. Natural processes are irreversible. Heat flows from hot to cold spontaneously. No engine is 100% efficient (Kelvin-Planck). Refrigerators need work to move heat from cold to hot (Clausius). Carnot efficiency gives the maximum possible efficiency: 1 - Tc/Th.",
+    "score": 0.95
+  },
+  {
+    "question": "What is the second law of thermodynamics?",
+    "model_answer": "Second law: entropy always increases in isolated systems; heat flows hot to cold; no perfect engine.",
+    "student_answer": "The second law of thermodynamics says entropy always increases. Heat moves from hotter objects to cooler ones. No heat engine can be 100% efficient.",
+    "score": 0.80
+  },
+  {
+    "question": "What is the second law of thermodynamics?",
+    "model_answer": "Entropy always increases in isolated systems; heat flows naturally from hot to cold.",
+    "student_answer": "The second law says things become more disordered over time. Heat moves from hot to cold. It limits the efficiency of engines.",
+    "score": 0.58
+  },
+  {
+    "question": "What is the second law of thermodynamics?",
+    "model_answer": "Entropy increases in isolated systems; processes are irreversible.",
+    "student_answer": "The second law of thermodynamics is about entropy and energy. It is a fundamental law of physics.",
+    "score": 0.18
+  },
+  {
+    "question": "What is a foreign key in a database?",
+    "model_answer": "A foreign key is a column or set of columns in a table that establishes a link between data in two tables by referencing the primary key of another table. It enforces referential integrity, ensuring that values in the foreign key column match existing values in the referenced primary key column. A table can have multiple foreign keys. On DELETE and ON UPDATE actions: CASCADE, SET NULL, RESTRICT. Foreign keys create parent-child relationships between tables, forming the basis of relational database design. They prevent orphan records and maintain data consistency.",
+    "student_answer": "A foreign key is a column that references the primary key of another table, establishing a relationship between the two tables. It enforces referential integrity, ensuring no invalid references exist. ON DELETE CASCADE automatically deletes related records. Foreign keys create parent-child relationships and prevent orphan records.",
+    "score": 0.92
+  },
+  {
+    "question": "What is a foreign key?",
+    "model_answer": "A foreign key references the primary key of another table to establish a relationship and enforce referential integrity.",
+    "student_answer": "A foreign key links two tables by referencing the primary key of another table. It maintains referential integrity between related tables.",
+    "score": 0.82
+  },
+  {
+    "question": "What is a foreign key?",
+    "model_answer": "A foreign key references another table's primary key to enforce referential integrity.",
+    "student_answer": "A foreign key is a key in a table that points to a primary key in another table. It is used to link tables in a database.",
+    "score": 0.65
+  },
+  {
+    "question": "What is a foreign key?",
+    "model_answer": "A foreign key references another table's primary key.",
+    "student_answer": "A foreign key connects two database tables. It is related to the primary key.",
+    "score": 0.32
+  },
+  {
+    "question": "What is Big O notation?",
+    "model_answer": "Big O notation is a mathematical notation used in computer science to describe the upper bound of an algorithm's time or space complexity as the input size (n) grows toward infinity. It describes the worst-case scenario. Common complexities: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n) linearithmic, O(n²) quadratic, O(2ⁿ) exponential, O(n!) factorial. Rules: drop constants, drop lower-order terms, consider the dominant term. Big O helps compare algorithm efficiency. Example: binary search is O(log n), linear search is O(n).",
+    "student_answer": "Big O notation describes the upper bound on an algorithm's time or space complexity as input size grows. It represents worst-case performance. Common classes: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n), O(n²) quadratic, O(2^n) exponential. Lower order terms and constants are dropped. Binary search is O(log n) and linear search is O(n).",
+    "score": 0.95
+  },
+  {
+    "question": "What is Big O notation?",
+    "model_answer": "Big O describes algorithm complexity: O(1), O(n), O(n²), O(log n) etc. Upper bound on growth rate.",
+    "student_answer": "Big O notation describes how the time or space of an algorithm scales with input size. O(n) is linear, O(n squared) is quadratic. It helps compare algorithms for efficiency.",
+    "score": 0.78
+  },
+  {
+    "question": "What is Big O notation?",
+    "model_answer": "Big O describes algorithm time/space complexity growth as input size increases.",
+    "student_answer": "Big O notation measures algorithm efficiency. O(n) means linear time and O(1) means constant time. It shows how an algorithm slows down as data grows.",
+    "score": 0.60
+  },
+  {
+    "question": "What is Big O notation?",
+    "model_answer": "Big O notation describes algorithm complexity as input size grows.",
+    "student_answer": "Big O is used to compare algorithms. It tells how fast an algorithm runs.",
+    "score": 0.30
+  },
+  {
+    "question": "What is the greenhouse effect?",
+    "model_answer": "The greenhouse effect is a natural process where certain gases in Earth's atmosphere (greenhouse gases) absorb and re-emit infrared radiation from the sun, warming the Earth's surface. Without it, Earth's average temperature would be -18°C. Greenhouse gases include CO₂, CH₄, N₂O, and water vapor. Enhanced greenhouse effect due to human activities (burning fossil fuels, deforestation) causes global warming and climate change. Effects: rising temperatures, melting ice caps, rising sea levels, extreme weather events. Solutions include reducing emissions, renewable energy, and carbon capture.",
+    "student_answer": "The greenhouse effect is when greenhouse gases like CO2, CH4, and water vapor trap heat in Earth's atmosphere by absorbing infrared radiation. It keeps Earth warm enough for life. Human activities enhance this effect causing global warming. Effects include temperature rise, melting ice, sea level rise, and extreme weather. Solutions involve reducing emissions and using renewable energy.",
+    "score": 0.92
+  },
+  {
+    "question": "What is the greenhouse effect?",
+    "model_answer": "Greenhouse gases trap heat in Earth's atmosphere, warming the planet. Enhanced by human emissions causing global warming.",
+    "student_answer": "The greenhouse effect is when gases like CO2 in the atmosphere trap heat from the sun. This warms the Earth. Human activities increase these gases causing more warming.",
+    "score": 0.75
+  },
+  {
+    "question": "What is the greenhouse effect?",
+    "model_answer": "Greenhouse gases absorb and trap heat in Earth's atmosphere, causing warming.",
+    "student_answer": "The greenhouse effect is how the earth stays warm. Gases in the atmosphere trap heat. It is being made worse by pollution.",
+    "score": 0.55
+  },
+  {
+    "question": "What is the greenhouse effect?",
+    "model_answer": "Greenhouse gases trap solar heat in the atmosphere, warming Earth.",
+    "student_answer": "The greenhouse effect is an environmental issue related to climate change and global warming.",
+    "score": 0.20
+  },
+  {
+    "question": "What is backpropagation in neural networks?",
+    "model_answer": "Backpropagation is the primary algorithm for training neural networks. It computes the gradient of the loss function with respect to each weight by applying the chain rule of calculus backwards from the output layer to the input layer. Steps: Forward pass (compute predictions), compute loss, backward pass (compute gradients of loss w.r.t. each weight using chain rule), update weights using gradient descent. The chain rule allows gradient to flow back through each layer. Variants: vanilla backprop, mini-batch backprop. It enables efficient gradient computation for networks with many parameters.",
+    "student_answer": "Backpropagation trains neural networks by computing gradients of the loss function using the chain rule. Steps: forward pass to compute outputs, calculate loss, backward pass computing gradients from output to input layers, then update weights with gradient descent. Chain rule enables gradient flow through each layer. It enables efficient training of deep networks.",
+    "score": 0.94
+  },
+  {
+    "question": "What is backpropagation?",
+    "model_answer": "Backpropagation computes gradients using the chain rule to train neural networks by updating weights.",
+    "student_answer": "Backpropagation is the algorithm used to train neural networks. It calculates how to adjust weights by propagating the error backwards through the network using calculus.",
+    "score": 0.80
+  },
+  {
+    "question": "What is backpropagation?",
+    "model_answer": "Backpropagation computes gradients backwards through a network to update weights.",
+    "student_answer": "Backpropagation is a training algorithm for neural networks. It updates weights based on errors. It uses calculus to compute how much each weight contributed to the error.",
+    "score": 0.62
+  },
+  {
+    "question": "What is backpropagation?",
+    "model_answer": "Backpropagation computes gradients to update weights in neural network training.",
+    "student_answer": "Backpropagation is how neural networks learn. The error is propagated back through the network.",
+    "score": 0.38
+  },
+  {
+    "question": "What is a hash table?",
+    "model_answer": "A hash table (hash map) is a data structure that implements an associative array mapping keys to values. It uses a hash function to compute an index (bucket) into an array where the value is stored. Average time complexity: O(1) for search, insert, and delete. Hash collisions occur when two keys map to the same index. Collision resolution: chaining (linked list at each bucket) or open addressing (probing - linear, quadratic, double hashing). Load factor = n/m (keys/buckets). Hash tables are used in dictionaries, databases, caches, and symbol tables. Examples: Python dict, Java HashMap.",
+    "student_answer": "A hash table maps keys to values using a hash function that computes an index for storage. Average O(1) for insertion, deletion, and search. Collisions handled by chaining (linked lists) or open addressing (probing). Load factor measures fullness. Used in Python dicts, Java HashMaps, databases, and caches.",
+    "score": 0.93
+  },
+  {
+    "question": "What is a hash table?",
+    "model_answer": "Hash table uses hash function to store key-value pairs, O(1) average operations, handles collisions with chaining or probing.",
+    "student_answer": "A hash table stores key-value pairs. A hash function converts the key to an array index. It allows O(1) average time for lookups. Collisions are handled using chaining or linear probing.",
+    "score": 0.82
+  },
+  {
+    "question": "What is a hash table?",
+    "model_answer": "A hash table stores key-value pairs using a hash function for O(1) average operations.",
+    "student_answer": "A hash table is a data structure that stores data using a key and value. It uses a hash function to find the location to store data quickly.",
+    "score": 0.62
+  },
+  {
+    "question": "What is a hash table?",
+    "model_answer": "A hash table maps keys to values using a hash function.",
+    "student_answer": "A hash table is a data structure used to store and retrieve data efficiently.",
+    "score": 0.30
+  },
+  {
+    "question": "Explain the water cycle.",
+    "model_answer": "The water cycle (hydrological cycle) is the continuous movement of water within Earth and its atmosphere. Key stages: Evaporation (water from oceans, lakes heated by sun turns to vapor), Transpiration (plants release water vapor), Condensation (water vapor cools and forms clouds/droplets), Precipitation (water falls as rain, snow, hail), Surface Runoff (water flows to rivers, oceans), Infiltration (water seeps into groundwater), and Groundwater Flow. Driven by solar energy and gravity. The cycle regulates Earth's climate, distributes freshwater, and shapes landscapes.",
+    "student_answer": "The water cycle moves water between Earth's surface and atmosphere. Stages: evaporation and transpiration (water becomes vapor), condensation (vapor forms clouds), precipitation (rain or snow falls), surface runoff (flows to rivers), and infiltration (absorbed into ground as groundwater). The cycle is driven by solar energy and gravity. It distributes freshwater and regulates climate.",
+    "score": 0.93
+  },
+  {
+    "question": "Explain the water cycle.",
+    "model_answer": "Water cycle: evaporation, condensation, precipitation, runoff, infiltration. Driven by solar energy.",
+    "student_answer": "The water cycle is the process of water evaporating from oceans, forming clouds through condensation, and falling as rain or snow. Water returns to oceans through rivers and groundwater.",
+    "score": 0.78
+  },
+  {
+    "question": "What is the water cycle?",
+    "model_answer": "Water evaporates, condenses into clouds, precipitates as rain/snow, and flows back to oceans.",
+    "student_answer": "The water cycle involves water evaporating, forming clouds, and coming back down as rain. It is a natural cycle on Earth.",
+    "score": 0.58
+  },
+  {
+    "question": "What is the water cycle?",
+    "model_answer": "The water cycle moves water between oceans, atmosphere, and land through evaporation, condensation, and precipitation.",
+    "student_answer": "The water cycle describes how water moves through nature. Rain falls and then evaporates again.",
+    "score": 0.30
+  },
+  {
+    "question": "What is polymorphism in programming?",
+    "model_answer": "Polymorphism is an OOP principle where objects of different classes can be treated as objects of a common superclass, and a single interface can be used to represent different underlying data types. Types: Compile-time polymorphism (method overloading - same method name, different parameters), Runtime polymorphism (method overriding - subclass provides different implementation of parent's method). Allows writing flexible and reusable code. The same function call can behave differently based on the object. Virtual functions in C++ and abstract methods in Java enable runtime polymorphism.",
+    "student_answer": "Polymorphism allows objects of different types to be treated through a common interface. Compile-time polymorphism is method overloading (same name, different parameters). Runtime polymorphism is method overriding (subclass overrides parent method). It enables flexible and reusable code where the same call behaves differently based on the object type.",
+    "score": 0.94
+  },
+  {
+    "question": "What is polymorphism?",
+    "model_answer": "Polymorphism: same interface for different types. Types: overloading (compile-time), overriding (runtime).",
+    "student_answer": "Polymorphism in OOP means the same method can work differently based on the object. Method overloading and overriding are types of polymorphism. It makes code more flexible.",
+    "score": 0.78
+  },
+  {
+    "question": "What is polymorphism?",
+    "model_answer": "Polymorphism allows one interface to be used for different data types or objects.",
+    "student_answer": "Polymorphism means many forms. In programming, the same operation can work on different types. It is a key concept of OOP.",
+    "score": 0.55
+  },
+  {
+    "question": "What is polymorphism?",
+    "model_answer": "Polymorphism allows different objects to respond to the same interface differently.",
+    "student_answer": "Polymorphism is an OOP concept. It allows multiple things to share the same name or interface.",
+    "score": 0.30
+  },
+  {
+    "question": "What is a graph data structure?",
+    "model_answer": "A graph is a non-linear data structure consisting of vertices (nodes) and edges (connections between nodes). Types: Directed (edges have direction) vs Undirected, Weighted (edges have costs) vs Unweighted, Cyclic vs Acyclic, Connected vs Disconnected. Representations: Adjacency Matrix (O(V²) space), Adjacency List (O(V+E) space). Graph algorithms: BFS (Breadth-First Search), DFS (Depth-First Search), Dijkstra's (shortest path), Bellman-Ford, Kruskal's/Prim's (MST). Applications: social networks, GPS navigation, network routing, web crawlers, dependency resolution.",
+    "student_answer": "A graph consists of vertices and edges connecting them. Types: directed or undirected, weighted or unweighted. Representations: adjacency matrix or adjacency list. Algorithms: BFS, DFS, Dijkstra's for shortest path, and Kruskal's or Prim's for minimum spanning tree. Applications include social networks, GPS, and network routing.",
+    "score": 0.94
+  },
+  {
+    "question": "What is a graph data structure?",
+    "model_answer": "A graph has vertices and edges. Types: directed/undirected, weighted/unweighted. Uses BFS/DFS for traversal.",
+    "student_answer": "A graph is a data structure with nodes and edges between them. Directed graphs have one-way edges. BFS and DFS are used to traverse graphs. Used in maps and social networks.",
+    "score": 0.78
+  },
+  {
+    "question": "What is a graph data structure?",
+    "model_answer": "A graph consists of vertices connected by edges.",
+    "student_answer": "A graph is a data structure with points and connections. It is used to model networks.",
+    "score": 0.50
+  },
+  {
+    "question": "What is a graph?",
+    "model_answer": "A graph consists of vertices and edges connecting them.",
+    "student_answer": "A graph in computer science is a structure made of nodes and lines between them.",
+    "score": 0.45
+  },
+  {
+    "question": "What is a graph?",
+    "model_answer": "A graph consists of vertices and edges.",
+    "student_answer": "A graph is used to show relationships between things.",
+    "score": 0.22
+  },
+  {
+    "question": "What is the Internet of Things (IoT)?",
+    "model_answer": "The Internet of Things (IoT) refers to the interconnected network of physical devices, vehicles, appliances, and other objects embedded with sensors, software, and connectivity that enable them to collect and exchange data over the internet. Key components: sensors/actuators, connectivity (WiFi, Bluetooth, LPWAN), data processing, user interface. Applications: smart home (thermostats, lights), industrial IoT, healthcare monitoring, agriculture, smart cities, wearables. Challenges: security vulnerabilities, privacy concerns, interoperability, and large-scale data management. Protocols: MQTT, CoAP, HTTP.",
+    "student_answer": "IoT is the network of physical devices embedded with sensors and software that connect and exchange data over the internet. Components include sensors, connectivity (WiFi, Bluetooth), data processing, and user interfaces. Applications include smart homes, industrial monitoring, healthcare, and smart cities. Challenges include security, privacy, and interoperability.",
+    "score": 0.91
+  },
+  {
+    "question": "What is IoT?",
+    "model_answer": "IoT connects physical devices with sensors to the internet to collect and exchange data.",
+    "student_answer": "IoT or Internet of Things connects everyday devices to the internet. Smart devices can communicate and share data. Examples are smart thermostats and fitness trackers.",
+    "score": 0.75
+  },
+  {
+    "question": "What is IoT?",
+    "model_answer": "IoT connects physical devices embedded with sensors to the internet for data exchange.",
+    "student_answer": "IoT is about connecting devices to the internet. It allows them to share information and be controlled remotely.",
+    "score": 0.55
+  },
+  {
+    "question": "What is IoT?",
+    "model_answer": "IoT connects physical objects with internet connectivity.",
+    "student_answer": "IoT is a technology concept where devices are connected online.",
+    "score": 0.22
+  },
+  {
+    "question": "What is cybersecurity?",
+    "model_answer": "Cybersecurity is the practice of protecting computer systems, networks, programs, and data from digital attacks, unauthorized access, damage, or theft. Key areas: network security, application security, endpoint security, data security, identity and access management, and incident response. Common threats: malware, phishing, ransomware, DDoS attacks, SQL injection, man-in-the-middle. Protection measures: firewalls, encryption, multi-factor authentication, intrusion detection systems, regular patching, security audits. The CIA triad (Confidentiality, Integrity, Availability) forms the foundation of cybersecurity goals.",
+    "student_answer": "Cybersecurity protects computer systems, networks, and data from digital attacks and unauthorized access. Key areas include network security, application security, and data security. Threats include malware, phishing, ransomware, and DDoS attacks. Protection uses firewalls, encryption, multi-factor authentication, and intrusion detection. The CIA triad (Confidentiality, Integrity, Availability) guides security goals.",
+    "score": 0.93
+  },
+  {
+    "question": "What is cybersecurity?",
+    "model_answer": "Cybersecurity protects digital systems from attacks using firewalls, encryption, and authentication.",
+    "student_answer": "Cybersecurity is the protection of computers and networks from hackers and malicious attacks. It uses encryption, firewalls, and passwords. It prevents data theft and unauthorized access.",
+    "score": 0.78
+  },
+  {
+    "question": "What is cybersecurity?",
+    "model_answer": "Cybersecurity protects systems and data from digital threats.",
+    "student_answer": "Cybersecurity is about keeping computers and data safe from hackers. It is important for businesses and individuals.",
+    "score": 0.52
+  },
+  {
+    "question": "What is cybersecurity?",
+    "model_answer": "Cybersecurity protects digital systems from unauthorized access and attacks.",
+    "student_answer": "Cybersecurity protects computers from viruses and hackers. It is a growing field.",
+    "score": 0.28
+  },
+  {
+    "question": "What is blockchain technology?",
+    "model_answer": "Blockchain is a distributed, decentralized, public ledger technology that records transactions across many computers. Each block contains a cryptographic hash of the previous block, a timestamp, and transaction data, forming a chain. Key properties: immutability (records cannot be altered), transparency (visible to participants), decentralization (no single authority), and consensus mechanisms (Proof of Work, Proof of Stake). Applications: cryptocurrency (Bitcoin, Ethereum), supply chain management, smart contracts, healthcare records, voting systems. Limitations: scalability, energy consumption, regulatory challenges.",
+    "student_answer": "Blockchain is a distributed ledger that records transactions in blocks linked by cryptographic hashes. Properties include immutability, transparency, and decentralization with consensus mechanisms like Proof of Work and Proof of Stake. Applications include Bitcoin, Ethereum, supply chain, smart contracts, and healthcare. Limitations are scalability and high energy use.",
+    "score": 0.93
+  },
+  {
+    "question": "What is blockchain?",
+    "model_answer": "Blockchain is a distributed ledger using cryptographic hashes to link blocks of transaction records.",
+    "student_answer": "Blockchain is a chain of blocks that records transactions. It is distributed across many computers. Bitcoin uses blockchain. The records cannot be changed once added.",
+    "score": 0.75
+  },
+  {
+    "question": "What is blockchain?",
+    "model_answer": "Blockchain is a distributed ledger linking data blocks with cryptography.",
+    "student_answer": "Blockchain is the technology behind cryptocurrencies. It stores data in blocks that are linked and secure.",
+    "score": 0.55
+  },
+  {
+    "question": "What is blockchain?",
+    "model_answer": "Blockchain stores records in linked, cryptographically secured blocks distributed across networks.",
+    "student_answer": "Blockchain is a technology used for Bitcoin and other cryptocurrencies.",
+    "score": 0.22
+  },
+  {
+    "question": "What is artificial intelligence?",
+    "model_answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. AI encompasses machine learning, deep learning, natural language processing, computer vision, robotics, and expert systems. Key techniques: machine learning (learning from data), reasoning (logic and inference), perception (recognizing patterns), and planning (decision-making). AI is classified as narrow AI (specialized task-specific), general AI (human-level intelligence, not yet achieved), and super AI (theoretical). Applications: virtual assistants (Siri, Alexa), medical diagnosis, autonomous vehicles, game playing (AlphaGo), recommendation systems.",
+    "student_answer": "Artificial intelligence simulates human intelligence in machines. It encompasses machine learning, deep learning, NLP, computer vision, and robotics. AI is classified as narrow AI (specific tasks), general AI (human-level), and super AI (theoretical). Techniques include learning, reasoning, and perception. Applications include virtual assistants, medical diagnosis, autonomous vehicles, and recommendation systems.",
+    "score": 0.94
+  },
+  {
+    "question": "What is artificial intelligence?",
+    "model_answer": "AI simulates human intelligence in machines using ML, NLP, computer vision, and reasoning.",
+    "student_answer": "Artificial intelligence is the ability of machines to simulate human thinking and behavior. It includes machine learning and natural language processing. AI is used in voice assistants, self-driving cars, and game playing.",
+    "score": 0.80
+  },
+  {
+    "question": "What is AI?",
+    "model_answer": "AI is machines simulating human intelligence using techniques like ML, NLP, and computer vision.",
+    "student_answer": "AI means machines that can think and act like humans. It is used in many modern technologies like chatbots and self-driving cars.",
+    "score": 0.58
+  },
+  {
+    "question": "What is artificial intelligence?",
+    "model_answer": "AI is the simulation of human intelligence by machines.",
+    "student_answer": "AI is when computers are made to think and act intelligently. It is a modern field of computer science.",
+    "score": 0.35
+  },
+  {
+    "question": "What is artificial intelligence?",
+    "model_answer": "AI simulates human intelligence in computer systems.",
+    "student_answer": "AI stands for artificial intelligence. It is related to robots and smart machines.",
+    "score": 0.15
+  },
+  {
+    "question": "What is encapsulation in OOP?",
+    "model_answer": "Encapsulation is one of the four fundamental OOP principles that bundles data (attributes) and methods (behaviors) that operate on the data within a single unit (class), while restricting direct access to some components. It is achieved using access modifiers: private (only within class), protected (within class and subclasses), public (accessible everywhere). Getters and setters provide controlled access to private data. Benefits: data hiding (security), reduced complexity, improved maintainability, and modularity. It protects object integrity by preventing unauthorized modification of internal state.",
+    "student_answer": "Encapsulation bundles data and methods in a class while restricting direct access using access modifiers: private, protected, and public. Getters and setters provide controlled access to private fields. Benefits include data hiding, reduced complexity, and better maintainability. It protects internal object state from unauthorized changes.",
+    "score": 0.95
+  },
+  {
+    "question": "What is encapsulation?",
+    "model_answer": "Encapsulation hides data inside a class using access modifiers, exposing only necessary interfaces.",
+    "student_answer": "Encapsulation means wrapping data and methods together in a class. Private data is hidden and accessed only through public methods. It protects data from outside interference.",
+    "score": 0.82
+  },
+  {
+    "question": "What is encapsulation?",
+    "model_answer": "Encapsulation bundles data and methods in a class, hiding internal details.",
+    "student_answer": "Encapsulation is when you hide data inside a class. Only specific methods can access or modify the data. It is an OOP concept.",
+    "score": 0.62
+  },
+  {
+    "question": "What is encapsulation?",
+    "model_answer": "Encapsulation hides internal data within a class using access restrictions.",
+    "student_answer": "Encapsulation in programming means keeping related data together inside a class.",
+    "score": 0.35
+  },
+  {
+    "question": "What are the laws of demand?",
+    "model_answer": "The law of demand states that there is an inverse relationship between price and quantity demanded of a good, ceteris paribus (all other factors held constant). When price increases, quantity demanded decreases, and vice versa. This relationship is represented by a downward-sloping demand curve. Reasons for the law of demand: substitution effect (consumers switch to cheaper alternatives when price rises), income effect (higher price reduces real purchasing power), and diminishing marginal utility (each additional unit gives less satisfaction). Exceptions: Giffen goods (inferior goods where demand rises with price), Veblen goods (luxury goods with prestige effect).",
+    "student_answer": "The law of demand states that when price increases, quantity demanded decreases, and vice versa (inverse relationship). This is shown by a downward-sloping demand curve. Reasons include the substitution effect, income effect, and diminishing marginal utility. Exceptions include Giffen goods and Veblen goods where price and demand move in the same direction.",
+    "score": 0.94
+  },
+  {
+    "question": "What is the law of demand?",
+    "model_answer": "Law of demand: price and quantity demanded are inversely related. Demand curve slopes downward.",
+    "student_answer": "The law of demand says when prices rise people buy less, and when prices fall people buy more. This is because of substitution and income effects.",
+    "score": 0.78
+  },
+  {
+    "question": "What is the law of demand?",
+    "model_answer": "As price increases, quantity demanded decreases (inverse relationship).",
+    "student_answer": "The law of demand means higher prices lead to less demand. It is shown as a downward curve on a graph.",
+    "score": 0.58
+  },
+  {
+    "question": "What is the law of demand?",
+    "model_answer": "Demand and price are inversely related.",
+    "student_answer": "The law of demand is an economics principle about prices and consumer behavior.",
+    "score": 0.18
+  },
+  {
+    "question": "What is abstraction in programming?",
+    "model_answer": "Abstraction is an OOP principle that focuses on hiding complex implementation details while exposing only essential features and functionality to the user. It simplifies complex systems by showing only what is necessary. Achieved through abstract classes (cannot be instantiated, define template) and interfaces (define contracts). In abstract classes, abstract methods must be implemented by subclasses. Benefits: reduces complexity, increases reusability, allows focus on what an object does rather than how. Example: driving a car without knowing the engine mechanism; using a printer without knowing internal circuitry.",
+    "student_answer": "Abstraction hides complex implementation details and shows only essential features. It is achieved using abstract classes and interfaces. Abstract classes cannot be instantiated and define abstract methods that subclasses must implement. Benefits include reduced complexity and better reusability. Example: using a car without knowing the engine mechanism.",
+    "score": 0.94
+  },
+  {
+    "question": "What is abstraction in OOP?",
+    "model_answer": "Abstraction hides complexity, showing only essential features through abstract classes and interfaces.",
+    "student_answer": "Abstraction means showing only relevant information and hiding the background details. In programming it is done using abstract classes and interfaces.",
+    "score": 0.78
+  },
+  {
+    "question": "What is abstraction?",
+    "model_answer": "Abstraction hides implementation details, showing only the essential interface to users.",
+    "student_answer": "Abstraction is hiding details and showing only the necessary parts. It makes programs easier to understand and use.",
+    "score": 0.60
+  },
+  {
+    "question": "What is abstraction?",
+    "model_answer": "Abstraction hides complex details, showing only essential functionality.",
+    "student_answer": "Abstraction is an OOP concept about simplifying things by hiding unnecessary details.",
+    "score": 0.35
+  }
+]

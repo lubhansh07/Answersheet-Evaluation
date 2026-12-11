@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="UniEval System Architecture & Technical Specifications — Multi-Engine OCR, Computer Vision Preprocessing, Semantic NLP, and Random Forest ML Scoring." />
+  <title>AI Engine Specifications &amp; Architecture | UniEval Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261212" />
+</head>
+<body>
+
+<div class="app-layout">
+  <!-- Dynamic Sidebar -->
+  <aside class="app-sidebar" id="app-sidebar"></aside>
+
+  <!-- Main View -->
+  <div class="app-main-view">
+    <!-- Topbar -->
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn-mobile-sidebar-toggle" id="mobile-sidebar-toggle" aria-label="Toggle Sidebar Menu">
+          </button>
+        <span class="topbar-page-title">AI Engine Architecture &amp; System Specs</span>
+      </div>
+      <div class="topbar-right">
+        <button type="button" class="btn btn-primary btn-sm" onclick="goToMyHome()">
+          <span>&larr; Return to Home</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Body -->
+    <main class="app-content-body">
+
+      <!-- Hero Header -->
+      <div style="max-width:860px;margin-bottom:3rem;">
+        <div class="section-label">AI Engineering &amp; ML Architecture</div>
+        <h1 style="font-family:var(--font-head);font-size:2.2rem;font-weight:800;color:#ffffff;line-height:1.2;margin-top:0.25rem;">
+          Autonomous AI Answer Sheet <span class="grad-text">Evaluation Pipeline</span>
+        </h1>
+        <p style="color:var(--text-dim);font-size:1rem;margin-top:0.6rem;line-height:1.6;">
+          Detailed technical specifications of the multi-stage evaluation pipeline combining OpenCV auto-orientation &amp; shadow cleanup, dual-engine OCR, 26-dimensional semantic NLP similarity, structured Answer Brief generation, and a 4-model Voting Ensemble trained on real Blue Books.
+        </p>
+      </div>
+
+      <!-- 4 Core Pillars Grid -->
+      <div class="features-grid" style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:1.5rem;margin-bottom:3.5rem;">
+        
+        <!-- Pillar 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-box" style="background:rgba(6,182,212,0.15);color:var(--cyan);font-size:1.5rem;width:52px;height:52px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            👁️
+          </div>
+          <h3 style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:#ffffff;margin-bottom:0.5rem">
+            1. Computer Vision Ingestion
+          </h3>
+          <p style="font-size:0.9rem;color:#cbd5e1;line-height:1.6">
+            OpenCV-driven image correction with OSD auto-orientation, ratio-based background shadow normalization, bleed-through suppression, and bilateral denoising for mobile &amp; Blue Book scans.
+          </p>
+          <div style="margin-top:1rem;font-size:0.78rem;font-weight:700;color:var(--cyan)">
+            • 300 DPI Rendering • Auto-Orient • Shadow Removal
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-box" style="background:rgba(79,70,229,0.15);color:var(--primary);font-size:1.5rem;width:52px;height:52px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            🔍
+          </div>
+          <h3 style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:#ffffff;margin-bottom:0.5rem">
+            2. Dual-Engine OCR &amp; Booklet Slicer
+          </h3>
+          <p style="font-size:0.9rem;color:#cbd5e1;line-height:1.6">
+            PyMuPDF native extraction for digital keys paired with Tesseract v5 &amp; EasyOCR handwriting recognition, sub-question segmentation (1a, 1b, 2c, 3a...), and cover/marks-table filtering.
+          </p>
+          <div style="margin-top:1rem;font-size:0.78rem;font-weight:700;color:var(--primary)">
+            • Tesseract OCR v5 • PyMuPDF • Variable-Mark Mapping
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-box" style="background:rgba(16,185,129,0.15);color:var(--green);font-size:1.5rem;width:52px;height:52px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            🧠
+          </div>
+          <h3 style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:#ffffff;margin-bottom:0.5rem">
+            3. Semantic NLP &amp; Answer Briefs
+          </h3>
+          <p style="font-size:0.9rem;color:#cbd5e1;line-height:1.6">
+            WordNet synsets, word &amp; character-ngram TF-IDF, fuzzy typo tolerance, stem Jaccard overlap, and per-question structured Answer Briefs detailing what the student wrote, covered concepts, and missing points.
+          </p>
+          <div style="margin-top:1rem;font-size:0.78rem;font-weight:700;color:var(--green)">
+            • WordNet Synsets • Char+Word TF-IDF • Answer Briefs
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-box" style="background:rgba(245,158,11,0.15);color:var(--amber);font-size:1.5rem;width:52px;height:52px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            📊
+          </div>
+          <h3 style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:#ffffff;margin-bottom:0.5rem">
+            4. Voting Ensemble ML Scorer
+          </h3>
+          <p style="font-size:0.9rem;color:#cbd5e1;line-height:1.6">
+            Trained 4-model VotingRegressor (HistGB + ExtraTrees + Random Forest + Gradient Boosting) extracting 26 NLP and OCR-tolerant features for reliable rubric scoring across university courses.
+          </p>
+          <div style="margin-top:1rem;font-size:0.78rem;font-weight:700;color:var(--amber)">
+            • 4-Model Ensemble • 26 Features • Variable-Mark Rubrics
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Mathematical Formulations Table -->
+      <div style="background:rgba(17,24,39,0.7);border:1px solid var(--dark-border);border-radius:var(--r-lg);padding:2rem;">
+        <h3 style="font-family:var(--font-head);font-size:1.3rem;font-weight:700;color:var(--text-light);margin-bottom:1rem">
+          Mathematical Formulations &amp; Rubric Weights
+        </h3>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:1.5rem">
+          <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-md);padding:1.25rem">
+            <h4 style="font-family:var(--font-head);color:var(--cyan-light);font-size:1.05rem;margin-bottom:0.5rem">1. Cosine Similarity</h4>
+            <p style="font-size:0.85rem;color:var(--text-dim);margin-bottom:0.75rem">
+              Measures cosine of angle between TF-IDF document vectors:
+            </p>
+            <div style="background:#0a0f1e;padding:0.75rem;border-radius:var(--r-sm);font-family:monospace;font-size:0.85rem;color:#6ee7b7">
+              Cosine Sim(A, B) = (A · B) / (||A|| × ||B||)
+            </div>
+          </div>
+
+          <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-md);padding:1.25rem">
+            <h4 style="font-family:var(--font-head);color:var(--primary-light);font-size:1.05rem;margin-bottom:0.5rem">2. Keyword Coverage</h4>
+            <p style="font-size:0.85rem;color:var(--text-dim);margin-bottom:0.75rem">
+              Evaluates proportion of salient model concepts &amp; WordNet synonyms present:
+            </p>
+            <div style="background:#0a0f1e;padding:0.75rem;border-radius:var(--r-sm);font-family:monospace;font-size:0.85rem;color:#a5b4fc">
+              Coverage = |Keywords(Student) ∩ Keywords(Model)| / |Keywords(Model)|
+            </div>
+          </div>
+
+          <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-md);padding:1.25rem">
+            <h4 style="font-family:var(--font-head);color:var(--green-light);font-size:1.05rem;margin-bottom:0.5rem">3. Final Composite Score</h4>
+            <p style="font-size:0.85rem;color:var(--text-dim);margin-bottom:0.75rem">
+              Weighted combination of semantic components:
+            </p>
+            <div style="background:#0a0f1e;padding:0.75rem;border-radius:var(--r-sm);font-family:monospace;font-size:0.85rem;color:#fcd34d">
+              Marks = MaxMarks × (0.50 × Sim + 0.35 × KW + 0.15 × Len)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Multi-University Deployment Architecture -->
+      <div style="background:rgba(17,24,39,0.7);border:1px solid var(--dark-border);border-radius:var(--r-lg);padding:2rem;margin-top:2rem;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:1rem">
+          <h3 style="font-family:var(--font-head);font-size:1.3rem;font-weight:700;color:var(--text-light);margin:0">
+            Multi-University Examination Support
+          </h3>
+          <span style="font-size:0.8rem;color:#67e8f9;font-weight:600">Configurable Institutional Workflows</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:1rem">
+          <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-md);padding:1rem">
+            <div style="font-size:0.75rem;color:#94a3b8;text-transform:uppercase">Supported Modes</div>
+            <div style="font-size:1.2rem;font-weight:800;color:#ffffff;margin-top:0.25rem">Typed &amp; Handwritten Booklets</div>
+            <div style="font-size:0.78rem;color:#67e8f9">Single Q, Full Paper, Booklet, Bulk Class</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-md);padding:1rem">
+            <div style="font-size:0.75rem;color:#94a3b8;text-transform:uppercase">Institution Profiles</div>
+            <div style="font-size:1.2rem;font-weight:800;color:#6ee7b7;margin-top:0.25rem">Multi-University Portal</div>
+            <div style="font-size:0.78rem;color:#94a3b8">VTU, NMIT, Anna Univ, Mumbai Univ, DU &amp; Custom</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-md);padding:1rem">
+            <div style="font-size:0.75rem;color:#94a3b8;text-transform:uppercase">Transparent Review</div>
+            <div style="font-size:1.2rem;font-weight:800;color:#a5b4fc;margin-top:0.25rem">Full Answer Comparison</div>
+            <div style="font-size:0.78rem;color:#94a3b8">Full script view + scanned sheet lightbox</div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/api.js?v=20261212"></script>
+<script src="js/auth.js?v=20261212"></script>
+<script src="js/sidebar.js?v=20261212"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const user = requireAuth(['teacher', 'student']);
+    if (!user) return;
+    renderAppSidebar('specs');
+  });
+
+  function goToMyHome() {
+    const user = getCurrentUser();
+    if (user && user.role === 'student') {
+      window.location.href = 'student-home.html';
+    } else {
+      window.location.href = 'teacher-home.html';
+    }
+  }
+</script>
+</body>
+</html>

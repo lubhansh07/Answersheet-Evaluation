@@ -1,0 +1,742 @@
+{
+  "dataset": "Dataset_Train/New folder (12 Blue Books, Big Data Analytics 17CS61)",
+  "validation_method": "12-Fold Leave-One-Student-Out Cross-Validation (LOOCV)",
+  "students_evaluated": 12,
+  "questions_evaluated": 53,
+  "question_level_mae": 1.179,
+  "question_level_rmse": 1.522,
+  "question_level_pearson_r": 0.7599,
+  "booklet_total_mae": 2.333,
+  "booklet_total_rmse": 2.806,
+  "booklet_total_pearson_r": 0.905,
+  "agreement_within_2_5_marks_pct": 58.3,
+  "students": [
+    {
+      "student_name": "R. Chandrika",
+      "usn": "1NT17CS138",
+      "pdf_filename": "CSE -B Internal Marks.pdf",
+      "teacher_total_marks": 26.0,
+      "ai_total_marks": 27.0,
+      "total_max_marks": 30.0,
+      "total_diff": 1.0,
+      "ocr_confidence": 63.0,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 7.0,
+          "ai_marks": 7.0,
+          "raw_ai_marks": 7.24,
+          "diff": 0.0,
+          "student_answer_preview": "Data is raw material processed into information. Digital data is classified into Structured data (10%), Semi-structured data (10%), and Unstructured data (80%). Structured data con..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 5.0,
+          "ai_marks": 6.0,
+          "raw_ai_marks": 6.25,
+          "diff": 1.0,
+          "student_answer_preview": "Big Data Analytics works with huge amounts of datasets beyond the storage and processing capabilities of typical database software. It moves code to data for greater speed and effi..."
+        },
+        {
+          "question_id": "Q3(a)",
+          "norm_id": "3A",
+          "question_topic": "Explain YARN architecture, its daemons/components (ResourceManager, NodeManager, ApplicationMaster, Container), and YARN application workflow.",
+          "max_marks": 6.0,
+          "teacher_marks": 6.0,
+          "ai_marks": 6.0,
+          "raw_ai_marks": 5.83,
+          "diff": 0.0,
+          "student_answer_preview": "YARN stands for Yet Another Resource Negotiator. YARN solves single NameNode bottlenecks, cluster node tracking, failure detection, and cluster-level security so MapReduce tasks ex..."
+        },
+        {
+          "question_id": "Q3(b)",
+          "norm_id": "3B",
+          "question_topic": "Explain mutable and immutable collections in Scala (Map, Array, ArrayBuffer, List, ListBuffer) with Scala examples.",
+          "max_marks": 6.0,
+          "teacher_marks": 6.0,
+          "ai_marks": 5.5,
+          "raw_ai_marks": 5.53,
+          "diff": -0.5,
+          "student_answer_preview": "Scala has many types of collections, both mutable and immutable. A mutable collection can be updated (add, delete, or change items). An immutable collection can never change; opera..."
+        },
+        {
+          "question_id": "Q3(c)",
+          "norm_id": "3C",
+          "question_topic": "Explain the major challenges of Big Data and the 5 Vs (characteristics of Big Data).",
+          "max_marks": 3.0,
+          "teacher_marks": 2.0,
+          "ai_marks": 2.5,
+          "raw_ai_marks": 2.62,
+          "diff": 0.5,
+          "student_answer_preview": "Challenges of Big Data: Big Data refers to collections of datasets so large and complex it becomes difficult to process using on-hand database tools. Challenges: (i) Storage, (ii) ..."
+        }
+      ]
+    },
+    {
+      "student_name": "Shivani R",
+      "usn": "1NT18CS424",
+      "pdf_filename": "Assignment Submission.pdf",
+      "teacher_total_marks": 20.0,
+      "ai_total_marks": 24.5,
+      "total_max_marks": 30.0,
+      "total_diff": 4.5,
+      "ocr_confidence": 58.4,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 7.0,
+          "ai_marks": 7.0,
+          "raw_ai_marks": 6.93,
+          "diff": 0.0,
+          "student_answer_preview": "Big data is a collection of high volume, high variety, high velocity, and high value data growing since the advent of computers and the internet. Different kinds of data are: Struc..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 7.0,
+          "ai_marks": 5.5,
+          "raw_ai_marks": 5.53,
+          "diff": -1.5,
+          "student_answer_preview": "Big Data Analytics is the analytics of data with high variety, volume, and veracity, representing human and technical analysis for storing and processing data. Two schools of thoug..."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 6.0,
+          "ai_marks": 6.0,
+          "raw_ai_marks": 6.06,
+          "diff": 0.0,
+          "student_answer_preview": "NameNode is the master node in Hadoop. When a file enters Hadoop, it is divided into different blocks referred by rack ID. NameNode receives heartbeat signals from DataNodes; if it..."
+        },
+        {
+          "question_id": "Q2(b)",
+          "norm_id": "2B",
+          "question_topic": "Write a Scala program to sort an integer list in ascending and descending order and sort a string list.",
+          "max_marks": 3.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 2.0,
+          "raw_ai_marks": 2.23,
+          "diff": 2.0,
+          "student_answer_preview": "Sorted is used to sort a list in Scala. Val A = List(23, 4, -34, 78, 90, 23); val B = List(\"Usha\", \"Asha\", \"Archana\"). List A in descending: A.sorted(EX, 1) -> incorrect syntax; B...."
+        },
+        {
+          "question_id": "Q2(c)",
+          "norm_id": "2C",
+          "question_topic": "Write a Scala object/program to search an element in a list (e.g. searching 'BDA') and sort a list of numbers.",
+          "max_marks": 5.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 4.0,
+          "raw_ai_marks": 4.02,
+          "diff": 4.0,
+          "student_answer_preview": "Object func { val A = List(\"8, 5, 3, 6, 7\"); val B = List(\"APICD\", \"BCD\"); print(\"Search\"); B.search(\"BDA\"); print(\"Sort\"); A.sorted }. Uses invalid List.search method and stores n..."
+        }
+      ]
+    },
+    {
+      "student_name": "Punnya K A",
+      "usn": "1NT17CS137",
+      "pdf_filename": "Student's Attendance Record.pdf",
+      "teacher_total_marks": 18.0,
+      "ai_total_marks": 18.0,
+      "total_max_marks": 30.0,
+      "total_diff": 0.0,
+      "ocr_confidence": 60.7,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 5.5,
+          "raw_ai_marks": 5.49,
+          "diff": 1.5,
+          "student_answer_preview": "The various kinds of data contributing towards the growth of data are images, audios, videos, document files, social media, log files, etc. Example: Google is the best example for ..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 5.0,
+          "ai_marks": 3.5,
+          "raw_ai_marks": 3.35,
+          "diff": -1.5,
+          "student_answer_preview": "Big Data Analytics examines massive datasets for business value. Covers descriptive, diagnostic, predictive, and prescriptive analytics concepts with examples of analytical tools a..."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 2.0,
+          "ai_marks": 3.0,
+          "raw_ai_marks": 2.96,
+          "diff": 1.0,
+          "student_answer_preview": "Brief mention of HDFS and MapReduce components with JobTracker and TaskTracker roles (if TaskTracker is free it is assigned to other jobs); missing NameNode, DataNode, and Hadoop e..."
+        },
+        {
+          "question_id": "Q2(b)",
+          "norm_id": "2B",
+          "question_topic": "Write a Scala program to sort an integer list in ascending and descending order and sort a string list.",
+          "max_marks": 3.0,
+          "teacher_marks": 2.0,
+          "ai_marks": 2.0,
+          "raw_ai_marks": 1.76,
+          "diff": 0.0,
+          "student_answer_preview": "val A = List(23, 4, -34, 78, 90, 23); val B = List(\"Usha\", \"Asha\", \"Archana\"); A.sortDesc (non-standard method) and B.sorted."
+        },
+        {
+          "question_id": "Q2(c)",
+          "norm_id": "2C",
+          "question_topic": "Write a Scala object/program to search an element in a list (e.g. searching 'BDA') and sort a list of numbers.",
+          "max_marks": 5.0,
+          "teacher_marks": 5.0,
+          "ai_marks": 4.0,
+          "raw_ai_marks": 4.15,
+          "diff": -1.0,
+          "student_answer_preview": "val A = List(1, 2, 3, 4, 5); var i = 0; val n = 3; def binarySearch(A: List, n: Int): Bool = { if A(i) == n TRUE else i += 1; if i < A.length binarySearch(A, n) else FALSE }; objec..."
+        }
+      ]
+    },
+    {
+      "student_name": "Arun Naik",
+      "usn": "1NT18CS404",
+      "pdf_filename": "Student's Marks Sheet.pdf",
+      "teacher_total_marks": 16.0,
+      "ai_total_marks": 13.5,
+      "total_max_marks": 30.0,
+      "total_diff": -2.5,
+      "ocr_confidence": 55.5,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 6.0,
+          "ai_marks": 5.5,
+          "raw_ai_marks": 5.45,
+          "diff": -0.5,
+          "student_answer_preview": "Evolution of data started since 1970s and development took place over the years. Three main types of data: 1) Structured data: organized form easily used by computer programs, stor..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 6.0,
+          "ai_marks": 3.5,
+          "raw_ai_marks": 3.62,
+          "diff": -2.5,
+          "student_answer_preview": "Big Data Analytics and four types of analytics: Descriptive analytics (what happened), Diagnostic analytics (why it happened), Predictive analytics (what will happen in future, e.g..."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 3.5,
+          "raw_ai_marks": 3.74,
+          "diff": -0.5,
+          "student_answer_preview": "Core components of Hadoop: HDFS (NameNode, DataNode) and MapReduce programming model (Map and Reduce phases, JobTracker and TaskTracker) along with ecosystem tools like Hive, Pig, ..."
+        },
+        {
+          "question_id": "Q2(b)",
+          "norm_id": "2B",
+          "question_topic": "Write a Scala program to sort an integer list in ascending and descending order and sort a string list.",
+          "max_marks": 3.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 1.0,
+          "raw_ai_marks": 0.9,
+          "diff": 1.0,
+          "student_answer_preview": "Incomplete/incorrect Scala sorting attempt without valid sorted or reverse ordering syntax."
+        }
+      ]
+    },
+    {
+      "student_name": "R. Pannaga",
+      "usn": "1NT17CS139",
+      "pdf_filename": "Student's Character & Unity.pdf",
+      "teacher_total_marks": 16.0,
+      "ai_total_marks": 13.0,
+      "total_max_marks": 30.0,
+      "total_diff": -3.0,
+      "ocr_confidence": 69.0,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 7.0,
+          "ai_marks": 5.5,
+          "raw_ai_marks": 5.61,
+          "diff": -1.5,
+          "student_answer_preview": "Different types of digital data: Structured data (organized in relational tables, spreadsheets, OLTP), Semi-structured data (XML, JSON, HTML with tags and metadata), and Unstructur..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 5.0,
+          "ai_marks": 3.5,
+          "raw_ai_marks": 3.51,
+          "diff": -1.5,
+          "student_answer_preview": "Different types of analytics: 1) Descriptive Analytics (takes data to process and analyze what has happened; Google Analytics tool analyzing survey/campaign success from web browse..."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 4.0,
+          "raw_ai_marks": 4.14,
+          "diff": 0.0,
+          "student_answer_preview": "Hadoop considerations: capability to handle large amounts of data, inherent data protection, storage flexibility, redundant storage on commodity hardware, distributes files during ..."
+        }
+      ]
+    },
+    {
+      "student_name": "Mahesh",
+      "usn": "1NT18CS414",
+      "pdf_filename": "Institute of Technology Marks.pdf",
+      "teacher_total_marks": 14.0,
+      "ai_total_marks": 10.0,
+      "total_max_marks": 30.0,
+      "total_diff": -4.0,
+      "ocr_confidence": 57.0,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 4.5,
+          "raw_ai_marks": 4.36,
+          "diff": 1.5,
+          "student_answer_preview": "Data contributing towards growth with types: 1) Structured data (organized in form easily used by computer programs, relationship between entities, stored in database like Oracle, ..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 6.0,
+          "ai_marks": 2.5,
+          "raw_ai_marks": 2.34,
+          "diff": -3.5,
+          "student_answer_preview": "Big Data Analytics and types of analytics: Descriptive, Diagnostic, Predictive, and Prescriptive analytics with explanations and examples."
+        },
+        {
+          "question_id": "Q3(a)",
+          "norm_id": "3A",
+          "question_topic": "Explain YARN architecture, its daemons/components (ResourceManager, NodeManager, ApplicationMaster, Container), and YARN application workflow.",
+          "max_marks": 6.0,
+          "teacher_marks": 2.0,
+          "ai_marks": 1.0,
+          "raw_ai_marks": 1.24,
+          "diff": -1.0,
+          "student_answer_preview": "HDFS read/write operations diagram showing HDFS Client, NameNode, and DataNodes (read, open, close). Very brief descriptions for HDFS client, NameNode, and DataNode without YARN ar..."
+        },
+        {
+          "question_id": "Q3(c)",
+          "norm_id": "3C",
+          "question_topic": "Explain the major challenges of Big Data and the 5 Vs (characteristics of Big Data).",
+          "max_marks": 3.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 2.0,
+          "raw_ai_marks": 2.12,
+          "diff": -1.0,
+          "student_answer_preview": "5 Vs of Big Data: 1) Volume (huge amount of data), 2) Variety (different types of data), 3) Value (useful insights collected from data), 4) Velocity (how fast data is generated), 5..."
+        }
+      ]
+    },
+    {
+      "student_name": "Harish Kumar G A",
+      "usn": "1NT17CS064",
+      "pdf_filename": "Student's Grade Report.pdf",
+      "teacher_total_marks": 12.0,
+      "ai_total_marks": 11.0,
+      "total_max_marks": 30.0,
+      "total_diff": -1.0,
+      "ocr_confidence": 64.6,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 5.0,
+          "raw_ai_marks": 4.8,
+          "diff": 1.0,
+          "student_answer_preview": "Classification of data into Structured, Semi-structured, and Unstructured data; unstructured data does not conform to any model and cannot be used easily by computer programs (e.g...."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 5.0,
+          "ai_marks": 2.5,
+          "raw_ai_marks": 2.48,
+          "diff": -2.5,
+          "student_answer_preview": "Different forms of Analytics: 1) Descriptive, 2) Predictive, 3) Prescriptive, 4) Diagnostic. Descriptive analysis checks whether data is suitable, cleaned, and useful in long-term ..."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 3.5,
+          "raw_ai_marks": 3.41,
+          "diff": 0.5,
+          "student_answer_preview": "Core components of Hadoop: (i) HDFS and (ii) MapReduce. Explained JobTracker (keeps track of tasks done by TaskTracker slave nodes, scheduling and monitoring) and TaskTracker (perf..."
+        }
+      ]
+    },
+    {
+      "student_name": "Krishna",
+      "usn": "1NT18CS413",
+      "pdf_filename": "Big Data Dualytics 17C561.pdf",
+      "teacher_total_marks": 11.0,
+      "ai_total_marks": 9.5,
+      "total_max_marks": 30.0,
+      "total_diff": -1.5,
+      "ocr_confidence": 61.4,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 4.5,
+          "raw_ai_marks": 4.43,
+          "diff": 0.5,
+          "student_answer_preview": "Classification of Data: 1) Structured Data (organized and easily used by computer programs; e.g. SQL, spreadsheets), 2) Semi-structured Data (data which conforms partially to organ..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 1.0,
+          "raw_ai_marks": 0.91,
+          "diff": -3.0,
+          "student_answer_preview": "Big Data Analytics concepts and two schools of thought on analytics (basic, monetized, advanced; Analytics 1.0, 2.0, 3.0) with brief definitions."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 4.0,
+          "raw_ai_marks": 3.86,
+          "diff": 1.0,
+          "student_answer_preview": "NameNode (master node to DataNodes, handles primary metadata and distributes data across DataNodes), DataNode (slave node that receives and processes data from NameNode and stores ..."
+        },
+        {
+          "question_id": "Q3(b)",
+          "norm_id": "3B",
+          "question_topic": "Explain mutable and immutable collections in Scala (Map, Array, ArrayBuffer, List, ListBuffer) with Scala examples.",
+          "max_marks": 6.0,
+          "teacher_marks": 2.0,
+          "ai_marks": 1.5,
+          "raw_ai_marks": 1.35,
+          "diff": -0.5,
+          "student_answer_preview": "Brief incomplete notes on Scala mutable and immutable collections."
+        }
+      ]
+    },
+    {
+      "student_name": "Nikhil R",
+      "usn": "1NT18CS420",
+      "pdf_filename": "Student Mark Certificate.pdf",
+      "teacher_total_marks": 11.0,
+      "ai_total_marks": 10.5,
+      "total_max_marks": 30.0,
+      "total_diff": -0.5,
+      "ocr_confidence": 60.7,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 4.0,
+          "raw_ai_marks": 4.2,
+          "diff": 0.0,
+          "student_answer_preview": "Growth of data chart (structured, semi-structured, multimedia/unstructured). Structured data is organized and easy to use by a computer program, relations between entities in class..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 4.0,
+          "ai_marks": 2.5,
+          "raw_ai_marks": 2.43,
+          "diff": -1.5,
+          "student_answer_preview": "Brief explanation of Big Data Analytics and analytics types (Descriptive, Diagnostic, Predictive, Prescriptive)."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 4.0,
+          "raw_ai_marks": 4.09,
+          "diff": 1.0,
+          "student_answer_preview": "Core components of Hadoop are 1) MapReduce programming (faster process, splits data across system, runs in parallel) and 2) Distributed File System (Hadoop stores data natively red..."
+        },
+        {
+          "question_id": "Q3(c)",
+          "norm_id": "3C",
+          "question_topic": "Explain the major challenges of Big Data and the 5 Vs (characteristics of Big Data).",
+          "max_marks": 3.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 2.0,
+          "raw_ai_marks": 2.13,
+          "diff": -1.0,
+          "student_answer_preview": "Big Data challenges and 5 Vs (Volume, Velocity, Variety, Veracity, Value) covering storage, scalability, and processing."
+        }
+      ]
+    },
+    {
+      "student_name": "Mamata H C",
+      "usn": "1NT18CS416",
+      "pdf_filename": "Big Data Analytics Assignment.pdf",
+      "teacher_total_marks": 8.0,
+      "ai_total_marks": 12.5,
+      "total_max_marks": 30.0,
+      "total_diff": 4.5,
+      "ocr_confidence": 58.3,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 5.0,
+          "ai_marks": 2.5,
+          "raw_ai_marks": 2.62,
+          "diff": -2.5,
+          "student_answer_preview": "Growth of data exponential acceleration diagram (1970s-1980s, 1980s-1990s, 1990s-2010, 2010-present: Variety, Velocity, Reliability, Big Data). Kinds of data categorized into Struc..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 2.5,
+          "raw_ai_marks": 2.48,
+          "diff": 2.5,
+          "student_answer_preview": "Incorrect/off-topic brief note failing to explain Big Data Analytics or the four types of analytics."
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 2.0,
+          "raw_ai_marks": 1.92,
+          "diff": 2.0,
+          "student_answer_preview": "Very incomplete/incorrect notes on Hadoop blocks and rack awareness without explaining NameNode, DataNode, MapReduce, or ecosystem tools."
+        },
+        {
+          "question_id": "Q2(b)",
+          "norm_id": "2B",
+          "question_topic": "Write a Scala program to sort an integer list in ascending and descending order and sort a string list.",
+          "max_marks": 3.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 1.0,
+          "raw_ai_marks": 1.2,
+          "diff": 1.0,
+          "student_answer_preview": "Incomplete fragment: val A = List(23, 4, -34, 78, 90, 23); val B = List(...) with no valid sorting logic."
+        },
+        {
+          "question_id": "Q3(a)",
+          "norm_id": "3A",
+          "question_topic": "Explain YARN architecture, its daemons/components (ResourceManager, NodeManager, ApplicationMaster, Container), and YARN application workflow.",
+          "max_marks": 6.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 3.0,
+          "raw_ai_marks": 2.95,
+          "diff": 3.0,
+          "student_answer_preview": "Incorrect/irrelevant note on MapReduce without YARN ResourceManager, NodeManager, ApplicationMaster, or workflow."
+        },
+        {
+          "question_id": "Q3(b)",
+          "norm_id": "3B",
+          "question_topic": "Explain mutable and immutable collections in Scala (Map, Array, ArrayBuffer, List, ListBuffer) with Scala examples.",
+          "max_marks": 6.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 1.5,
+          "raw_ai_marks": 1.64,
+          "diff": -1.5,
+          "student_answer_preview": "Mutable means data can be changed/modified and immutable means data cannot be changed, with brief Map example."
+        }
+      ]
+    },
+    {
+      "student_name": "Mohammed Arif",
+      "usn": "1NT18CS418",
+      "pdf_filename": "Blue Book Assignment.pdf",
+      "teacher_total_marks": 3.0,
+      "ai_total_marks": 4.5,
+      "total_max_marks": 30.0,
+      "total_diff": 1.5,
+      "ocr_confidence": 60.2,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 0.0,
+          "raw_ai_marks": 0.0,
+          "diff": 0.0,
+          "student_answer_preview": "(Blank / Unattempted)"
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 0.0,
+          "raw_ai_marks": 0.0,
+          "diff": 0.0,
+          "student_answer_preview": "(Blank / Unattempted)"
+        },
+        {
+          "question_id": "Q2(a)",
+          "norm_id": "2A",
+          "question_topic": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+          "max_marks": 7.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 4.0,
+          "raw_ai_marks": 4.25,
+          "diff": 1.0,
+          "student_answer_preview": "Hadoop Ecosystem diagram (Flume, Oozie, Mahout, Hive, Pig, Sqoop, HBase) and Core components (MapReduce programming and Hadoop Distributed File System HDFS). MapReduce programming ..."
+        },
+        {
+          "question_id": "Q2(b)",
+          "norm_id": "2B",
+          "question_topic": "Write a Scala program to sort an integer list in ascending and descending order and sort a string list.",
+          "max_marks": 3.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 0.5,
+          "raw_ai_marks": 0.66,
+          "diff": 0.5,
+          "student_answer_preview": "Wrong answer for Scala sorting: wrote about 5 Vs (volume, variety, value, velocity) instead of Scala List sorting program."
+        },
+        {
+          "question_id": "Q3(b)",
+          "norm_id": "3B",
+          "question_topic": "Explain mutable and immutable collections in Scala (Map, Array, ArrayBuffer, List, ListBuffer) with Scala examples.",
+          "max_marks": 6.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 0.0,
+          "raw_ai_marks": 0.0,
+          "diff": 0.0,
+          "student_answer_preview": "(Blank / Unattempted)"
+        }
+      ]
+    },
+    {
+      "student_name": "J. Lohith",
+      "usn": "1NT18CS411",
+      "pdf_filename": "Student's Information Sheet.pdf",
+      "teacher_total_marks": 3.0,
+      "ai_total_marks": 7.0,
+      "total_max_marks": 30.0,
+      "total_diff": 4.0,
+      "ocr_confidence": 57.0,
+      "questions": [
+        {
+          "question_id": "Q1(a)",
+          "norm_id": "1A",
+          "question_topic": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+          "max_marks": 8.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 2.5,
+          "raw_ai_marks": 2.39,
+          "diff": 2.5,
+          "student_answer_preview": "Off-topic answer: wrote about latency performance, functional addressing, signal data fetching, and address orientation instead of structured, semi-structured, and unstructured dat..."
+        },
+        {
+          "question_id": "Q1(b)",
+          "norm_id": "1B",
+          "question_topic": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+          "max_marks": 7.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 1.0,
+          "raw_ai_marks": 1.22,
+          "diff": 1.0,
+          "student_answer_preview": "Off-topic/irrelevant content without mentioning Descriptive, Diagnostic, Predictive, or Prescriptive analytics."
+        },
+        {
+          "question_id": "Q3(a)",
+          "norm_id": "3A",
+          "question_topic": "Explain YARN architecture, its daemons/components (ResourceManager, NodeManager, ApplicationMaster, Container), and YARN application workflow.",
+          "max_marks": 6.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 1.0,
+          "raw_ai_marks": 0.76,
+          "diff": 1.0,
+          "student_answer_preview": "Off-topic handshaking/virtual private network notes unrelated to YARN architecture or MapReduce."
+        },
+        {
+          "question_id": "Q3(b)",
+          "norm_id": "3B",
+          "question_topic": "Explain mutable and immutable collections in Scala (Map, Array, ArrayBuffer, List, ListBuffer) with Scala examples.",
+          "max_marks": 6.0,
+          "teacher_marks": 0.0,
+          "ai_marks": 1.0,
+          "raw_ai_marks": 1.15,
+          "diff": 1.0,
+          "student_answer_preview": "Incorrect comparison: claimed mutable is structured data with high data scattering and immutable is unstructured data with low data scattering; invalid Map syntax."
+        },
+        {
+          "question_id": "Q3(c)",
+          "norm_id": "3C",
+          "question_topic": "Explain the major challenges of Big Data and the 5 Vs (characteristics of Big Data).",
+          "max_marks": 3.0,
+          "teacher_marks": 3.0,
+          "ai_marks": 1.5,
+          "raw_ai_marks": 1.38,
+          "diff": -1.5,
+          "student_answer_preview": "Listed Big Data challenges including storage, scalability, data transfer, and 5 Vs."
+        }
+      ]
+    }
+  ]
+}

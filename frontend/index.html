@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="UniEval — Multi-University Answer Sheet Evaluation & Academic Assessment Portal" />
+  <title>Sign in | UniEval Academic Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261212" />
+</head>
+<body>
+
+<!-- ================================================================
+     DEDICATED FULL-SCREEN LOGIN & SIGNUP GATEWAY
+     ================================================================ -->
+<div id="auth-gateway-page" class="auth-gateway-screen" style="display:flex;min-height:100vh;">
+  <div class="auth-gateway-container">
+
+    <!-- Left: Product Highlights Panel -->
+    <div class="auth-gateway-brand">
+      <div class="auth-brand-badge">
+        <span></span> Multi-University Examination Portal
+      </div>
+
+      <div class="auth-brand-logo">
+        <div class="auth-logo-icon">
+          <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <div class="auth-logo-text">
+          UniEval
+        </div>
+      </div>
+
+      <h1 class="auth-brand-title">
+        Multi-University<br/>
+        <span class="grad-text">Answer Script Evaluation</span> Portal
+      </h1>
+
+      <p class="auth-brand-desc">
+        Centralized digital examination assessment portal built for universities, autonomous colleges, and academic departments. Sign in to evaluate scripts or access official student transcripts.
+      </p>
+
+      <ul class="auth-feature-list">
+        <li>
+          <span class="auth-feature-icon">
+            <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+          <div>
+            <strong>Complete script &amp; booklet evaluation</strong>
+            <span class="auth-feature-desc">Processes typed scripts, full question papers, multi-page handwritten booklets, and bulk class submissions.</span>
+          </div>
+        </li>
+        <li>
+          <span class="auth-feature-icon">
+            <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+          <div>
+            <strong>Side-by-side full answer comparison</strong>
+            <span class="auth-feature-desc">Displays full model keys alongside complete student responses, scanned sheets, covered concepts, and marks rationale.</span>
+          </div>
+        </li>
+        <li>
+          <span class="auth-feature-icon">
+            <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+          <div>
+            <strong>Configurable for any university</strong>
+            <span class="auth-feature-desc">Supports custom mark schemes, institutional gradebooks, PDF transcripts, and student re-evaluation appeals.</span>
+          </div>
+        </li>
+      </ul>
+
+      <div class="auth-system-status">
+        <div class="status-dot online" id="gateway-status-dot"></div>
+        <span id="gateway-status-label">Evaluation Engine Online • Persistent Storage Active</span>
+      </div>
+    </div>
+
+    <!-- Right: Authentication Card (Login & Signup) -->
+    <div class="auth-gateway-card">
+      <div class="auth-card-tabs" role="tablist">
+        <button type="button" class="auth-card-tab active" id="tab-btn-student" onclick="setGatewayAuthTab('student')">
+          Student
+        </button>
+        <button type="button" class="auth-card-tab" id="tab-btn-teacher" onclick="setGatewayAuthTab('teacher')">
+          Faculty
+        </button>
+        <button type="button" class="auth-card-tab" id="tab-btn-signup" onclick="setGatewayAuthTab('signup')">
+          Create account
+        </button>
+      </div>
+
+      <div class="auth-card-body">
+        <!-- University Selector Bar -->
+        <div class="form-group" style="margin-bottom:1.1rem;padding-bottom:1rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+          <label class="form-label" for="gw-university-select">University / Autonomous Institution <span class="req">*</span></label>
+          <select class="form-input" id="gw-university-select" onchange="handleGwUniversityChange(this.value)">
+            <option value="VTU|Visvesvaraya Technological University (VTU)">Visvesvaraya Technological University (VTU)</option>
+            <option value="NMIT|Nitte Meenakshi Institute of Technology">Nitte Meenakshi Institute of Technology</option>
+            <option value="AU|Anna University, Chennai">Anna University, Chennai</option>
+            <option value="MU|University of Mumbai">University of Mumbai</option>
+            <option value="DU|University of Delhi">University of Delhi</option>
+            <option value="AKTU|Dr. A.P.J. Abdul Kalam Technical University">Dr. A.P.J. Abdul Kalam Technical University (AKTU)</option>
+            <option value="SRMIST|SRM Institute of Science &amp; Technology">SRM Institute of Science &amp; Technology</option>
+            <option value="__CUSTOM__">Other University / Custom Institution...</option>
+          </select>
+          <input class="form-input" id="gw-custom-university" placeholder="Enter your University / Institution name" style="display:none;margin-top:0.5rem" />
+        </div>
+
+        <!-- Active Session Resume Banner (if already logged in) -->
+        <div id="active-session-banner" style="display:none"></div>
+
+        <div id="gateway-alerts"></div>
+
+        <!-- 1. STUDENT LOGIN FORM -->
+        <div class="gateway-tab-pane active" id="gateway-pane-student">
+          <div class="pane-intro">
+            <h3>Student Portal Login</h3>
+            <p>Enter your Student Roll Number / Username and password to view marks across all your subjects.</p>
+          </div>
+
+          <form onsubmit="handleGatewayLogin(event, 'student')" class="gateway-form">
+            <div class="form-group">
+              <label class="form-label">Student Roll Number or Username <span class="req">*</span></label>
+              <div class="input-with-icon">
+                <span class="input-icon">🎓</span>
+                <input class="form-input" id="gw-student-id" placeholder="e.g. 1NT23CB026 or CS101" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Password <span class="req">*</span></label>
+              <div class="input-with-icon">
+                <span class="input-icon">🔒</span>
+                <input class="form-input" type="password" id="gw-student-pw" placeholder="Enter your password" required />
+              </div>
+            </div>
+
+            <div class="form-row-between">
+              <label class="checkbox-label">
+                <input type="checkbox" checked />
+                <span>Keep me signed in on this device</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-gateway" id="btn-gw-student">
+              <div class="spinner" id="gw-student-spinner"></div>
+              <span>Sign in to Student Portal &rarr;</span>
+            </button>
+            <button type="button" class="btn btn-ghost btn-gateway" id="btn-demo-student" style="margin-top:0.6rem;width:100%;background:#f8fafc;border:1px solid #cbd5e1;color:#1e293b;font-weight:600;" onclick="fillAndLogin('student', 'CS101', 'student123')">
+              <span>Quick Student Demo Login (Aryan Sharma &middot; CS101)</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- 2. TEACHER LOGIN FORM -->
+        <div class="gateway-tab-pane" id="gateway-pane-teacher" style="display:none">
+          <div class="pane-intro">
+            <h3>Teacher &amp; Faculty Login</h3>
+            <p>Enter your faculty username or email to access the Answer Sheet Evaluation Suite.</p>
+          </div>
+
+          <form onsubmit="handleGatewayLogin(event, 'teacher')" class="gateway-form">
+            <div class="form-group">
+              <label class="form-label">Teacher Username or Email <span class="req">*</span></label>
+              <div class="input-with-icon">
+                <span class="input-icon">👨‍🏫</span>
+                <input class="form-input" id="gw-teacher-id" placeholder="e.g. teacher or alok.verma@university.edu" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Password <span class="req">*</span></label>
+              <div class="input-with-icon">
+                <span class="input-icon">🔒</span>
+                <input class="form-input" type="password" id="gw-teacher-pw" placeholder="Enter your password" required />
+              </div>
+            </div>
+
+            <div class="form-row-between">
+              <label class="checkbox-label">
+                <input type="checkbox" checked />
+                <span>Keep me signed in on this device</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-gateway" id="btn-gw-teacher">
+              <div class="spinner" id="gw-teacher-spinner"></div>
+              <span>Sign in to Faculty Workspace &rarr;</span>
+            </button>
+            <button type="button" class="btn btn-ghost btn-gateway" id="btn-demo-teacher" style="margin-top:0.6rem;width:100%;background:#f8fafc;border:1px solid #cbd5e1;color:#1e293b;font-weight:600;" onclick="fillAndLogin('teacher', 'teacher', 'admin123')">
+              <span>Quick Faculty Demo Login (Dr. Alok Verma &middot; teacher)</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- 3. SIGNUP FORM -->
+        <div class="gateway-tab-pane" id="gateway-pane-signup" style="display:none">
+          <div class="pane-intro">
+            <h3>Create New Account</h3>
+            <p>Register as a student to check grades or as a teacher to evaluate answer sheets.</p>
+          </div>
+
+          <form onsubmit="handleGatewaySignup(event)" class="gateway-form">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem">
+              <div class="form-group">
+                <label class="form-label">Account Role <span class="req">*</span></label>
+                <select class="form-input" id="gw-reg-role" onchange="toggleGwRegFields(this.value)">
+                  <option value="student">🎓 Student Account</option>
+                  <option value="teacher">👨‍🏫 Teacher Account</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Full Name <span class="req">*</span></label>
+                <input class="form-input" id="gw-reg-fullname" placeholder="e.g. Rahul Sharma" required />
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem">
+              <div class="form-group">
+                <label class="form-label">Username <span class="req">*</span></label>
+                <input class="form-input" id="gw-reg-username" placeholder="e.g. rahul_s" required />
+              </div>
+              <div class="form-group" id="gw-reg-roll-group">
+                <label class="form-label">Student Roll Number <span class="req">*</span></label>
+                <input class="form-input" id="gw-reg-studentid" placeholder="e.g. CS106" required />
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem">
+              <div class="form-group">
+                <label class="form-label">Department</label>
+                <input class="form-input" id="gw-reg-department" placeholder="Computer Science &amp; Engineering" value="Computer Science &amp; Engineering" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email (Optional)</label>
+                <input class="form-input" type="email" id="gw-reg-email" placeholder="e.g. rahul@student.edu" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Create Password <span class="req">*</span></label>
+              <input class="form-input" type="password" id="gw-reg-password" placeholder="Min. 6 characters" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-gateway" id="btn-gw-signup">
+              <div class="spinner" id="gw-signup-spinner"></div>
+              <span>✨ Create Account &amp; Access Dashboard &rarr;</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/api.js?v=20261212"></script>
+<script src="js/ui.js?v=20261212"></script>
+<script src="js/auth.js?v=20261212"></script>
+<script src="js/login.js?v=20261212"></script>
+</body>
+</html>

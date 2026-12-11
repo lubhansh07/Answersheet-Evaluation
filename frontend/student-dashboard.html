@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="UniEval Student Portal — View Multi-Subject Exam Marks, Detailed AI Rubric Feedback, and Download Verified Transcripts." />
+  <title>Student Marks Portal | UniEval Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261212" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <!-- SVG gradient defs (hidden) -->
+  <svg style="width:0;height:0;position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#34d399"/>
+      </linearGradient>
+      <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#4f46e5"/>
+        <stop offset="100%" stop-color="#818cf8"/>
+      </linearGradient>
+      <linearGradient id="grad-yellow" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f59e0b"/>
+        <stop offset="100%" stop-color="#fcd34d"/>
+      </linearGradient>
+      <linearGradient id="grad-red" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#ef4444"/>
+        <stop offset="100%" stop-color="#fca5a5"/>
+      </linearGradient>
+    </defs>
+  </svg>
+</head>
+<body>
+
+<div class="app-layout">
+  <!-- Dynamic Sidebar -->
+  <aside class="app-sidebar" id="app-sidebar"></aside>
+
+  <!-- Main View -->
+  <div class="app-main-view">
+    <!-- Topbar -->
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn-mobile-sidebar-toggle" id="mobile-sidebar-toggle" aria-label="Toggle Sidebar Menu">
+        </button>
+        <span class="topbar-page-title">Student Marks &amp; Multi-Subject Transcript</span>
+      </div>
+      <div class="topbar-right">
+        <button type="button" class="btn btn-primary btn-sm" onclick="exportStudentTranscriptCsv()">
+          <span>Export Transcript (CSV)</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Body -->
+    <main class="app-content-body">
+
+      <!-- University Affiliation Meta Strip -->
+      <div class="univ-meta-strip" style="margin-bottom:1.5rem">
+        <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap">
+          <span class="univ-badge-code" data-univ-code>VTU</span>
+          <span style="font-size:0.88rem;font-weight:600;color:#ffffff" data-univ-name>Visvesvaraya Technological University (VTU)</span>
+          <span style="font-size:0.78rem;color:#94a3b8">• Student Examination Scorecard Portal</span>
+        </div>
+        <div style="font-size:0.78rem;color:#cbd5e1">Official Subject Breakdown &amp; Re-evaluation Appeals</div>
+      </div>
+
+      <!-- Lookup / Switcher Card -->
+      <div class="student-lookup-card" style="margin-bottom:1.75rem;">
+        <div class="student-lookup-header">
+          <div>
+            <h3 style="font-family:var(--font-head);font-size:1.15rem;font-weight:700;color:#ffffff;margin-bottom:0.2rem">
+              Academic Student Profile Lookup
+            </h3>
+            <p style="font-size:0.85rem;color:#94a3b8;margin:0">
+              Search any student by roll number or USN to view evaluated subjects and question-level briefs.
+            </p>
+          </div>
+        </div>
+
+        <form onsubmit="event.preventDefault(); handleStudentLookupSubmit();" style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;margin-top:0.75rem;">
+          <div style="flex:1;min-width:240px;position:relative">
+            <input class="form-input" id="student-lookup-input" placeholder="Enter Roll Number or USN (e.g. CS101, 1NT17CS138, or Aryan)" value="CS101" style="width:100%" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm" id="btn-search-student">
+            <span>Fetch Enrolled Subjects</span>
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="exportStudentTranscriptCsv()" title="Export CSV summary of all marks">
+            <span>Download Transcript CSV</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Loading State -->
+      <div id="student-portal-loading" style="display:none;text-align:center;padding:3rem 0;">
+        <div class="spinner" style="display:inline-block;width:36px;height:36px;border-width:3px;"></div>
+        <div style="margin-top:1rem;color:var(--text-muted);font-weight:600">Loading student transcript &amp; subject evaluation records...</div>
+      </div>
+
+      <!-- Student Overview Summary Card -->
+      <div id="student-overview-card" class="student-overview-card" style="display:none">
+        <div class="student-profile-header">
+          <div class="student-avatar-big" id="student-avatar-letter">S</div>
+          <div class="student-meta-info">
+            <div class="student-name-big" id="student-view-name">Loading…</div>
+            <div class="student-dept-tag">
+              <span id="student-view-id">Roll No: CS101</span> •
+              <span id="student-view-dept">Computer Science &amp; Engineering</span> •
+              <span class="badge-status-verified">Academic Records Verified</span>
+            </div>
+          </div>
+          <div class="student-rank-badge" id="student-rank-badge">
+            <span>Distinction Status</span>
+          </div>
+        </div>
+
+        <!-- KPI Metric Cards Grid -->
+        <div class="student-kpi-grid">
+          <div class="student-kpi-item">
+            <div class="kpi-label">Enrolled Evaluated Subjects</div>
+            <div class="kpi-value grad-text" id="kpi-total-subjects">0</div>
+            <div class="kpi-sub">Full Multi-Subject Profile</div>
+          </div>
+
+          <div class="student-kpi-item">
+            <div class="kpi-label">Cumulative Overall Average</div>
+            <div class="kpi-value text-green" id="kpi-avg-score">0%</div>
+            <div class="kpi-sub">Across All Exam Papers</div>
+          </div>
+
+          <div class="student-kpi-item">
+            <div class="kpi-label">CGPA Equivalent</div>
+            <div class="kpi-value text-blue" id="kpi-cgpa">0.0 / 10.0</div>
+            <div class="kpi-sub">10-Point Grading Scale</div>
+          </div>
+
+          <div class="student-kpi-item">
+            <div class="kpi-label">Top Performing Subject</div>
+            <div class="kpi-value text-purple" id="kpi-top-subject" style="font-size:1.25rem;line-height:1.2">—</div>
+            <div class="kpi-sub" id="kpi-top-score">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Performance Comparison Chart Card -->
+      <div class="gradebook-chart-card" id="student-chart-card" style="margin:1.75rem 0;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;flex-wrap:wrap;gap:0.5rem">
+          <div>
+            <h3 style="font-family:var(--font-head);font-size:1.1rem;font-weight:700;color:#ffffff;margin:0">
+              Subject-Wise Performance Comparison
+            </h3>
+            <p style="font-size:0.8rem;color:#94a3b8;margin:0.15rem 0 0 0">Percentage achieved across evaluated courses</p>
+          </div>
+        </div>
+        <div style="height:240px;position:relative">
+          <canvas id="student-subjects-chart"></canvas>
+        </div>
+      </div>
+
+      <!-- Subjects Grid Header -->
+      <div id="student-subjects-header" style="display:none;margin:2rem 0 1.25rem 0;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+        <div>
+          <h3 style="font-family:var(--font-head);font-size:1.4rem;font-weight:800;color:#ffffff">
+            Enrolled Subject Evaluation Reports (<span id="subject-count-badge">0</span>)
+          </h3>
+          <p style="font-size:0.85rem;color:#94a3b8;margin:0">
+            Review question-level scoring, per-question answer briefs, full written comparisons, and official PDF scorecards.
+          </p>
+        </div>
+      </div>
+
+      <!-- Subjects List / Cards Container -->
+      <div id="student-subjects-container" class="student-subjects-grid"></div>
+
+      <!-- Empty State Alert -->
+      <div id="student-empty-state" class="student-empty-box" style="display:none">
+        <h3 style="font-family:var(--font-head);font-size:1.25rem;color:#ffffff;margin-bottom:0.35rem">No Evaluated Subject Records Found</h3>
+        <p style="color:#94a3b8;font-size:0.9rem;max-width:500px;margin:0 auto">
+          No evaluation records were found for this roll number. Check the roll number and try again.
+        </p>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- STUDENT DETAIL BREAKDOWN MODAL -->
+<div class="modal-backdrop" id="student-detail-modal" style="display:none">
+  <div class="modal-content modal-lg">
+    <div class="modal-header">
+      <div>
+        <div class="modal-title" id="modal-student-name" style="color:#ffffff;font-size:1.2rem;font-weight:700">Student Breakdown</div>
+        <div class="modal-sub" id="modal-exam-title" style="color:#94a3b8;font-size:0.85rem">Subject Assessment Details</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem">
+        <span class="grade-pill" id="modal-grade-pill">Grade A</span>
+        <button type="button" class="modal-close-btn" onclick="closeStudentDetailModal()"></button>
+      </div>
+    </div>
+    <div class="modal-body" id="modal-student-body">
+      <div style="text-align:center;padding:2rem;color:#94a3b8">Loading question breakdown...</div>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-ghost" onclick="closeStudentDetailModal()">Close</button>
+      <button type="button" class="btn btn-primary" id="modal-export-pdf-btn">Download PDF Report</button>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/api.js?v=20261212"></script>
+<script src="js/charts.js?v=20261212"></script>
+<script src="js/ui.js?v=20261212"></script>
+<script src="js/auth.js?v=20261212"></script>
+<script src="js/sidebar.js?v=20261212"></script>
+<script src="js/main.js?v=20261212"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const user = requireAuth(['student', 'teacher']);
+    if (!user) return;
+
+    const isStudent = user.role === 'student';
+    renderAppSidebar(isStudent ? 'student-home' : 'gradebook');
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const rollParam = urlParams.get('roll');
+    const targetRoll = (!isStudent && rollParam) ? rollParam : (isStudent ? (user.student_id || user.username || 'CS101') : 'CS101');
+    const searchInput = document.getElementById('student-lookup-input');
+    if (searchInput) searchInput.value = targetRoll;
+
+    loadStudentMarks(targetRoll);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="UniEval — Answer Sheet Evaluation Workspace for Typed and Handwritten Exams." />
+  <title>Answer Sheet Evaluation | UniEval Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261212" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <!-- SVG gradient defs (hidden) -->
+  <svg style="width:0;height:0;position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#34d399"/>
+      </linearGradient>
+      <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#4f46e5"/>
+        <stop offset="100%" stop-color="#818cf8"/>
+      </linearGradient>
+      <linearGradient id="grad-yellow" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f59e0b"/>
+        <stop offset="100%" stop-color="#fcd34d"/>
+      </linearGradient>
+      <linearGradient id="grad-red" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#ef4444"/>
+        <stop offset="100%" stop-color="#fca5a5"/>
+      </linearGradient>
+    </defs>
+  </svg>
+</head>
+<body>
+
+<div class="app-layout">
+  <!-- Dynamic Sidebar -->
+  <aside class="app-sidebar" id="app-sidebar"></aside>
+
+  <!-- Main View -->
+  <div class="app-main-view">
+    <!-- Topbar -->
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn-mobile-sidebar-toggle" id="mobile-sidebar-toggle" aria-label="Toggle Sidebar Menu">
+          ☰
+        </button>
+        <span class="topbar-page-title">Answer Sheet Evaluation</span>
+      </div>
+      <div class="topbar-right">
+        <a href="gradebook.html" class="btn btn-ghost btn-sm">
+          <span>Gradebook</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Page Body -->
+    <main class="app-content-body">
+
+      <!-- Section Header -->
+      <div class="page-header">
+        <div class="section-label">Faculty Evaluation Workspace</div>
+        <h1>Answer Sheet Evaluation</h1>
+        <p>
+          Select typed or handwritten evaluation mode below. Every attempted question is scored against the model key with full answer comparison and structured briefs.
+        </p>
+      </div>
+
+      <div class="univ-meta-strip">
+        <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap">
+          <span class="univ-badge-code" data-univ-code>VTU</span>
+          <span style="font-size:0.88rem;font-weight:600;color:#ffffff" data-univ-name>Visvesvaraya Technological University (VTU)</span>
+          <span style="font-size:0.78rem;color:#94a3b8">• Centralized Examination Evaluation</span>
+        </div>
+        <div style="font-size:0.78rem;color:#cbd5e1">Variable-Mark Rubrics &bull; Full Answer Comparison</div>
+      </div>
+
+      <!-- Evaluation Card Container -->
+      <div class="eval-card">
+
+        <!-- Answer Sheet Mode & Sub-Option Selector -->
+        <div class="eval-mode-bar">
+          <div class="eval-mode-switch" role="tablist" aria-label="Answer sheet type">
+            <button type="button" class="eval-mode-btn active" data-mode="typed" role="tab" aria-selected="true">
+              <span class="eval-mode-icon">
+                <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"/></svg>
+              </span>
+              <span class="eval-mode-text">
+                <span class="eval-mode-title">Typed Answer Sheet</span>
+                <span class="eval-mode-sub">Answers typed or pasted as text</span>
+              </span>
+            </button>
+            <button type="button" class="eval-mode-btn" data-mode="handwritten" role="tab" aria-selected="false">
+              <span class="eval-mode-icon">
+                <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </span>
+              <span class="eval-mode-text">
+                <span class="eval-mode-title">Handwritten Answer Sheet</span>
+                <span class="eval-mode-sub">Scanned pages, photos or PDF booklets read with OCR</span>
+              </span>
+            </button>
+          </div>
+          <div class="eval-submodes" data-mode-group="typed" role="tablist">
+            <span class="eval-submodes-label">Evaluate</span>
+            <button type="button" class="eval-tab active" data-target="text" role="tab" aria-selected="true">Single Question</button>
+            <button type="button" class="eval-tab" data-target="batch" role="tab" aria-selected="false">Full Question Paper</button>
+          </div>
+          <div class="eval-submodes" data-mode-group="handwritten" role="tablist" hidden>
+            <span class="eval-submodes-label">Evaluate</span>
+            <button type="button" class="eval-tab" data-target="booklet" role="tab" aria-selected="false">Complete Answer Booklet</button>
+            <button type="button" class="eval-tab" data-target="class-batch" role="tab" aria-selected="false">Entire Class (Bulk Upload)</button>
+          </div>
+        </div>
+
+        <!-- 1. TEXT EVALUATION PANEL -->
+        <div class="eval-panel active" id="panel-text">
+          <div class="eval-panel-header">
+            <div>
+              <h3>Single Question</h3>
+              <p>Paste the answer key and the student's typed answer to get marks, an answer brief and feedback.</p>
+            </div>
+          </div>
+
+          <div id="text-alerts"></div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="text-student-name">Student Name / Roll No.</label>
+              <input class="form-input" id="text-student-name" placeholder="Student name or roll number" value="" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="text-exam-name">Subject / Exam Title</label>
+              <input class="form-input" id="text-exam-name" placeholder="e.g. Machine Learning — Mid-semester exam" value="" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="text-question">Question Description <span class="req">*</span></label>
+            <textarea class="form-textarea" id="text-question" rows="2" placeholder="Enter the question statement..."></textarea>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <div class="label-with-badge">
+                <label class="form-label" for="text-model-answer">Model Answer (Key) <span class="req">*</span></label>
+                <span class="badge-pill badge-primary">Teacher Reference</span>
+              </div>
+              <textarea class="form-textarea code-look" id="text-model-answer" rows="7" placeholder="Paste the reference answer..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <div class="label-with-badge">
+                <label class="form-label" for="text-student-answer">Student's Submitted Answer <span class="req">*</span></label>
+                <span class="badge-pill badge-cyan">Student Submission</span>
+              </div>
+              <textarea class="form-textarea code-look" id="text-student-answer" rows="7" placeholder="Paste the student's answer..."></textarea>
+            </div>
+          </div>
+
+          <!-- Advanced Rubric Settings Collapsible -->
+          <div class="rubric-toggle-bar">
+            <label class="checkbox-label">
+              <input type="checkbox" id="text-rubric-toggle" onchange="toggleRubricPanel('text')" />
+              <span>Customize rubric weights</span>
+            </label>
+          </div>
+
+          <div class="rubric-panel" id="text-rubric-panel" style="display:none">
+            <div class="rubric-grid">
+              <div class="rubric-slider-group">
+                <label>Semantic Similarity Weight: <span id="text-sim-val">50</span>%</label>
+                <input type="range" class="rubric-range" id="text-w-sim" min="10" max="80" value="50" oninput="document.getElementById('text-sim-val').textContent = this.value" />
+              </div>
+              <div class="rubric-slider-group">
+                <label>Keyword Coverage Weight: <span id="text-kw-val">35</span>%</label>
+                <input type="range" class="rubric-range" id="text-w-kw" min="10" max="60" value="35" oninput="document.getElementById('text-kw-val').textContent = this.value" />
+              </div>
+              <div class="rubric-slider-group">
+                <label>Length &amp; Structure Adequacy: <span id="text-len-val">15</span>%</label>
+                <input type="range" class="rubric-range" id="text-w-len" min="5" max="40" value="15" oninput="document.getElementById('text-len-val').textContent = this.value" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <div class="marks-input-group">
+              <label for="text-max-marks">Maximum Marks:</label>
+              <input type="number" id="text-max-marks" value="10" min="1" max="100" class="input-marks" />
+            </div>
+            <div class="btn-group">
+              <button type="button" class="btn btn-ghost" onclick="clearTextForm()">Clear Fields</button>
+              <button type="button" class="btn btn-primary" id="text-submit-btn" onclick="submitTextEval()">
+                <div class="spinner" id="text-spinner"></div>
+                <span>Evaluate Answer</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="text-result-box" class="result-box"></div>
+        </div>
+
+        <!-- 2. MULTI-QUESTION BATCH PANEL -->
+        <div class="eval-panel" id="panel-batch">
+          <div class="eval-panel-header">
+            <div>
+              <h3>Full Question Paper (<span id="batch-count">0</span> questions)</h3>
+              <p>Add each question with its own maximum marks; the whole paper is graded at once.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="addBatchQuestion()">+ Add Another Question</button>
+          </div>
+
+          <div id="batch-alerts"></div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="batch-student-name">Student Name / Roll No.</label>
+              <input class="form-input" id="batch-student-name" placeholder="Student name or roll number" value="" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="batch-exam-name">Exam / Subject Title</label>
+              <input class="form-input" id="batch-exam-name" placeholder="e.g. Operating Systems — Final exam" value="" />
+            </div>
+          </div>
+
+          <div id="batch-questions"></div>
+
+          <div class="form-footer">
+            <div class="btn-group" style="margin-left:auto">
+              <button type="button" class="btn btn-ghost" onclick="clearBatchForm()">Clear All</button>
+              <button type="button" class="btn btn-primary" id="batch-submit-btn" onclick="submitBatchEval()">
+                <div class="spinner" id="batch-spinner"></div>
+                <span>Evaluate Paper</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="batch-result-box" class="result-box"></div>
+        </div>
+
+        <!-- 4. BOOKLET INGESTION PANEL -->
+        <div class="eval-panel" id="panel-booklet">
+          <div class="eval-panel-header">
+            <div>
+              <h3>Complete Answer Booklet</h3>
+              <p>Upload the answer key and the student's full booklet. Sub-questions (1a, 1b, 2a…) are detected and graded with their own marks.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="loadBdaPreset('booklet')">
+              Load Sample Syllabus Key
+            </button>
+          </div>
+
+          <div id="booklet-alerts"></div>
+
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label class="form-label" for="booklet-student-name">Student Name</label>
+              <input class="form-input" id="booklet-student-name" placeholder="Student name" value="" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="booklet-roll-no">Roll No. / USN</label>
+              <input class="form-input" id="booklet-roll-no" placeholder="Roll number or USN" value="" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="booklet-exam-name">Subject / Exam Title</label>
+              <input class="form-input" id="booklet-exam-name" placeholder="e.g. Big Data Analytics (17CS61)" value="" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <!-- Model Paper Upload -->
+            <div class="form-group">
+              <label class="form-label">1. Model Question Paper / Answer Key <span class="req">*</span></label>
+              <div class="upload-zone upload-zone-sm" id="booklet-model-zone">
+                <svg class="nav-svg upload-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div class="upload-title">Select Model Answer Key (PDF / Doc / Image)</div>
+                <input type="file" id="booklet-model-file" accept=".pdf,.png,.jpg,.jpeg,.docx,.txt" onchange="handleBookletModelSelect(this)" />
+              </div>
+              <div class="upload-preview" id="booklet-model-preview">
+                <span class="preview-name" id="booklet-model-name"></span>
+                <span class="preview-size" id="booklet-model-size" style="font-size:0.75rem;color:var(--text-muted);margin-left:auto;margin-right:0.5rem"></span>
+                <button type="button" class="btn-clear-file" onclick="clearBookletModelFile()">Remove</button>
+              </div>
+              <textarea class="form-textarea code-look" id="booklet-model-text" rows="3" style="margin-top:0.5rem;font-size:0.78rem" placeholder="Or paste/auto-load formatted Model Answer Key text here (supports [8 Marks] per question)..."></textarea>
+            </div>
+
+            <!-- Student Booklet Upload -->
+            <div class="form-group">
+              <label class="form-label">2. Student Multi-Page Answer Booklet <span class="req">*</span></label>
+              <div class="upload-zone upload-zone-sm" id="booklet-student-zone">
+                <svg class="nav-svg upload-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div class="upload-title">Select Student Booklet (Multi-page PDF / Image)</div>
+                <input type="file" id="booklet-student-file" accept=".pdf,.png,.jpg,.jpeg,.docx,.txt" onchange="handleBookletStudentSelect(this)" />
+              </div>
+              <div class="upload-preview" id="booklet-student-preview">
+                <span class="preview-name" id="booklet-student-file-name"></span>
+                <span class="preview-size" id="booklet-student-size" style="font-size:0.75rem;color:var(--text-muted);margin-left:auto;margin-right:0.5rem"></span>
+                <button type="button" class="btn-clear-file" onclick="clearBookletStudentFile()">Remove</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="booklet-custom-marks">Custom Marks Per Question (Variable Scheme)</label>
+              <input class="form-input" id="booklet-custom-marks" placeholder="e.g. 1A:8, 1B:7, 2A:7, 2B:3, 2C:5, 3A:6, 3B:6, 3C:3" />
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-end;gap:0.75rem">
+              <div style="flex:1">
+                <label class="form-label" for="booklet-marks-per-q">Default Marks / Q (Fallback)</label>
+                <input type="number" id="booklet-marks-per-q" value="7" min="1" max="100" class="form-input" />
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="previewBookletMarksSchema()" style="height:42px">
+                Preview marks scheme
+              </button>
+            </div>
+          </div>
+
+          <div id="booklet-schema-container" style="display:none;margin-bottom:1rem"></div>
+
+          <div class="form-footer">
+            <div class="btn-group" style="margin-left:auto">
+              <button type="button" class="btn btn-ghost" onclick="clearBookletForm()">Clear</button>
+              <button type="button" class="btn btn-primary" id="booklet-submit-btn" onclick="submitBookletEval()">
+                <div class="spinner" id="booklet-spinner"></div>
+                <span>Evaluate Booklet</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="booklet-result-box" class="result-box"></div>
+        </div>
+
+        <!-- 5. CLASSROOM BATCH PANEL -->
+        <div class="eval-panel" id="panel-class-batch">
+          <div class="eval-panel-header">
+            <div>
+              <h3>Entire Class — Bulk Upload</h3>
+              <p>Upload one answer key and every student's sheet to grade the whole class in one run.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="loadBdaPreset('class')">
+              Load Sample Syllabus Key
+            </button>
+          </div>
+
+          <div id="class-batch-alerts"></div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="class-subject-name">Subject / Course Name <span class="req">*</span></label>
+              <input class="form-input" id="class-subject-name" placeholder="Subject or course name" value="" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="class-exam-title">Exam Assessment Title</label>
+              <input class="form-input" id="class-exam-title" placeholder="e.g. Mid-semester examination" value="" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label">1. Model Answer Key (PDF / Doc / Image / Text) <span class="req">*</span></label>
+              <div class="upload-zone upload-zone-sm" id="class-model-zone">
+                <svg class="nav-svg upload-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div class="upload-title">Select Single Model Key</div>
+                <input type="file" id="class-model-file" accept=".pdf,.png,.jpg,.jpeg,.docx,.txt" onchange="handleClassModelSelect(this)" />
+              </div>
+              <div class="upload-preview" id="class-model-preview">
+                <span class="preview-name" id="class-model-name"></span>
+                <span class="preview-size" id="class-model-size" style="font-size:0.75rem;color:var(--text-muted);margin-left:auto;margin-right:0.5rem"></span>
+                <button type="button" class="btn-clear-file" onclick="clearClassModelFile()">Remove</button>
+              </div>
+              <textarea class="form-textarea code-look" id="class-model-text" rows="3" style="margin-top:0.5rem;font-size:0.78rem" placeholder="Or paste/auto-load Model Answer Key text here..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">2. Multi-Student Submissions (Select Multiple PDFs / Images) <span class="req">*</span></label>
+              <div class="upload-zone upload-zone-sm" id="class-students-zone">
+                <svg class="nav-svg upload-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div class="upload-title">Select All Student Answer Sheets</div>
+                <input type="file" id="class-students-files" multiple accept=".pdf,.png,.jpg,.jpeg,.docx,.txt" onchange="handleClassStudentsSelect(this)" />
+              </div>
+              <div class="upload-preview" id="class-students-preview">
+                <span class="preview-name" id="class-students-count">0 files selected</span>
+                <button type="button" class="btn-clear-file" onclick="clearClassStudentsFiles()">Remove</button>
+              </div>
+              <div id="class-students-list" style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;"></div>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="class-custom-marks">Custom Marks Per Question (Variable Scheme)</label>
+              <input class="form-input" id="class-custom-marks" placeholder="e.g. 1A:8, 1B:7, 2A:7, 2B:3, 2C:5, 3A:6, 3B:6, 3C:3" />
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-end;gap:0.75rem">
+              <div style="flex:1">
+                <label class="form-label" for="class-marks-per-q">Default Marks / Q (Fallback)</label>
+                <input type="number" id="class-marks-per-q" value="7" min="1" max="100" class="form-input" />
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="previewClassMarksSchema()" style="height:42px">
+                Preview marks scheme
+              </button>
+            </div>
+          </div>
+
+          <div id="class-schema-container" style="display:none;margin-bottom:1rem"></div>
+
+          <div class="form-footer">
+            <div class="btn-group" style="margin-left:auto">
+              <button type="button" class="btn btn-ghost" onclick="clearClassBatchForm()">Clear</button>
+              <button type="button" class="btn btn-primary" id="class-batch-submit-btn" onclick="submitClassBatchEval()">
+                <div class="spinner" id="class-batch-spinner"></div>
+                <span>Evaluate Class</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="class-batch-result-box" class="result-box"></div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- STUDENT DETAIL BREAKDOWN MODAL -->
+<div class="modal-backdrop" id="student-detail-modal" style="display:none">
+  <div class="modal-content modal-lg">
+    <div class="modal-header">
+      <div>
+        <div class="modal-title" id="modal-student-name" style="color:#ffffff;font-size:1.2rem;font-weight:700">Student Breakdown</div>
+        <div class="modal-sub" id="modal-exam-title" style="color:#94a3b8;font-size:0.85rem">Subject Assessment Details</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem">
+        <span class="grade-pill" id="modal-grade-pill">Grade A</span>
+        <button type="button" class="modal-close-btn" onclick="closeStudentDetailModal()">✕</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modal-student-body">
+      <div style="text-align:center;padding:2rem;color:#94a3b8">Loading question breakdown...</div>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-ghost" onclick="closeStudentDetailModal()">Close</button>
+      <button type="button" class="btn btn-primary" id="modal-export-pdf-btn">📄 Download PDF Report</button>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/api.js?v=20261212"></script>
+<script src="js/charts.js?v=20261212"></script>
+<script src="js/ui.js?v=20261212"></script>
+<script src="js/auth.js?v=20261212"></script>
+<script src="js/sidebar.js?v=20261212"></script>
+<script src="js/main.js?v=20261212"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Route guard: requires teacher authentication
+    const user = requireAuth(['teacher']);
+    if (!user) return;
+
+    // Render sidebar
+    renderAppSidebar('evaluate');
+
+    // Add first batch question if empty
+    if (typeof addBatchQuestion === 'function') {
+      addBatchQuestion();
+    }
+  });
+
+  function toggleRubricPanel(prefix) {
+    const toggle = document.getElementById(`${prefix}-rubric-toggle`);
+    const panel = document.getElementById(`${prefix}-rubric-panel`);
+    if (toggle && panel) {
+      panel.style.display = toggle.checked ? 'block' : 'none';
+    }
+  }
+</script>
+</body>
+</html>

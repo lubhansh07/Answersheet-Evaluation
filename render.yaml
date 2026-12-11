@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: unieval-answer-evaluation
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: UNIEVAL_DISABLE_EASYOCR
+        value: "1"
+      # Optional: Add MONGODB_URI in Render Dashboard for persistent MongoDB Atlas storage

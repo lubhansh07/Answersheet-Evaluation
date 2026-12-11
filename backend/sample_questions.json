@@ -1,0 +1,39 @@
+{
+  "sample_questions": [
+    {
+      "id": 1,
+      "subject": "Computer Science",
+      "question": "What is machine learning?",
+      "model_answer": "Machine learning is a subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. Machine learning algorithms build a mathematical model based on sample data, known as training data, in order to make predictions or decisions.",
+      "max_marks": 10
+    },
+    {
+      "id": 2,
+      "subject": "Computer Science",
+      "question": "What is the difference between supervised and unsupervised learning?",
+      "model_answer": "Supervised learning uses labeled training data where the algorithm learns from input-output pairs, making predictions on new data. Examples include classification and regression. Unsupervised learning uses unlabeled data and the algorithm tries to find hidden patterns or intrinsic structures in input data. Examples include clustering and dimensionality reduction. The key difference is the presence or absence of labeled training examples.",
+      "max_marks": 10
+    },
+    {
+      "id": 3,
+      "subject": "Computer Science",
+      "question": "Explain the concept of Natural Language Processing (NLP).",
+      "model_answer": "Natural Language Processing (NLP) is a branch of artificial intelligence that deals with the interaction between computers and humans using natural language. It enables computers to understand, interpret, and generate human language in a valuable way. NLP combines computational linguistics with statistical, machine learning, and deep learning models. Key tasks include sentiment analysis, text classification, machine translation, named entity recognition, and text summarization.",
+      "max_marks": 10
+    },
+    {
+      "id": 4,
+      "subject": "Computer Science",
+      "question": "What is TF-IDF and how is it used in text analysis?",
+      "model_answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a numerical statistic that reflects how important a word is to a document in a collection. TF measures how frequently a term appears in a document, while IDF measures how important the term is across all documents. Words that appear frequently in a specific document but rarely across the corpus get higher scores. TF-IDF is widely used in information retrieval, text mining, and as a feature extraction technique for machine learning models.",
+      "max_marks": 10
+    },
+    {
+      "id": 5,
+      "subject": "Computer Science",
+      "question": "What is cosine similarity and how is it used to compare texts?",
+      "model_answer": "Cosine similarity is a metric used to measure how similar two documents or texts are, regardless of their size. It calculates the cosine of the angle between two non-zero vectors in a multi-dimensional space. A cosine similarity of 1 means the texts are identical in direction, while 0 means they are completely different. It is calculated as the dot product of two vectors divided by the product of their magnitudes. In text analysis, documents are first converted to vector representations such as TF-IDF vectors before computing cosine similarity.",
+      "max_marks": 10
+    }
+  ]
+}

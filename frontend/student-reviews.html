@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="Student Review & Re-evaluation Requests | UniEval Portal" />
+  <title>Request Marks Review | UniEval Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261212" />
+</head>
+<body>
+
+<div class="app-layout">
+  <!-- Dynamic Sidebar -->
+  <aside class="app-sidebar" id="app-sidebar"></aside>
+
+  <!-- Main View -->
+  <div class="app-main-view">
+    <!-- Topbar -->
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn-mobile-sidebar-toggle" id="mobile-sidebar-toggle" aria-label="Toggle Sidebar Menu">
+          </button>
+        <span class="topbar-page-title">Marks Review &amp; Re-evaluation Appeals</span>
+      </div>
+      <div class="topbar-right">
+        <a href="student-home.html" class="btn btn-ghost btn-sm">
+          <span>&larr; Back to My Marks</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Page Body -->
+    <main class="app-content-body">
+
+      <!-- Section Header -->
+      <div style="margin-bottom: 2rem;">
+        <div class="section-label">Academic Grievance &amp; Re-evaluation</div>
+        <h1 style="font-family:var(--font-head);font-size:2rem;font-weight:800;color:#ffffff;">
+          Submit Marks <span class="grad-text">Review Request</span>
+        </h1>
+        <p style="color:var(--text-dim);font-size:0.95rem;max-width:700px;margin-top:0.35rem;">
+          If you believe a question on your evaluated answer sheet was graded incorrectly or missed valid technical points, submit a formal appeal below. Your instructor will review the submission and provide written feedback.
+        </p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:start;" id="reviews-grid">
+        
+        <!-- FORM PANEL -->
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-xl);padding:1.75rem;">
+          <h3 style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:#ffffff;margin-bottom:1.25rem">
+            New Review Application
+          </h3>
+
+          <div id="review-form-alerts"></div>
+
+          <form onsubmit="handleReviewSubmit(event)" class="gateway-form">
+            <div class="form-group">
+              <label class="form-label">Subject / Course Name <span class="req">*</span></label>
+              <select class="form-input" id="review-subject-select" onchange="handleSubjectSelectChange()" required>
+                <option value="">Select Enrolled Subject...</option>
+                <option value="Big Data Analytics (17CS61)">Big Data Analytics (17CS61)</option>
+                <option value="Machine Learning">Machine Learning</option>
+                <option value="Data Structures & Algorithms">Data Structures &amp; Algorithms</option>
+                <option value="Operating Systems">Operating Systems</option>
+                <option value="Computer Networks">Computer Networks</option>
+                <option value="Database Management Systems">Database Management Systems</option>
+              </select>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem">
+              <div class="form-group">
+                <label class="form-label">Question Number <span class="req">*</span></label>
+                <input class="form-input" id="review-question-no" placeholder="e.g. Question 1 or All" value="Question 1" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Current Marks</label>
+                <input class="form-input" id="review-current-marks" placeholder="e.g. 8.5 / 10" value="8.5" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Detailed Reason for Re-evaluation <span class="req">*</span></label>
+              <textarea class="form-textarea" id="review-remarks" rows="4" placeholder="Explain clearly which technical points, diagrams, or formula steps were present in your answer sheet..." required>I have explained the mathematical derivation and three techniques to prevent overfitting in detail. Please re-check question 1.</textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="btn-submit-review" style="width:100%">
+              <div class="spinner" id="review-submit-spinner"></div>
+              <span>Submit Review Application to Faculty</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- TRACKER TABLE PANEL -->
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-xl);padding:1.75rem;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem;flex-wrap:wrap;gap:0.5rem">
+            <h3 style="font-family:var(--font-head);font-size:1.2rem;font-weight:700;color:#ffffff">
+              My Review Requests (<span id="my-reviews-count">0</span>)
+            </h3>
+            <button type="button" class="btn btn-ghost btn-sm" onclick="loadStudentReviewRequests()">Refresh</button>
+          </div>
+
+          <div id="my-reviews-list">
+            <div style="text-align:center;padding:2.5rem 1rem;color:var(--text-muted)">
+              Loading your submitted review requests...
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/api.js?v=20261212"></script>
+<script src="js/ui.js?v=20261212"></script>
+<script src="js/auth.js?v=20261212"></script>
+<script src="js/sidebar.js?v=20261212"></script>
+<script src="js/main.js?v=20261212"></script>
+
+<script>
+  let activeStudentUser = null;
+  let enrolledSubjectMap = {};
+  let selectedSubjectMaxMarks = 100.0;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Route guard: strictly student only
+    activeStudentUser = requireAuth(['student']);
+    if (!activeStudentUser) return;
+
+    // Render sidebar
+    renderAppSidebar('student-reviews');
+
+    // Load enrolled subjects for auto-filling marks + existing reviews
+    loadEnrolledSubjectsForReview();
+    loadStudentReviewRequests();
+  });
+
+  async function loadEnrolledSubjectsForReview() {
+    if (!activeStudentUser) return;
+    const select = document.getElementById('review-subject-select');
+    if (!select) return;
+    try {
+      const studentId = activeStudentUser.student_id || activeStudentUser.username || 'CS101';
+      const report = await apiGetStudentReport(studentId);
+      const records = report?.records || [];
+      if (records.length > 0) {
+        enrolledSubjectMap = {};
+        const seen = new Set();
+        const dynamicOpts = ['<option value="">Select Enrolled Subject...</option>'];
+        records.forEach(r => {
+          const sName = r.subject_name || 'Subject';
+          enrolledSubjectMap[sName] = r;
+          if (!seen.has(sName)) {
+            seen.add(sName);
+            dynamicOpts.push(`<option value="${escapeHtml(sName)}">${escapeHtml(sName)} (${r.total_obtained}/${r.total_max})</option>`);
+          }
+        });
+        if (!seen.has('Big Data Analytics (17CS61)')) {
+          dynamicOpts.push('<option value="Big Data Analytics (17CS61)">Big Data Analytics (17CS61)</option>');
+        }
+        select.innerHTML = dynamicOpts.join('');
+      }
+    } catch (e) {
+      // Keep fallback options silently
+    }
+  }
+
+  function handleSubjectSelectChange() {
+    const select = document.getElementById('review-subject-select');
+    const marksInput = document.getElementById('review-current-marks');
+    if (!select) return;
+    const rec = enrolledSubjectMap[select.value];
+    if (rec) {
+      selectedSubjectMaxMarks = parseFloat(rec.total_max) || 100.0;
+      if (marksInput && rec.total_obtained != null) {
+        marksInput.value = rec.total_obtained;
+      }
+    } else {
+      selectedSubjectMaxMarks = select.value.includes('Big Data Analytics') ? 30.0 : 100.0;
+    }
+  }
+
+  async function loadStudentReviewRequests() {
+    const listContainer = document.getElementById('my-reviews-list');
+    const countBadge = document.getElementById('my-reviews-count');
+    if (!listContainer || !activeStudentUser) return;
+
+    try {
+      const studentId = activeStudentUser.student_id || activeStudentUser.username || 'CS101';
+      const res = await apiGetStudentReviews(studentId);
+
+      if (res.success && res.reviews) {
+        if (countBadge) countBadge.textContent = res.reviews.length;
+
+        if (res.reviews.length === 0) {
+          listContainer.innerHTML = `
+            <div style="text-align:center;padding:2.5rem 1rem;color:var(--text-muted)">
+              <div style="font-size:2.5rem;margin-bottom:0.5rem">📝</div>
+              <div>No review requests submitted yet.</div>
+              <div style="font-size:0.82rem;margin-top:0.25rem">Submit an appeal on the left if you need marks re-evaluated.</div>
+            </div>
+          `;
+        } else {
+          listContainer.innerHTML = res.reviews.map(r => `
+            <div class="review-card">
+              <div class="review-header">
+                <div>
+                  <b style="color:#ffffff;font-size:1rem">${escapeHtml(r.subject_name)}</b>
+                  <span style="font-size:0.8rem;color:var(--text-muted);margin-left:0.5rem">(${escapeHtml(r.question_no || 'All')})</span>
+                </div>
+                <span class="review-status-pill ${r.status === 'Resolved' ? 'resolved' : 'pending'}">
+                  ${r.status === 'Resolved' ? '✓ Resolved' : '⏳ ' + r.status}
+                </span>
+              </div>
+
+              <div class="review-meta">
+                <div>
+                  <div style="font-size:0.75rem;color:var(--text-muted)">Current Marks</div>
+                  <div style="font-weight:700;color:var(--primary-light)">${r.current_marks} / ${r.max_marks}</div>
+                </div>
+                <div>
+                  <div style="font-size:0.75rem;color:var(--text-muted)">Submitted On</div>
+                  <div style="font-size:0.85rem;color:#cbd5e1">${r.created_at ? new Date(r.created_at).toLocaleDateString() : 'N/A'}</div>
+                </div>
+                ${r.updated_marks !== null && r.updated_marks !== undefined ? `
+                  <div>
+                    <div style="font-size:0.75rem;color:var(--text-muted)">Revised Marks</div>
+                    <div style="font-weight:700;color:#6ee7b7">${r.updated_marks} / ${r.max_marks}</div>
+                  </div>
+                ` : ''}
+              </div>
+
+              <div class="review-remarks-box">
+                <b>Your Reason:</b> "${escapeHtml(r.student_remarks)}"
+              </div>
+
+              ${r.teacher_remarks ? `
+                <div class="review-teacher-response">
+                  <b>Faculty Feedback (${escapeHtml(r.resolved_by || 'Teacher')}):</b> "${escapeHtml(r.teacher_remarks)}"
+                </div>
+              ` : ''}
+            </div>
+          `).join('');
+        }
+      }
+    } catch (err) {
+      listContainer.innerHTML = `<div class="alert alert-error">Failed to load reviews: ${escapeHtml(err.message)}</div>`;
+    }
+  }
+
+  async function handleReviewSubmit(e) {
+    e.preventDefault();
+    if (!activeStudentUser) return;
+
+    const alerts = document.getElementById('review-form-alerts');
+    const btn = document.getElementById('btn-submit-review');
+    const spinner = document.getElementById('review-submit-spinner');
+
+    const subject = document.getElementById('review-subject-select').value;
+    const questionNo = document.getElementById('review-question-no').value.trim();
+    const currentMarks = parseFloat(document.getElementById('review-current-marks').value) || 0;
+    const remarks = document.getElementById('review-remarks').value.trim();
+
+    if (!subject || !remarks) {
+      if (alerts) alerts.innerHTML = '<div class="alert alert-warning">Please select a subject and enter your reason.</div>';
+      return;
+    }
+
+    if (btn) btn.disabled = true;
+    if (spinner) spinner.style.display = 'inline-block';
+    if (alerts) alerts.innerHTML = '<div class="alert alert-info">Submitting your review application...</div>';
+
+    try {
+      const res = await apiSubmitReviewRequest({
+        student_id: activeStudentUser.student_id || activeStudentUser.username || 'CS101',
+        student_name: activeStudentUser.full_name || activeStudentUser.username || 'Student',
+        subject_name: subject,
+        question_no: questionNo,
+        current_marks: currentMarks,
+        max_marks: selectedSubjectMaxMarks || 100.0,
+        student_remarks: remarks
+      });
+
+      if (res.success) {
+        if (alerts) alerts.innerHTML = '<div class="alert alert-success">✓ Review request submitted successfully! Your teacher has been notified.</div>';
+        document.getElementById('review-remarks').value = '';
+        loadStudentReviewRequests();
+      } else {
+        if (alerts) alerts.innerHTML = `<div class="alert alert-error">${res.error || 'Failed to submit review request.'}</div>`;
+      }
+    } catch (err) {
+      if (alerts) alerts.innerHTML = `<div class="alert alert-error">${escapeHtml(err.message)}</div>`;
+    } finally {
+      if (btn) btn.disabled = false;
+      if (spinner) spinner.style.display = 'none';
+    }
+  }
+</script>
+</body>
+</html>

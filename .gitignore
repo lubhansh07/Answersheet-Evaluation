@@ -1,0 +1,20 @@
+# Python & virtual environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Runtime uploads and logs
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+
+# Heavy raw training datasets & presentation/reference archives (keep trained models in backend/models/)
+Dataset_Train/
+New folder (2)/
+scratch_new_folder/
+backend/scratch/
+extracted_*.txt

@@ -1,0 +1,425 @@
+{
+  "exam_info": {
+    "subject": "Big Data Analytics (17CS61)",
+    "exam_title": "MSE-1 Blue Book Examination",
+    "institution": "Nitte Meenakshi Institute of Technology",
+    "department": "Computer Science & Engineering (6th Sem Sec B)",
+    "faculty": "Ms. Archana Naik",
+    "total_exam_marks": 30.0,
+    "answer_key_files": [
+      "Answerkey.pdf",
+      "answerkey...pdf"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "Q1(a)",
+      "norm_id": "1A",
+      "max_marks": 8.0,
+      "question": "Explain the evolution of data and classify digital data (Structured, Semi-Structured, and Unstructured Data) with examples and sources.",
+      "model_answer": "Data analytics has evolved from relational, structured records on mainframes before the 1980s and RDBMS reporting in the 1980s-1990s to massive semi-structured and unstructured data from the internet, social media, and sensors from the 2000s onwards, requiring distributed Big Data technologies like Hadoop, HDFS, MapReduce, and YARN. Digital data is classified into three types: 1) Structured data: follows a predefined schema organized in rows, columns, attributes, and tuples, easily queried by SQL/computer programs; examples and sources include relational databases (MySQL, Oracle, DB2), spreadsheets (Excel), and OLTP systems. 2) Semi-structured data: does not conform to a rigid tabular schema, but uses tags, keys, or metadata markers to separate elements; examples and sources include XML, HTML, JSON, and email headers. 3) Unstructured data: has no predefined data model or fixed table structure (80-90% of organizational data) and requires specialized tools; examples include images, audio, video, text documents, social-media posts, chat messages, and presentations."
+    },
+    {
+      "question_id": "Q1(b)",
+      "norm_id": "1B",
+      "max_marks": 7.0,
+      "question": "Explain Big Data Analytics, its benefits, and the four types of analytics (Descriptive, Diagnostic, Predictive, Prescriptive) with examples.",
+      "model_answer": "Big Data Analytics is the process of examining large, varied datasets (high Volume, Velocity, Variety, Veracity, Value) beyond traditional database capabilities to discover patterns, correlations, and insights. Benefits include faster processing, deeper customer and operational insights, competitive advantage, faster decision-making, and better risk assessment. The four types of analytics progress in value and complexity: 1) Descriptive analytics ('What happened?'): summarizes historical data using reports, dashboards, and charts; example: Google Analytics tracking website visits and campaign results. 2) Diagnostic analytics ('Why did it happen?'): investigates causes behind outcomes by analyzing past metrics; example: examining why social-media engagement or sales declined. 3) Predictive analytics ('What is likely to happen?'): uses historical data and statistical/ML models to forecast future events; example: airline sensor predictive maintenance or forecasting customer churn/sales. 4) Prescriptive analytics ('What should we do?'): recommends optimal actions based on predictions and constraints; example: Google self-driving cars deciding actions or optimizing marketing budget allocation."
+    },
+    {
+      "question_id": "Q2(a)",
+      "norm_id": "2A",
+      "max_marks": 7.0,
+      "question": "Explain Hadoop core components (HDFS NameNode, DataNode, MapReduce JobTracker/TaskTracker) and the Hadoop ecosystem tools.",
+      "model_answer": "Hadoop consists of two core components: HDFS (Hadoop Distributed File System) for distributed fault-tolerant storage across commodity hardware, and MapReduce for parallel distributed data processing. In HDFS: files are split into large blocks (64MB/128MB) and replicated across nodes. The NameNode is the master node that maintains the filesystem namespace, directory tree, file-to-block mapping, and monitors DataNodes via periodic heartbeats and block reports. DataNodes are slave/worker nodes that store actual data blocks on local disks, serve read/write requests, and send heartbeats to the NameNode. In MapReduce: the JobTracker (master) schedules and monitors jobs across the cluster, while TaskTrackers (slaves) execute map and reduce tasks in parallel. Key Hadoop Ecosystem tools include Hive (SQL-like data warehousing), Pig (high-level data flow scripting), Sqoop (bulk transfer between RDBMS and Hadoop), HBase (distributed NoSQL column-family database), Flume (log/event ingestion), Oozie (workflow scheduler), and Mahout (scalable machine learning)."
+    },
+    {
+      "question_id": "Q2(b)",
+      "norm_id": "2B",
+      "max_marks": 3.0,
+      "question": "Write a Scala program to sort an integer list in ascending and descending order and sort a string list.",
+      "model_answer": "In Scala, lists are immutable and provide built-in sorting methods. sorted returns a new list in ascending order, and Ordering[Int].reverse or sortWith(_ > _) sorts in descending order: val numbers = List(23, 4, -34, 78, 90, 23); val ascending = numbers.sorted; val descending = numbers.sorted(Ordering[Int].reverse); val names = List(\"Usha\", \"Asha\", \"Archana\"); val sortedNames = names.sorted; println(ascending); println(descending); println(sortedNames)."
+    },
+    {
+      "question_id": "Q2(c)",
+      "norm_id": "2C",
+      "max_marks": 5.0,
+      "question": "Write a Scala object/program to search an element in a list (e.g. searching 'BDA') and sort a list of numbers.",
+      "model_answer": "In Scala, an object defines a main method to search and sort lists. Searching can use contains/indexOf or a recursive search function: object ListSearchSort { def main(args: Array[String]): Unit = { val nums = List(8, 5, 3, 6, 7); val subjects = List(\"APICD\", \"BDA\"); val found = subjects.contains(\"BDA\"); if (found) println(\"BDA found\") else println(\"Not found\"); val sortedNums = nums.sorted; println(sortedNums) } }."
+    },
+    {
+      "question_id": "Q3(a)",
+      "norm_id": "3A",
+      "max_marks": 6.0,
+      "question": "Explain YARN architecture, its daemons/components (ResourceManager, NodeManager, ApplicationMaster, Container), and YARN application workflow.",
+      "model_answer": "YARN (Yet Another Resource Negotiator) manages cluster resources and schedules applications in Hadoop, decoupling resource management from MapReduce processing. Main YARN components: 1) ResourceManager (master daemon that allocates cluster resources via Scheduler and accepts job submissions via ApplicationsManager). 2) NodeManager (worker daemon running on each node that manages local resources, containers, and reports heartbeats). 3) ApplicationMaster (per-application coordinator that negotiates containers with ResourceManager and monitors task execution). 4) Container (bundle of CPU, RAM, and disk resources where a task runs). Workflow: Client submits application to ResourceManager -> ResourceManager allocates a container to launch ApplicationMaster -> ApplicationMaster requests containers from ResourceManager -> NodeManagers launch tasks in containers -> ApplicationMaster monitors progress and unregisters on completion."
+    },
+    {
+      "question_id": "Q3(b)",
+      "norm_id": "3B",
+      "max_marks": 6.0,
+      "question": "Explain mutable and immutable collections in Scala (Map, Array, ArrayBuffer, List, ListBuffer) with Scala examples.",
+      "model_answer": "In Scala, mutable collections can be updated in place (adding, deleting, modifying elements), whereas immutable collections cannot be modified after creation and operations return a new collection. 1) Map: stores unique key-value pairs; default Map is immutable (val marks = Map(\"Ashok\" -> 30, \"Rani\" -> 25)), while scala.collection.mutable.Map supports += and -= updates. 2) Array & ArrayBuffer: Array has fixed length with mutable elements (val sub = Array[String](\"BDA\", \"CG\", \"CNS\")); ArrayBuffer is a mutable sequence that grows or shrinks dynamically (+=, -=). 3) List & ListBuffer: List is an immutable sequence of same-type elements; ListBuffer (scala.collection.mutable.ListBuffer) is mutable and supports adding/removing elements efficiently."
+    },
+    {
+      "question_id": "Q3(c)",
+      "norm_id": "3C",
+      "max_marks": 3.0,
+      "question": "Explain the major challenges of Big Data and the 5 Vs (characteristics of Big Data).",
+      "model_answer": "Big Data refers to datasets too large and complex for traditional tools, characterized by the 5 Vs: Volume (massive data scale), Velocity (speed of generation/processing), Variety (structured, semi-structured, unstructured forms), Veracity (data quality, uncertainty, reliability), and Value (useful insights). Major challenges of Big Data include: Storage and curation of huge datasets, Scalability, fast Search and retrieval, Data Transfer across systems, Visualization, Privacy violations and security, and Data consistency."
+    }
+  ],
+  "students": [
+    {
+      "student_name": "R. Chandrika",
+      "usn": "1NT17CS138",
+      "pdf_filename": "CSE -B Internal Marks.pdf",
+      "teacher_total_marks": 26.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "3A",
+        "3B",
+        "3C"
+      ],
+      "teacher_question_marks": {
+        "1A": 7.0,
+        "1B": 5.0,
+        "3A": 6.0,
+        "3B": 6.0,
+        "3C": 2.0
+      },
+      "answers": {
+        "1A": "Data is raw material processed into information. Digital data is classified into Structured data (10%), Semi-structured data (10%), and Unstructured data (80%). Structured data conforms to a data model and can be easily used by a computer program; relations exist between entities such as classes and objects; stored in relational databases like Oracle, DB2, MySQL, spreadsheets, and OLTP systems. Ease with structured data: storage, scalability, indexing and searching, transaction processing. Semi-structured data does not belong to a rigid data model but has some structure with tags/metadata, though metadata is insufficient for easy program processing. Examples: JSON (JavaScript Object Notation) employee record, XML, HTML, emails. Unstructured data does not conform to a data model and cannot be easily used by a computer program; 80-90% of organizational data is unstructured. Examples and sources: images, audio, video, chat rooms, text messages, PPTs, body of emails, web data, and social media.",
+        "1B": "Big Data Analytics works with huge amounts of datasets beyond the storage and processing capabilities of typical database software. It moves code to data for greater speed and efficiency, provides deeper insights into customers, partners, and business, competitive advantage, faster and better decision making, and better sense of risk. Types of analytics (plotted against value vs difficulty): (i) Descriptive analytics answers 'What has happened?'. Example: Google Analytics tool analyzing web server pageviews and whether a campaign was successful. (ii) Diagnostic analytics answers 'Why did it happen?'. Example: social media marketing analytics assessing posts, views, likes to determine success or failure rates. (iii) Predictive analytics predicts future occurrences. Example: Southwest Airlines collecting plane sensor data to identify malfunction patterns and perform repairs before schedule. (iv) Prescriptive analytics answers 'What should we do / How can we make it happen?'. Example: Google's self-driving cars analyzing environment data to decide direction.",
+        "3A": "YARN stands for Yet Another Resource Negotiator. YARN solves single NameNode bottlenecks, cluster node tracking, failure detection, and cluster-level security so MapReduce tasks execute across applications with YARN. YARN Daemons: 1) ResourceManager: (a) Scheduler allocates resources to applications; (b) ApplicationsManager accepts job submissions and negotiates the first container for ApplicationMaster. 2) NodeManager: manages individual slave nodes in the Hadoop cluster. 3) ApplicationMaster: coordinates an application's execution within the Hadoop cluster. 4) Container: collection of physical resources such as CPU, RAM, disks. YARN Workflow Diagram and Description: Client submits application to ResourceManager -> creates ApplicationMaster and registers with RM -> ApplicationMaster requests and receives containers -> delivers containers to NodeManagers -> reports heartbeat and status to RM -> unregisters application.",
+        "3B": "Scala has many types of collections, both mutable and immutable. A mutable collection can be updated (add, delete, or change items). An immutable collection can never change; operations produce a new collection leaving the old one unchanged. (i) Map: data structure with key-value pairs. By default Maps are immutable: var marks = Map(\"Ashok\" -> 30, \"Rani\" -> 25, \"Manoj\" -> 15) creates an immutable Map (updating with += throws an error). Mutable Map: var marks1 = scala.collection.mutable.Map(\"Suresh\" -> 26, \"Keerthi\" -> 19); updating marks1 += (\"Hemanth\" -> 10), deleting marks1 -= (\"Suresh\" -> 26), accessing marks1(\"Keerthi\") and contains. (ii) Arrays and ArrayBuffer: Array has fixed length, mutable values: var sub = Array[String](3); sub(0)=\"BDA\"; sub(1)=\"CG\"; sub(2)=\"CNS\". ArrayBuffer is variable length mutable: var animals = scala.collection.mutable.ArrayBuffer(\"Pig\"); animals += \"Deer\"; animals += \"Tiger\"; animals.foreach(println). (iii) Lists and ListBuffer: Lists are immutable, fixed length collections of same type: var sub = List(\"BDA\", \"CNS\", \"CA\"). ListBuffer is a mutable collection: var colors = scala.collection.mutable.ListBuffer(\"Blue\", \"Black\"); colors -= \"Black\".",
+        "3C": "Challenges of Big Data: Big Data refers to collections of datasets so large and complex it becomes difficult to process using on-hand database tools. Challenges: (i) Storage, (ii) Curation (process of selecting, organizing, and analyzing items in a collection), (iii) Scalability, (iv) Search, (v) Transfer, (vi) Privacy violations, (vii) Data consistency. (Note: brief bullet list for last points without detailed description.)"
+      },
+      "ocr_confidence": 63.0,
+      "ocr_word_count": 1455,
+      "ocr_full_text": "--- Page 1 ---\n| ‘N\n| ese -8\nNITTE MEENAKSHI\nWNITTE | [NSTITUTE\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\n_\nS/ Gan Ne am\na( Caste (fr\nVSS,\n3 CE\nKNOWLEDGE @ CHARACTER @ UNITY\nBLUE BOOK\nStudent's Name 5 R:\nUniversity Seat No. ANT\nSubject Name with Code :\nSem/Department\nFaculty Name\nFinal Internal Marks\nMarks Obtained Faculty Signature with Date\nSignature of the student with Date\nNS\n4\n\n--- Page 2 ---\n)NITTE INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064,\nas arenes ay Jeo ———] ]\nUG / PG Program :\n| |. Total\n[Ta Ta | Marks\niN\nStudent:\nMarks obtained | > 9]\nSub Question Total\n[eT Te [a | Marks\npF Stent:\n[Tata Marks |]\n[Sub Question Total\n[ee Te [a | Marks\neS\npF Student\n[tat Maris | J\nobtained of best of two) for 30] |. J\nMarks\nen ce\n| MID SEMEXAM(MSE) 30 —]\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED/ CMD / Electrical Machine Drawing) Student,\nQuiz, Seminar, Mini Projects,\nExperimental work\noat CE Marks | 30 J\nPG Program\n[| Student Signature Max, Marks} Marks Obtained | Faculty Signature\nmest3 |\nAssignments / Practical Conduction ee |\nOral Examinations / Projects/Practical Test es es |\n4\n\n--- Page 3 ---\n01\nScala hax many types of collection, Late mutable ax\nwell ay\nL\nA mutable collection can That Meant we\nCan add, delete OF charge he items ™ a collection.\ncollection can never nchane You can stil\nhove operations ike adding, deleting “ete. which\nproduce on new leaving Me _ old collection\nuncharged.\n@ Map\nMop as a data chucture wodh (key airs\na tuple 2 elements’\n. Mops tan be bon mutable Sor\nGy dejautt are,\na\n(es qe\nc\n7 var wars Gol Ashok ry Rani as, Mane\nMarts: ag (eho 30, Raviac,\nIs)\nsvar marks} = scala, colle Map (\" —> 6,\na > 19)\nMarkst = gcola.colle ckion: mutable: Map( suresh ab, k eeithi\ndoting values\nplat\nmakst + = 10)\nScala: Collection: a6, kteeiti 19,\n>\n4\nScanne\nd by EJ Camera Scanner\n\n--- Page 4 ---\nJoleting ad |\n= = (° suresh” 02\nAmawil = Collection. Mutable. Hop 19,\n“hems leous\n4\nst:\nBoolean = False:\nmarkst = (\" — 19) i the an erm\nhis 1s because Ay we have not Specified\nthe type for ‘marks’ 9 default ¥ be\nand we Can't he ems:\n> marks (\" Achok *)\nInt = 30\nA) Babe |\nHoy :\nue.\n| fined ud ee\n7 NOr Ub = Awayf ching] (3)\n1\nBub = collection: Awcey (mut! ynull yout)\n> = BDA\"\n= \"Ca\"\n\n--- Page 5 ---\n> .\nSie fee 03\n; 7\nch\nMull\n7 = “CNS\nBor (n <8)\n7 x\nBDA\nca\nob fer\nhave & Variable Cength Away, Use\ntivg]\nvar animals ecala.collection, mutable. fay Buffer\n5\n“rs pra’\navimals scala. ler ¢ 4°)\n> ave -\nsanimols t= fe\nyanimals t = . |\n7 £ adramals: goceach .\n1 pts | .\nDeer |\n|\nJ Lest\now\nand\nCollection Same type of\nae |\n, voy vy*\n+ vor CNe, Ca\n- stala.cllecton: List (BDA) CWE, CQ)\n;\n\n--- Page 6 ---\nl Sf (}\n> for (m <= stb) Case) |\n04\ngub = List BbDA, ONS, c 4) |\n“OF, sil On enor\n> cub t= Amey ( oe) }) wi\nList\nVas Q Collection.\nSvay scata- collection: mutable. Mis Boj jer(* baa!\n7 =, (*plact’)\nCopper (“clue*)\nOf .\nBigdata refers to he callection of tat\nficult\nlarge and Complen becomes diy} cull\n. hand fools ard dota\npro On -\nProcessing tools\nchallenges\n() storage\non- | selecking, a\ncay\nWer 0 O Colle\n(157) ‘\n(iy) Searth a 7\n(v) Tana aK\n(wi) Violation.\nN (ai) Data Consistency ;\n\n--- Page 7 ---\nITTE 1 0\n)\n(ays Yarn ghands yor Yet Anctner negotiator\nwohy YARN Came todo picture? ;\n+ How does Map Reduce Vrouw any node are “here 4a the\n80p cluster?\nsHow does NapReduce Known how many and which are\n+e nodes tot ove alive?\n+ How usdl HopReduice knewn Yo Mode Crashes while\nenecuking tte task?\nLhe will clutter level\nal oy we above,\nReduce tasks are eneaited bY MapReduce |\nPoqrarn usith he help F YARN -\n—» YARN be ued tapRediice |\nap plications,\nYARN Daemons: —\n@ Resource\n(a) Schedule- \"4 for Allocakng resources to\nre 4\napphicaki on and doesrt\nrestarting the task:\n&) Yor\nsubmissions and the ptat Container por\nene Me specific\n@Node_maneger- fakes Cave °} all’ Fadi viduel node\ntm We \\o.doop clatter (20\n|\nSca\nnned by 3 Camera Scanner\n\n--- Page 8 ---\ntaster” Fe 4 process Mal\nCoe\nNNITTE 4 0\nfan Te hadow\n© Container _ fa collection °h py\nbec ay CPU, RAMs Atcha\n—o_ [Moti Woe\n|\n[L | |\n}\nopplicadion r,s\nMaster nd Cant ches 7 request wd eae\nRM I’ i\nro] iad\n| OF Cathy &\nVe ] de\nNode Honase | Node +\nsi) IMode\n{za |\n| Tosk |\nKeg [Task\nnl core patios\nOwe,\n; tothe Node © Peponts\n‘ Meat bead Tord Sart\nRH °\nDescripliow ‘\ntee. Manager\nsends to “Wwe resow nog\ntye manager’\nAppt . st toa tw\n. \\\n* Application manoger Sends\nee\n‘Application asks the recource\nVequast je data nodes * ! Vi ;\na\n\n--- Page 9 ---\nE the nodes cue assigned, the fe 07\nmaster asks the node Manager to enecute the teuk\nand it fs Ot ate datos .\n|\nBiq data Avaly Bes Ts wooing ust huge amount OF\ndota sets that Ts beyond “the storage, ond. pro cessing\nof 4 typical database Bo)\nMoved Code | doto jer greater speed and\nt Deeper tato + caustorrers,\nCompetitive advantage\n+ Fasler, Better decfston making\n+ Header Sense oh risks\n1\n|\n| Yow Gan we,\naan make it\nal = 4 +\n> why aid Prod ictve i\n4 it KX\nwher ai Dio asl | ob\nDes\nra\noe \" ‘ !\nJ\nS A\ncanne\nd by ©) Camera Scanner\n\n--- Page 10 ---\nTypes of analy\n08\ni) Descriptive analytics .\n(ti) Diagnostt\ni) Redictve\n(40)\ni) Deecriptive analytics - * “had happened? = it\n“hts\nGoogle Aralytics fool f4 a best example for descr\nanalysts: “A the vest result from tre\nWeb ever tool which help Cndentasd what\nhos woppened in the past and whether 4\nCampaign wes aucees}ul or not bored Ou come\nVike pageviews etc.\n“this “The — qpestion + why dud it\nhopper?\nFor a media 7 sHe\n+o assess “We number o| pot\nanaly sts qs used\nViews, ett: and — ddermnine vhs and\nrato oat funda levels\n(ia) Predictive —\nhe qpestion 4 Whod usil! happe!\nWis ts about predicting the occurence i) an event\nin the\nS 4\nca\nnned by 3 Camera Scanner\n\n--- Page 11 ---\nPare\nTE Souitlaline Atrwoys collect dala on\nplanes and patterns that- 09\n{ndicate potential ‘mal {unckion King of the:\nfo it can Necessary repens rik\nliv) Preseviphve analy ;\nfhe quator = CaO we mare tt\nhappen?” witch\nOx ]\nGoogle's wtf drivieg cax are bet enarnple yo\" pres fie\nthe en and - decides ]\nanalytics: Tt analyses e N\npn Wich Atrection to joke fev bared ©” date\n4)\n(a)| Pata # any Toe procensed take\nsom 7\nDigital data classified\n(i) 428%\n(mi) Do bared dot.\na Ws \\3 ™ unghuetared\n' \\ to\" (a) dota\ni Vos (0) + Semi-structured\n\\ rat .\nScanned by “\nmera Scanner\n\n--- Page 12 ---\nOU\nethis fs dota Mod to a 10\ndata ond fan be cated | Ly\npo am .\nation emists entities such of Clare 4\nOvjecks-\nPata stored 40 te aN of\ndata.\nSources: —\nDetabater Such os\nOracle, . ete\nStuichuted asa\n—> ovr\nets\n|\nEase data: ; |\nwas storage\netwetured Scalotsility\nprocessing\nbelong to a dota model bd hou tore\n« tt can not be Used Wyo\ner program:\nare ANY aN\nlike Hime etc. Heta dota fs available\nd\n\n--- Page 13 ---\n“employ ce\n11\n“name Arun’\nAgel a9\nv\n4\n\\\nSources — Tson (Tava Obice!\n——— other markup\nUnshuctured clata’ —\nTE Confer ako a doko and Can rot\nbe used ey a program:\ngo-90 aidate organi zakions ave INL\nExam ples - images Videos, Chad moms, ppTs, media ete.\nSources\nweb date\ny Zo He diel\n—<_,\n\\ dots |. images\nLL es\n* Body ofan\n\\ Fevt Messages\nmedia\nSc\nanned by Camera Scanner\n\n--- Page 14 ---\nTissuesi - ‘\n12\nee\niN 4"
+    },
+    {
+      "student_name": "Shivani R",
+      "usn": "1NT18CS424",
+      "pdf_filename": "Assignment Submission.pdf",
+      "teacher_total_marks": 20.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A",
+        "2B",
+        "2C"
+      ],
+      "teacher_question_marks": {
+        "1A": 7.0,
+        "1B": 7.0,
+        "2A": 6.0,
+        "2B": 0.0,
+        "2C": 0.0
+      },
+      "answers": {
+        "1A": "Big data is a collection of high volume, high variety, high velocity, and high value data growing since the advent of computers and the internet. Different kinds of data are: Structured data, Semi-structured data, and Unstructured data. Structured data follows a specific structure and context model and can be executed easily by a computer program. Sources of structured data (with diagram): Databases (MySQL, RDBMS, Oracle, PostgreSQL), Spreadsheets (Excel), and OLTP (Online Transaction Processing) data, with sample table (Slno, Empno, Emphame, Phno) showing predefined schema. Unstructured data does not conform to a data model and is not easily used by a computer program; has no specified structure. Sources and examples: images, audio, video, social media (Facebook), and email body. Semi-structured data does not conform to a rigid model and is not easily used by a computer, but metadata is available though not sufficient. Sources: XML (Extensible Markup Language for web services/SOAP), JSON (JavaScript Object Notation), and HTML markup example.",
+        "1B": "Big Data Analytics is the analytics of data with high variety, volume, and veracity, representing human and technical analysis for storing and processing data. Two schools of thought for types of analytics: 1) First school of thought: Basic analytics (based on type of data), Competized analytics (based on usage and frequent use), Monetized analytics (based on user needs and state of data), and Advanced analytics (based on future needs of data). 2) Second school of thought: Analytics 1.0 (descriptive/prescriptive: what happened / what will happen), Analytics 2.0 (descriptive and predictive: what happened, why will it happen), Analytics 3.0 (prescriptive, descriptive, and predictive: what will happen, why will it happen, and what to do to make it happen).",
+        "2A": "NameNode is the master node in Hadoop. When a file enters Hadoop, it is divided into different blocks referred by rack ID. NameNode receives heartbeat signals from DataNodes; if it stops receiving heartbeats, it replicates and places data in different DataNodes. DataNode is a slave node that sends heartbeat signals to NameNode indicating it is alive in executing tasks and contains the actual data. MapReduce is a core component of Hadoop that gathers/collects available data, maps it, and later reduces it. MapReduce daemons are JobTracker (assigns jobs/tasks to TaskTracker) and TaskTracker (executes the task). Other Hadoop ecosystem components include: HIVE (used to query datasets), PIG, SQOOP, HBASE (Hadoop-based database), FLUME, OOZIE, and MAHOUT.",
+        "2B": "Sorted is used to sort a list in Scala. Val A = List(23, 4, -34, 78, 90, 23); val B = List(\"Usha\", \"Asha\", \"Archana\"). List A in descending: A.sorted(EX, 1) -> incorrect syntax; B.sorted. Incorrect Scala descending sorting syntax.",
+        "2C": "Object func { val A = List(\"8, 5, 3, 6, 7\"); val B = List(\"APICD\", \"BCD\"); print(\"Search\"); B.search(\"BDA\"); print(\"Sort\"); A.sorted }. Uses invalid List.search method and stores numbers as a single string instead of integers."
+      },
+      "ocr_confidence": 58.4,
+      "ocr_word_count": 1065,
+      "ocr_full_text": "--- Page 1 ---\nld |\npal,\nNITTE MEENAKSHI\nWWNITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nCul\nDICE\nKNOWLEDGE @ CHARACTER @ UNITY\nStudent's Name » Qo\nUniversity Seat No.\nSubject Name with Code : Aig dain\nSem/Department » Lig\nFaculty Name chong Mate\nFinal Internal Marks :\n| Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date\ni\n7 i\n\n--- Page 2 ---\nry - 6\nNITTE MEENAKSHI\nWNITTE | INSTITUTE OF TECHNOLOGY\n(Br under\nGarquore - 360 164\nVon\nes\n* 3 SEC:\nW LIT SUR CCCE:\n| Fac or sarc _}\nLG Pec\nvas\n| [a |] & | « | |\n| 5 a | Fame\n—\nTard Maris sbrunedt —\n{ ens ‘Sab\n=\nie st | + Jd |\nToot Marts\nSab het\nee\nee\nes ee\nee ee ee\nMaris wera P|\nMaw Marks\neel\nCas:\nof Drawine Sects im case of\nMini Progects.\nws TSW\nPC\n| Marks Obeamed | Facein |\nmt\na\n||]\nee\n4\n\n--- Page 3 ---\nName Wode Noda ty the raster 22\nVadoo? . Name Node tha dado\nam node laa data vodo . 4\nlw q 2, enterud to Vododp 4,\nle ty atutcled ted apart MA\nvapoud bY Ya HOCK Id - Rack Bo\nCoUnctron 4 goda Data wodt ip alteny\nwa Hack Od.\n\\ome vode the Learns beat Stopat pun,\nYo Oda. Y the vamenode AD ust\nate \\ cat prom the data Veda , ed\nab Cater and +0 plau data 4 +\nLh rout dato wodo .\ndate wode. pods tha beat 40 Wane\nNoda +0 code thak the date rode 4 alue\nie erg ths .\ndata wods !-\ny Te data wode is vo da\ndo dota node the beat Stora\npo nawe node tod th data us\ni. executing task\nte dado wode the actual data ,\npcp Sy abyo a ow ef P.\n© tod ts dota file.\nta as }\ngta an, + tt cole cd a\nCa Ww\nLd ond thon tha dota\nTle UE\n+ wb t sob (sa Ucer arArtotm te\nDbs( tak +0 the Tak Tha Chen, a\n> tank TXactem € 10 Cutt\nhe tho an ilo.\n— 4\n\n--- Page 4 ---\n03\nfo ot Yuclude\nwove\nPOH\nog 0 0P\nHOASE\nmore oe o tur eon pore arene\nsagtem HIVE 4 40\nAGE BO pared Aw\naby ened +0 Sok & Gow!\nSela. Saha wo .\ndou ws a b voulte\nok gag 83) :\n€8 0,3 3)\n. yt ;\n)\nwal B= 7 )\nUt = ak\nAe tne\nYA\n)\n8\nS\nSa\neb, |\nUt\" C piano”, ushe”)\n7 oo\n~~ 4\n\n--- Page 5 ---\n04\n© Lo a Vo luny |\ntay ob ty ef dala. Tho daly\nMohs weg ta advert & cow 2 bar egy\nF 90mm 4 je a\n~ ,\nSey, Ligh vahusd\nAN or te\ndato Koop os ad tha doy evowe,\nanal 2, al & te above. Te data Pay\n“ t as 7\nA mayer Kole in te CHOW EY duotune .\nA data\ndake |\ndake | qa dso dota whidr wu\neee eer oud Can be\nby a Spee “os\nen ured BE TOMER sha\ndate bod ope FEO\nte seu Ce hes Wor ;\ngd\nby Lom Pub» psorgcam ,\nSouster Al dota\nOO eee }\nloaner mebude\nbaw» The dao‘\nBrack , PS TY tha\n“Speke Stat spread ans tha ep\nOk data Auch an © .\nle DLTP 1 Oh ov P 4 dota |\n\n--- Page 6 ---\n05\n| datubarer such\nous\nLY , |\n\\epunes & | \\ |\n\\_ ____—\n\\\nfe chu cowed dota At maby the RDBRS\nvat base moclet ).\nexampe dato,\no~ axan{* a\ned\nHy sab -\nRDBMS yous’ a\ncout :\nwo\n“Dd | — 4\nAe 929648\noe abt ane\n‘ 1\nhate py sade ye 4 tb aA\nfe\na .\nyee concn model\n00 me serach\ncari 3 hon pe eed\nSour’\n+ gota woo F\naudio so\nvideo |\n\n--- Page 7 ---\ndots 06\nwe Taney\n2 audio\ne Video\n* |\n2 a bert fo cy\nbeCame ay st dooust bane ax\n, the mene +0 Cady he\n40\nchop\ndate; Tos i te date\nAder to a modal bot Sk de\nwred by o . Meta dato is lable\nbuk tho dota iy wot Sug ied .\nSoune, Sar data 1\nmarkup ) 41\nCo LY tha conP.\nSSON CSava sdulpt Motatie’)\nwat up ey shtml.\n£xXample\ntna\nhemi\n»\n& baad\n<[tith >»\n<body>\nLy noes\ncop: Ath2>\n\n--- Page 8 ---\n07\nAfhemiy\n.\n\\ rs: data amabyics the Omar 4\nanc dy UO WY Raat data.\nfund cal\nA x Wn He\n44 ee\ncal and th\nthe data .\nmae! 2 |\nty bared & basic ,\nmovdtigd ond advonud omaluicn\nia, LO,\nar mas ae wr Oya\n9,0, andy 3.0:\nao\nboned\nLen ad adwantad Art the f%\naf 4.0 va an ey et\n{hs tet aval\nans\n=e an arn\n> mowotiyd analytics\n> aduacad\nae)\nOw tha owailahle ae the Lily daar\nCanc Than in tha hata\nfla 4402 ra dato .\nmall cr P Qualukty\nPow petiyd dopo, te\n\n--- Page 9 ---\n08\nan oe fis wal\nbowed ate Use vse a\nbared atte qutude nord Q the dota.\nRe coud | A ual\n>\n2.0\n> 3.6\nthos 0 Sy a\nA +tayk.\nUO ta bared & whe\nath as what will Lappe? oly wilt . if\nQ.o'- Bury 60 2g\nacd. don rift v.e tak\nWheat wil t ?\nWhat hor ?\n%.0\nP ya, \\ don Oi ptive k PvOdu cliv ¢ ,\nwhok will happe?\nwe Will ?\nWhe do da to wake\nOE Sa\nach Salo 2s a Lonquage.\nY Ge val Ac )\nBeach | Ut COTE”, “HOR )\nL y\n\n--- Page 10 ---\nos\neObye\n~\nYe DOK,\ngeanch Search ( )\nBPA He tty Vatuce 40 be\nSan chad\nto\n| ‘oA. Serted\nlat Ae tt\nbe Lat CA PICO\", )\n| )\n|b. Seanch C BOA”)\n\\ 6 4° olin p ay\nexer c sed’)\n“| pe\nLA\n4"
+    },
+    {
+      "student_name": "Punnya K A",
+      "usn": "1NT17CS137",
+      "pdf_filename": "Student's Attendance Record.pdf",
+      "teacher_total_marks": 18.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A",
+        "2B",
+        "2C"
+      ],
+      "teacher_question_marks": {
+        "1A": 4.0,
+        "1B": 5.0,
+        "2A": 2.0,
+        "2B": 2.0,
+        "2C": 5.0
+      },
+      "answers": {
+        "1A": "The various kinds of data contributing towards the growth of data are images, audios, videos, document files, social media, log files, etc. Example: Google is the best example for data growing at exponential acceleration with structured, semi-structured, and unstructured data, high volume (EB, ZB, YB), and high velocity (batch processing, near real-time, and real-time streaming). Gmail, YouTube, Google Search, Google Maps contain different varieties of data; 80-90% of data is from the past 2 years. Data from online transactions comes from ERP, CRM, legacy systems, and third-party apps, integrated, cleaned, transformed, and stored via ETL (Extraction, Transformation, Loading). (Note: lacked detailed breakdown of structured, semi-structured, and unstructured data types.)",
+        "1B": "Big Data Analytics examines massive datasets for business value. Covers descriptive, diagnostic, predictive, and prescriptive analytics concepts with examples of analytical tools and decision-making.",
+        "2A": "Brief mention of HDFS and MapReduce components with JobTracker and TaskTracker roles (if TaskTracker is free it is assigned to other jobs); missing NameNode, DataNode, and Hadoop ecosystem details.",
+        "2B": "val A = List(23, 4, -34, 78, 90, 23); val B = List(\"Usha\", \"Asha\", \"Archana\"); A.sortDesc (non-standard method) and B.sorted.",
+        "2C": "val A = List(1, 2, 3, 4, 5); var i = 0; val n = 3; def binarySearch(A: List, n: Int): Bool = { if A(i) == n TRUE else i += 1; if i < A.length binarySearch(A, n) else FALSE }; object BS { def main(args: Array[String]) { if (binarySearch(A, n)) println(\"The number found\") else println(\"The number not found\") } }. Working recursive Scala search program structure with main object."
+      },
+      "ocr_confidence": 60.7,
+      "ocr_word_count": 807,
+      "ocr_full_text": "--- Page 1 ---\nWNITTE NITTE MEENAKSHI\n| INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nTIA\nto/a\nKNOWLEDGE @ CHARACTER @ UNITY\nStudent's Name ae KA\nUniversity Seat No. gp\nSubject Name with Code : eq Doda.\nSem/Department :\nFaculty Name B MsAgehena Mack\nFinal Marks\nMarks Obtained Faculty Signature with Date\nSignature of the student with Date\ni 4\n\n--- Page 2 ---\nWitte | NITTEMEENAKSHI\nIN NITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nSs wy\n[USN SEM @ SEC\nUG/PG Program\n| | Main Total\nQuestion [~a [| Marks\nCt | 46 | s | fT of |\n[2 eT eT og |\nPoa Stent:\nMars |\nTotal\n[oa foe Td | Marks\ng | | | | {|\n[Tata tari |\nTotal\na\npot | | [pT\n2\ng\nMarks [|\nobtained (Average af best of wo) |\nMarks Obtained\nTP Faculty:\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED/ CMD / Electrical Machine Drawing)\nQuiz, Seminar, Mini Projects,\nExperimental work\nEs | 80\nPG Program\n[ Student Signature Max. Marks | Marks Obtained [Faculty Signature |\nmma] | i\nOral Examinations / Projects/Practical Test es |\nSe\n—d\n\n--- Page 3 ---\njr 5\nNNITTE EL 01\nUne various kinds 4, data. cont ng\nte doka ake:\naudivs, dowmend filer, oval wedea,\nLog giles, ete.\neal aa Yee lb trample\nfoweny at am hos\nFL has vardous aes Qiee\nanh umd nig ves\n“lof daka um KO, 4G, and Wa\nwhee , Wear neal. hwe\nond data.\na D Une awail , Youbube, gear\n“angen de a uw abplicaktons\ncat e, orgie noobs, .\ney hed dakn\nYL tye of on Hee post\nThe deka fre min, df\n& hou ane \\row ERP\nx Rrrouia Marogim\nCRM (Us heed ay\nand Herd P\nobs: Thaw ave o} fom.\net Tht daba OAL ow Algae\naud loved ths precaeo\nExbradion, on and hoading (ETH)\nseach com be Heer fot,\n\n--- Page 4 ---\n\\ ly 0 bY\nager \\ \\ ;\n\\S\n7 ax\n\\; - 4)\nCRN +— Date fT\nLeet 1 \\ {\nity. \\\nfT, pu . If\n) Des\nAnalytica\n3) ) ’\n; hal 2 Hom ci\na ,. u tive\n“Why ded\nbak et ms\nhappend’ a\nee\nDesertptive Analytics: ey\nTe st ued bo , |\nab o parhudat\n4\n\n--- Page 5 ---\nWitte 03\nfa Analy toes boot.\nTt us uaed a Hw busnen people be\nYur marhileng ; tie trek.\nthey can’ analy, how whould be\ndome ak which Ho page Veews\nwoth ts bol, i {\nx. tagnoske tes:\nWee ts ud bo the pref or\nLoss 4 a ar why did ct” Rabhen\n\"tat medco VMs\n{ 1 TA Hus ad can omahy se ‘he | 4\nHe prof le Hae , post\neke. Ye ) {jet\n3.\ngx: Soudh Wet Adin),\npattinns ‘aud! analyse 4 Huse ode any\n; be AR before ‘Wa 40 that at\nGE's te how, by the!\nbas ue ear:\nq Le tor, LOu tobe\niS ie >| 4\n\n--- Page 6 ---\n|\n04 |\nHe ditechtous on He! rood, Wo Ve\ngeen dake | we\nThe toe of 7\nI Rerourer M be yi “set “\na Maren. LP of RRM,\nPo\nRot Nanogee. Ct han &\n') me\nOp en Tt Auroure fe He sede\n\\ dedubar: Tp He achivehs Ha node\nNal manngts |\ne Managé yt theve wr be a Node N\npur Node, Who manna He ackuche,\nand Ha\n*) Application Nester: thie ull ke ALL caben\n4 thus,\nOCT :\nwie : The gods yobs te each\n| Lv round 6 and tracks The\njob Ck alto\nTy He dace at\nand heask beak bh then Aggh Me\nGibb thinks Hat He fobty acu Nas\n{eld ond ck He job bo esol\note, ean f\n\") Tobtvaker: the rotrade, He job\n© by Ha Dt beast\n\n--- Page 7 ---\nwe ODL ——————7Ix\n5.\nwe beat Le. dhe tracker, tt cs jue 9 be\nte our jobs.\nAre (85 Hoh FT, 40,03) .\nee t she’, Archana’)\nA. sak Dee. Ny! .\nGB. wanted. |\ngeval Ae sus)\nBo\n“tt\nay\nwe A\nbenary Search\nbe List Cant]\nad each List = 4\nTRUE tla Ste! -\ni ben: Search (Aa) elae FALSE\nby LK A any\na)\nobjuk 65 {\nuf [ ar: {\nbhatt mts\n4 (benary Search (An) ) Pr os)\ndat the number not f°\nj\n23 y)\nvat B=\n|\n\n--- Page 8 ---\n1 06\nval A> bist 1 Let 4\nval Ge best [Steg] O M stg\nAz hest (a3 FP 40,03)\nGe best \"Atha\",\nA. sot Dese"
+    },
+    {
+      "student_name": "Arun Naik",
+      "usn": "1NT18CS404",
+      "pdf_filename": "Student's Marks Sheet.pdf",
+      "teacher_total_marks": 16.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A",
+        "2B"
+      ],
+      "teacher_question_marks": {
+        "1A": 6.0,
+        "1B": 6.0,
+        "2A": 4.0,
+        "2B": 0.0
+      },
+      "answers": {
+        "1A": "Evolution of data started since 1970s and development took place over the years. Three main types of data: 1) Structured data: organized form easily used by computer programs, stored in relational databases (MySQL, Oracle, DB2), spreadsheets, and OLTP. 2) Semi-structured data: has some tags/markers like XML and JSON but not in rigid tabular format. 3) Unstructured data: no predefined model; includes images, audio, video, social media, and email text.",
+        "1B": "Big Data Analytics and four types of analytics: Descriptive analytics (what happened), Diagnostic analytics (why it happened), Predictive analytics (what will happen in future, e.g., Southwest Airlines sensor data for aircraft maintenance), and Prescriptive analytics (what actions to take based on analytics).",
+        "2A": "Core components of Hadoop: HDFS (NameNode, DataNode) and MapReduce programming model (Map and Reduce phases, JobTracker and TaskTracker) along with ecosystem tools like Hive, Pig, Sqoop.",
+        "2B": "Incomplete/incorrect Scala sorting attempt without valid sorted or reverse ordering syntax."
+      },
+      "ocr_confidence": 55.5,
+      "ocr_word_count": 964,
+      "ocr_full_text": "--- Page 1 ---\nNITTE MEENAKSHI\nWNITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nCol\nCp 5\nee\nDICE\nKNOWLEDGE @ CHARACTER @ UNITY.\nBLUE BOOK\nStudent's Name Aeon \\\nUniversity Seat No.\nSubject Name with Code Pore s > Cites 61)\nSem/Department Nw - Lese)\nFaculty Name ste\nFinal Internal Marks\n| Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date tay\n4\n\n--- Page 2 ---\n|\nNITTE MEENAKSHI\n| INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nIG\nomer ac\nfa SE ee\nae oo\nUG / PG Program\nMain\nQuestion [ap eT eT | Mas\naris obtained [TE\nTotal —\nes\nZz\n[Treat ars [|\n[Sub Question Total\nea\nS\nStudent:\nobtained |\n| iar binned of best of wo) or [ [|\nPie [om\nObtained\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing) Student:\nQuiz, Seminar, Mini Projects,\nExperimental work\nCr Mavis\nPG Program\n[| Student Signature Max. Marks} Marks Obtained [Faculty Signature |\n| |\nTe\nAssignments / Practical Conduction\n[oni ||\nP|\n[pf]\ni\n4\n\n--- Page 3 ---\nx\n01\ndy wr a le nor ond\neustubga od Awa = wy\nin\naad dus poses Joos pe antes\ntootured.\nfa)\nfs casi wy = of Ago,\nbupws\nWw). Saws usd doo.\nI\") Quy. Arava d\n(wry, Waamuourd an\n4\ndee © on of\nA cons A You on\na ne\ndoom oad con tee »\\\nCam utr on ow\nis — 4\n\n--- Page 4 ---\n02\nA cleo orn. in) 4\nbys Orn we 4 Nest A\n~ Oe o Ane dasa haw on\njoo & Seva\nae | |\neq.\n4 oe, |\n—\nep Oy |!\nLo 4 —J\n(ty) Suneund _f\n~ G4 ca\nmm. Dose ous Sah\nns bums | the Mus ony,\n~ Syro A Sow,\n— , 8\nASAD\n\n--- Page 5 ---\n| 03\ntay tan te |\n= om me |\n“apr od Amo Ln Shand |\nyet dn de coy .\n~ Gee ann\nSed greasy ay!\nYee\nese’,\n]\ni\n\n--- Page 6 ---\n— dbo» Mom pr Boy Nous 04\nd aro\n- Qu oun cps.\nBuc — stan doto\nund =\ntod |\n- Ww ype ot Asse, —\nAsoo.\nShout ayia acts Tt arto”\n-— TW dorors om al ry Ay\n-kmm and tua\nby ae\na. ~ Gao Bo ea, oq\n‘oa NN wr\nAa ad |\nJ\n\n--- Page 7 ---\n| Rese on 05\n_ Hoty Cr\n— me\n= mre Alor\n‘a ba . — ae\nwd wot , . ae\naah Luo went\ner rey\nal dero- ‘\nena oh and Nowed ¢\nCotes bia dare. Suerte a yp ay\nPARE adorn .\ncs As ie\naos S04\nbe aA aioe.\nN\n\n--- Page 8 ---\n06\nAy ‘\nDrdA AY PL od oa\nTD, Ow siqnine\nMi)\nD,\n=), AF Aco] Ae\ngaye Povs (ao we\nDew. pies\n| = Wo Rt , aad\nA. Lowrey ies...\newe tne\n- quasioa So Nowe\n\\e a! May\nCae pen\nBA ow xp dase pl\n|\n\n--- Page 9 ---\n07 |\n= |\nJoan tram\n5\n— yer\npsd A\non wn eo bo on Hesvt ov\nfos |\nO oun\nGee en onal ae\non gow eel ‘\nD, dies\nof = Spaces\ns ae, aa\nGals da +A pps\n= wor VA ar ody Maye\non card\n— Sus en uD\n—\n\n--- Page 10 ---\nso A\n4 uo ho Rua\n08\njroadud\n|\naan ed\n— Savar qe dior ow ann\nqed Ww She\nprea ate oO wane\nA ry\nGu cardio, = kot any\nr\nthse own Pree oY\nNy\nway Bo twee Essig AN dak, aq\nSemone thos am en\ni\nSs). ress\n— at ot are, Aaso~\niy apr. a4\nwa het Ne pa’\n- Von Mon ets peu\n4\n\n--- Page 11 ---\n09 |\n~ dou douse & |\npace t a by this VE\nAon tan ‘\n- Sa Routh et ty towond\no Rasen don fen pre\na? 204 am\nBeass t tHe\npode AHOA on\nof ly» AW? case\nor ‘\\ |\nLe\nron ‘\nHe), Pe Qoow ee\nOm sd\ndoo Ane, Lome 7 pe od\nviles on dine UWA\ntee oe\n*\n7 fro votes ey\nty» . wl offen fics .\npty tag i ;\n\n--- Page 12 ---\n10\nJon ropes\n=\not gud nny\neee tout MO\ntye A\nCow oA au\nJe). WES, “\nFaw! Soe prs!\nors ede, Demibera\nqu BYSALOY\n— Wa ae ae dsanbund\now aad\n- Cow pitilou das\nN\n\n--- Page 13 ---\n11\n£ )\nDi Aw | ped\nod Mog Fada | y nen ‘\nD\n— Thee om qn.\n_ Map Qu due \\e dws por\n() nan)\na due ‘\nSh Bd\nqste E\nHors\npre de\nPAA OOP]\nCore Poo ! tae! |\n\\ aK HD aq)\need = Ju\n\n--- Page 14 ---\nher\n12\nNeds\nDd, ,\nSS).\n— TA oD MOY ag,\n!\nwhouw |\n— dasa be\noc dao aod.\nto deo _ ;\nD,\n— Paso CO Moa OD ow Slow\n— oo \\ pes\n| saute\n| xe mw wa dy ast ayo)\nCh cy s ! av\n. 4 Nedi cag\niN é\n\n--- Page 15 ---\n13\narora aa\n\\\n\\ Nan RB:\ndu Coin .\nRoam )\nMM BS Gat arg\nTSS) he,\nRe bie\n» “Rata\nPy ( “Psu aay and\n“ 0 \\ iN iy\nHl Deveg “se\n\\ mst tay\n- —"
+    },
+    {
+      "student_name": "R. Pannaga",
+      "usn": "1NT17CS139",
+      "pdf_filename": "Student's Character & Unity.pdf",
+      "teacher_total_marks": 16.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A"
+      ],
+      "teacher_question_marks": {
+        "1A": 7.0,
+        "1B": 5.0,
+        "2A": 4.0
+      },
+      "answers": {
+        "1A": "Different types of digital data: Structured data (organized in relational tables, spreadsheets, OLTP), Semi-structured data (XML, JSON, HTML with tags and metadata), and Unstructured data (does not conform to a data model; images, videos, presentations, chat rooms, email bodies, social media) with source diagrams.",
+        "1B": "Different types of analytics: 1) Descriptive Analytics (takes data to process and analyze what has happened; Google Analytics tool analyzing survey/campaign success from web browser). 2) Predictive Analytics (predicts future using patterns from available data; Southwest Airlines sensor data on planes to predict malfunctions). 3) Prescriptive Analytics and 4) Diagnostic Analytics.",
+        "2A": "Hadoop considerations: capability to handle large amounts of data, inherent data protection, storage flexibility, redundant storage on commodity hardware, distributes files during load time. Hadoop Ecosystem diagram (Flume, Oozie, Mahout, Pig, Sqoop) and Hadoop Core Components diagram (MapReduce - data processing using programming; HDFS - Hadoop Distributed File System with larger block size 64MB, file read using HDFS)."
+      },
+      "ocr_confidence": 69.0,
+      "ocr_word_count": 1257,
+      "ocr_full_text": "--- Page 1 ---\nI\nNITTE MEENAKSHI\n| INSTITUTE OPTECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nTi A.\ntue\nwe\nDCE\nKNOWLEDGE © CHARACTER @ UNITY\n: Student's Name : Re Pannen\nUniversity Seat No. 0\nSubject Name with Code : ~Big Data Clacser)\nSem/Department :\nFaculty Name Naik\nFinal Internal Marks\n| Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date :\ni 4\n\n--- Page 2 ---\nWN NITTE MEENAKSHI\n| INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064,\nVICES\ntomar\nUG7PG Program\n| Total\n[ee | Marks\neA\neS\neS\n[Frat Marks obtained | 6 |\n| | Total\na Marks\nPo Stunt\n[Tara Marks |]\nMain Total\nQuestion Mars\nee\n|\nSF Stent\naris obtained]\n|__| \"Maris obtained (average of est of two) for 30 [|\nMax. Marks\nMarks Obtained\n[MIDSEMEXAM(MSE) acu id\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing) Student:\nQuiz, Seminar, Mini Projects,\nExperimental work\nLota C1 Marks | 50\nPG Program\n[J _ Student Signature Max. Marks | Marks Obtained | Faculty Signature\n|\n|\ntests Po\nOral Examinations / Projects/Practical Test\n| Sid SS\niw 4\n\n--- Page 3 ---\nMSE-]\n01\n|) Ditterent types of Orallytics +\nIn analytics, there exist ‘many , that provide\ndifterent, anounts of, value to a, business -\n— Basically there ave 4 types of ondlytics ave\n© Descriptive Anal ytics\nPredict ve Analytics\n© Prescriptive Analytics\n© Piagnestic Aralybies -\n: © Descriptive Aral gtics\n~ Wis analytics taker the given/onailable data to\nprocess & analyze +o get the \\ntoxma tion ,\n‘hoo!\n~ Wot is ex, ith the given input\n2-18 the question that ig ancwered by\nptive Foalyties\n- Google Analytics tool ig o best ea mole ctor the\nDescriptive\n— tere, the data. taken’ tom the webbsowser\nby tre tool +o pralyze ov\nig Or, rnot Using the available\n'\n6) Predictive\n~ As the name suggests it will predict the future\nNhe pattems denued tom available data.\n— What dl! happen in future ?\nFoe Cary\n- we con westew) — bet\nes\n\n--- Page 4 ---\n—The aliplanes ave with sentors\n- The oa\\rlines will veceeive data ea 02\ncan predict any maltun ng:\niw 8 predicted den \\t con be cont toy\nrepair befese ‘the plase's scheduling |\n© Pre scriptive Analytics *-\nackion should be taken?\n- Me analytics to do action\nhas 40 be chaser the. sy\n~ We can eoeder google -claiving ER\nan example for Avaly tics.\nThese cac take the fom “the\naout ‘the and take a\ndecision about he actuator should do.\n® Diagnostic -\n7 By the name jt can suggest why did sorvething\nin his way? “yet\n~Wyy did it happen? ;\n—tt 6 social media tompaig is considered, we\n| can collect data like No. of ports , views,\nand euch data to why\n“ne campaign was a OF a\n\n--- Page 5 ---\n03\n® Digital dota can he into 3 kinde.\n@ data\n@ data\ndata\ndata! - F\ndota that is the cuitable so that\nany computer Program can ea Sily use\nis confirmed to a data model and is\nsome specific -\n— exists bhobetween the eniticies of\nthe data. i\n~ Pata in databases are usually cons dered\nag ckeuctuved\nSources oF\n- Databases liKe PBR, MySQL, Oracle ete.,\n— Spreadsheets\n~ OLTP sheets\na\nEase with\nN 4\n\n--- Page 6 ---\nr\n04\nto\n~TWs ype ot data 6° ony Sat,\nh i\nmodel put hat come vinich ‘pecitic,\nbe ectsi|\n~ This is pot in the fom Arar can J seal\nby a Lom puter progam.\n~Enarples:- any markup langage Vike HTML, eb\nProduce data-\nSources of of cemistwuctuved dat:\n—\n— Emai le\nMonttup languages like HTML, ete,\n— JSOn\n‘Inconeistent stwucture\nConsists Of schema\nmixed with the data valuer.\nof\nti reets that\nSemistructured Where exists ‘New objet a\ndata Are Nk detined betore\nhand.\n~ This\not\n“re data neither to any data\nror hag Any stucture .\n~ Tk is not 5, k\n© Nhe was Con be easily used\n(2) Computer ly 7\nwe\n— fbove 80 -Ioy. of\naoe sn\n‘Zatione data ts\nteam,\nUnstructured data ‘ight be + al\nMemos, 7\n\n--- Page 7 ---\nyp f ~_\n5 chat body of on\nPresentations , ‘ q °\nEmaily 05\nCources oF data\n— Mideos\nWord documents\ncs Tmages\n~ SO¢id media\n_ Body of Emails\n~ text ad\n-— web pages\nppts and\nTasues with the Fermi nology data\n— the stsuctuve is ‘im plied but not predetined\nStructure -\n~ Some semistructured data might be considers ed\nas if the stuscture is of wo\nuse In hand,\n— 1b there is unouthovised oy unannounced stouctun\n& -odeo mignt be also eonsidered bas |\ndata.\nHand lieing data'-\n— Date Mining\n~ Natura \\ lanquage Proce '\n~ Text andy tie\nNoisy ext cs.\nN\n\n--- Page 8 ---\n;\n06\nHacleop te\n~ The key wnsiderentations hodoop a7e, Sopa bil,\nAo large amounts of data, Inherent daty\nPrrtection, storage Hleribility, Categorie,\nOF dota, tarry qpickly, computational power jee,\n= |\n~Hadoop Ase Goenle\n~ Te provide: redundant Storage for mascive\namounts of data using need\n~It_ distyputes “he file the load time to\nprovide iG} pertosrmance edtidency.\nCG Ber\nHadoop Ecosyscern\nMop reduce ~ Data Processing. Using\n~\nHad ;\nHadoo C\n4\n\n--- Page 9 ---\nHDES CHadoop Dickwibuted file system )\nyea Hle tS sert to the HDFsyit is ye\nblocks:\n- Te the natural tile syctemn but it use;\na larger ~64 mp\n- The replicas of “the block ave stored in tthe\nnodes present i the cluster tased on the\nfactor Cusually 3)\n~The replicas ‘Kelp in the reliability and\nt\n—Replica placement strategy\n~ Te first replica of the block is stored in the\nsome Node as the client:\n—The second replica stewed in the newt same\nnode but in the different rack.\n~ The third repltca 1S \\n the same rocie 8 the\ngecomd One lout ts difterent node-\n| |\nreal} 9\n| a)\nA pipeline is bullt «for all the repl ave:\nN ee ]\n\n--- Page 10 ---\nFile read Using HIDES 03\nFed Bock. —\n. ont Naas\nWore syte Mere\nclient pected,\nOry : =\n—_|\nchent nae 7 7\nBile using tpFs:-\nFS TREE\nes a Compete |\n( HDES| S|\nC Hen Y FS\ni” Name Skream\nek Node pre\nSaek sat ct\n[Bote neve) [sl pote Node] FA rue]\nMap reduces —\nis the\nTt is Programming ot the hadop\nco} hodoop rnap reduce CS\n[Big |\n~TIt follows poralle| ot dota,\nhag Advantages like faster sett,\n> Data +o Prov ic cartly\n~ Were \\s +o data.\n~ TE we the election voting Syctemn\nN\n\n--- Page 11 ---\nE | pootha a] 09\n| oth ¢c\na J\nRerulk\n[Booth F center oy\n~In mapredue, the wotes in the are\nepunted and the are te\nresult center:\n—The ‘tinal resutt ts by taleing\ntthe Individual\n‘ ~\nSecondary —[Name node |\nNome Node\n~\n| | | Dato Node\nAame\n—Mastey daemon\nmanages and maintaine data node\n~ contains metadata — , ete,\n+a Data node!- <\nof\n~ as ye 3 ( a)\nd\n¥\nal 7\nN / 4"
+    },
+    {
+      "student_name": "Mahesh",
+      "usn": "1NT18CS414",
+      "pdf_filename": "Institute of Technology Marks.pdf",
+      "teacher_total_marks": 14.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "3A",
+        "3C"
+      ],
+      "teacher_question_marks": {
+        "1A": 3.0,
+        "1B": 6.0,
+        "3A": 2.0,
+        "3C": 3.0
+      },
+      "answers": {
+        "1A": "Data contributing towards growth with types: 1) Structured data (organized in form easily used by computer programs, relationship between entities, stored in database like Oracle, DB2, MySQL), 2) Semi-structured, 3) Unstructured. Brief mention without detailed semi-structured/unstructured examples.",
+        "1B": "Big Data Analytics and types of analytics: Descriptive, Diagnostic, Predictive, and Prescriptive analytics with explanations and examples.",
+        "3A": "HDFS read/write operations diagram showing HDFS Client, NameNode, and DataNodes (read, open, close). Very brief descriptions for HDFS client, NameNode, and DataNode without YARN architecture details.",
+        "3C": "5 Vs of Big Data: 1) Volume (huge amount of data), 2) Variety (different types of data), 3) Value (useful insights collected from data), 4) Velocity (how fast data is generated), 5) Veracity (uncertainty and messy data)."
+      },
+      "ocr_confidence": 57.0,
+      "ocr_word_count": 756,
+      "ocr_full_text": "--- Page 1 ---\n- &.'\nNITTE MEENAKSHI\n| INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\n| SS Met Efe\nKNOWLEDGE @ CHARACTER @ UNITY\nBLUE BOOK\nStudent's Name kk\nUniversity Seat No. ke\nSubject Name with Code : Bi, pote\nSem/Department A ger\nFaculty Name\nFinal Internal Marks\n| Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date :\ntol —\n\n--- Page 2 ---\n—\nN) NITTE NITTE MEENAKSHI\nWWNITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technologi i\nical\nYelahanka, Bangalore - py 064, ee\nNOE meet\n[USNs yee ik Cn\nUG7PG Program\nMain [Sub Question Total\nQuestion ee ee\n[ase\na\nPoe Student:\n|| [Sub Question Total\nce er\n| | [yf |\n[Tra Mars obtaine |\n[oa fob Te Td | Marks\n4\nTota Mars obtained [|\n[Mars obtained of estoftwoyfor30]\nMarks Obtained\nP80\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing)\nQuiz, Seminar, Mini Projects, |\nExperimental work\nCre Marks |\nPG Program |\n[| Student Signature Max. Marks | Marks Obtained [Faculty Signature | |\nmy. | |\nAssignments / Practical Conduction es\nTC\nTaller Aone! Vi ee\ni\n— 4\n\n--- Page 3 ---\nE 01\nTH outth aH\nvy Mructured\n2) Cami\nGB) unsdrecctured,\ntee\nyw Gur be at\nae\nvery deg ace ured\n©\n|\n) — rotten |\nof pute hh Gu\nsur tly ]\nres\nrm &\nam:\ncl Com pater reg” dif r |\n*t\nsep\n£ ounces core STS\nLb\nchy fr ‘Ym me on\nHu pate\nLu\ney 28> myS@ j\n{\n\n--- Page 4 ---\n|\ni ——~\\ Nby 02\nny SOL\n—_\nvue\nOL deel neat\nca Te toatly\nwed by tee\nEM MOL ep HIM 4 fan\nFe\na,\n2)\nEmploye eu if ON\n“ane\nNW y\nMorte } Anse:\n|\n\n--- Page 5 ---\nbate | — 03\nelt un pe. deg hot deyand .\nodet Et Py nek Fem.\nor\naft, wt 4 prec\ncee a td\n0\n. One couel\ning “Hato yt,\n&\nLose Oy =\naes\nHo Nake eal\nGum ke\ngor:\n\n--- Page 6 ---\nDawe,\nCompost Hod\nCondon\n)\nip) Lompesstiony - deme wrth Leu,\nGet veut Ho,\nVe wekore to wether te an .\nwre cmed\nwel\nclus Cuvee ‘J\nLas\n2) londttion\nwy wth deg\nct pater tan 26\nMth\n9) Content! 2 ter Crrroe_ dent ~\nck Stow per\n7\nLe uated\nDe Contr owe\nwed fen op tee\n\n--- Page 7 ---\n05\nx ) Volume\nvalue\n)\ns) var\n: pte .\nvolumes — de te HG q\nore auc\n4) vor Hy — { neds.\ncoltent ed pate\nDJ vetue | - how ©) “|\nste &\nuf haw bat\nBS | Un certed ny\niS af\n\n--- Page 8 ---\n08\n5 Ute ative Hy\nV\nhow) ore perriptdve oti ede\ntest bat br\nExmyples\nby\nDear} ptive get Premis\nRarer peb Suves -\nSe uly te\nD Ty Cae\ncat ltl FE bopper\nConsol Dig nocd vic tite\nOe wedlat, .\n) predictive Cobar no uxt ah yt\nDf ue\n“ Ayal\ndot\n\n--- Page 9 ---\n09\nawld bee\nHet = th\nwe ued pre\nDae\nA\nala\nniq 0 .\n©}\nCy\n@) storge\n) Tranter’\nY)\n5) Search\np) aw\n) yet\nout\nto 4\nae pole:\npode\ncle ‘|\n> lo .\nof 4\n\n--- Page 10 ---\n10\nafer shored te ee P c\npata KN) ‘4 Dickey\nib te, Tern\nPha poste 7\nce\ntn qmont * nod\n— de Groth\nCu be Tranter am Cc\nNE Ve dew ew axtto9\nore __\nby nab Same pete\nub he OO\nkK\n5) cla. ere Coutor\nate\ney bare um wn ¢ DP\nCodey — Te ed by Fo\n— Herre\n) pvc & pres)\nroeqe ‘4 park ae _\nge DRO\ng |\n\n--- Page 11 ---\n11\nhoo\n+H — Real\nDEL wep Sf\nHOEK are loHic¢\ncle oL¢ nol\noy oh\nhole node\n(e wre\nHope? chee) un de HO fee\n=— ;\nelt\nte tod 4 name\nveusve dev rend\nName node! +e oe\nas t\ni cure Geng\npode\nttn OM sun name ned\nlo yewVe\n|\n\n--- Page 12 ---\nHu Yarn hed are mond,\n4) den Warp Crs\naeL,\ncy miles opti\nC2) tolerere\n44 ; ;\niN | |"
+    },
+    {
+      "student_name": "Harish Kumar G A",
+      "usn": "1NT17CS064",
+      "pdf_filename": "Student's Grade Report.pdf",
+      "teacher_total_marks": 12.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A"
+      ],
+      "teacher_question_marks": {
+        "1A": 4.0,
+        "1B": 5.0,
+        "2A": 3.0
+      },
+      "answers": {
+        "1A": "Classification of data into Structured, Semi-structured, and Unstructured data; unstructured data does not conform to any model and cannot be used easily by computer programs (e.g. images, audio, video, text documents).",
+        "1B": "Different forms of Analytics: 1) Descriptive, 2) Predictive, 3) Prescriptive, 4) Diagnostic. Descriptive analysis checks whether data is suitable, cleaned, and useful in long-term storage; Predictive analysis gets better business insights.",
+        "2A": "Core components of Hadoop: (i) HDFS and (ii) MapReduce. Explained JobTracker (keeps track of tasks done by TaskTracker slave nodes, scheduling and monitoring) and TaskTracker (performs tasks in parallel), though confused HDFS daemons with MapReduce daemons (missed NameNode/DataNode)."
+      },
+      "ocr_confidence": 64.6,
+      "ocr_word_count": 600,
+      "ocr_full_text": "--- Page 1 ---\nif\nNITTE MEENAKSHI\n(WNITTE | INSTITUTE OF TECHNOLOGY\n| (An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\n\\ Sal, 7\nWee\nKNOWLEDGE @ CHARACTER @ UNITY\n-\nBLUE BOOK\n| Student's Name HARI UMAR\n| University Seat No. :\nSubject Name with Code :__ Big Dad\n‘p)\nSem/Department 8 6 em B CSE\n| Faculty Name Ms. Aachana aik\n| Final Internal Marks :\n| Maximum Marks | Marks Obtained Faculty Signature with Date\n| ee\nSignature of the student with\n|\n“\n\n--- Page 2 ---\nWitte | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nMSs\nmina cra\nNAME: ARASH MAR 6 A\nEDR Sey\nUG/ PG Program\nMain Total\nA a\nMain Question | Total Signature\n[Trains [|\n[Sub Question i\nee\n|\nUT\nTat ars obtained\n[tars obtained (average of best of two) for\nMax. Marks\nMarks Obtained\n[MIDSEMEXAM@ISE) CT Faculty:\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing) Student:\nQuiz, Seminar, Mini Projects,\nExperimental work\n[sO\nPG Program\n[| Student Signature Marks Obtained | Faculty Signature\nSe\nSe\nOral Examinations / Projects/Practical Test ee\n|\n\n--- Page 3 ---\nNa) Pola aba\n5\n|\nos Ung 4\nLationa)\nfate\n|\npate ak\nBefore \"\n1460\nVartous Kinds ot dala\nU)] data? ge is type ot dala\nwhich does no conform to avy Kind\nof model:\nThis of dota cannot be sed\nby Compulés fox processions prrpose |\neg Tmrayes, Audio, vide@, text documents\nBody of omall, ete.\ndeta: Te ig tife of\ndata ubick Avog not to\nOy Yo ol of\nBut lly it possible 4o dimd\na th data.\n\n--- Page 4 ---\nHere He kina of\nmay but may not Q2\ni ye pre ale,\nhe tu Mrs Saw\nTe data and Ceheue are\n~ guished.\ntags\neA. XML, web pages , etc.\ndate »\ntread —\nus dota i conform to a\n, onfe\nHe Computts der\nVa po ot. =\nof atlabeles § tuples tn A\ntable .\n“J RDBMS |\n\n--- Page 5 ---\n_ 03\nC1)\nPoediction 4\n(3) Poe\nDiagnose\n{ val He\nTu the a\ndota. is analy ged ox He follousing\nPurboses |\n(1) es date ww suitable\nfos analytics,\nCould fre dasa be cleaned fer\nfester do effiolerrey\n}m\nGN) wheler He data useful ia\nlong tenn\nanalysts :\noe dietive analyrts fa\non data to get\npetty of business,\n\n--- Page 6 ---\nqt 3 orferrmed ‘to 04\nHe ale and fOr\ntt is useful for\nOF Pe ner model (businen\nmodel)\necemmmnente data.\nanalysis aby\nto\nee data ford is\nfar Farid, O68 IWS Bn\nales\nJou data\nContain Hin .\nMognrosie Gna sis tS\nibe Me\nih +0 pelt\neee date\nprediction %\npaste business ,\n\n--- Page 7 ---\n05\no} hadoof :\n(ore — or\n7 a ° rd\narc\ncli) MapPedute\nTIDE $ | ) ia aster\nrab Job Tracker , rt fs\neof\nols dhe\nThe job 4\nde mapredue e as\ndo fle .\nTha ‘job teacher track\n| by tasktent\nle or Slave\nfase tracker MO\nnode .\nTle Job mown\nis ; monitoring\nTask tvacker\nThe ask teva chiens performs\nall te task ansiqued bo Tt\nm a perallel\n\n--- Page 8 ---\nMapas Pee\nch) Map\n\\nritn gmall tas anol\ntte job to toe\nodes.\nio completed task’s Outbut is\nplaced Pe diak for\n_ furtlt proc\nTle oeduce functon procese\na of Rodiae"
+    },
+    {
+      "student_name": "Krishna",
+      "usn": "1NT18CS413",
+      "pdf_filename": "Big Data Dualytics 17C561.pdf",
+      "teacher_total_marks": 11.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A",
+        "3B"
+      ],
+      "teacher_question_marks": {
+        "1A": 4.0,
+        "1B": 4.0,
+        "2A": 3.0,
+        "3B": 2.0
+      },
+      "answers": {
+        "1A": "Classification of Data: 1) Structured Data (organized and easily used by computer programs; e.g. SQL, spreadsheets), 2) Semi-structured Data (data which conforms partially to organization but cannot be easily used by computer programs), 3) Unstructured Data (does not conform to organized structure; confused XML under unstructured).",
+        "1B": "Big Data Analytics concepts and two schools of thought on analytics (basic, monetized, advanced; Analytics 1.0, 2.0, 3.0) with brief definitions.",
+        "2A": "NameNode (master node to DataNodes, handles primary metadata and distributes data across DataNodes), DataNode (slave node that receives and processes data from NameNode and stores files), and MapReduce programming diagram with JobTracker (and incorrectly wrote MapTracker instead of TaskTracker).",
+        "3B": "Brief incomplete notes on Scala mutable and immutable collections."
+      },
+      "ocr_confidence": 61.4,
+      "ocr_word_count": 496,
+      "ocr_full_text": "--- Page 1 ---\n4’\nWW) NITTE NITTE MEENAKSHI\n| INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nKyi <2)\nOy\nKNOWLEDGE @ CHARACTER @ UNITY.\nBLUE BOOK\nStudent's Name\nUniversity Seat No. ACA\nSubject Name with Code :_O?g Doda\nSem/Department Sey Cee\n| Faculty Name : Ms\nFinal Internal Marks :\n| Maximum Marks | Marks Obtained Faculty Signature with Date\n| Signature of the student with Date :\n\n--- Page 2 ---\nNIN NITTE MEENAKSHI\n\\NITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nRy\nge\nUG / PG Program\n| | [Sub Question Total\n[a Tobe Ta Marks\npy\n|\nMain [Su Question\nQuestion [~x [To & | Mans\nDo OY Stent:\n[Tota aris obtained [|\nMain [Total\na\nPo Tota Mars [|\n[Tees (average of best |\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing) Student:\nQuiz, Seminar, Mini Projects,\nExperimental work\nTEs [SO\nPG Program\nStudent Signature _| Max, Marks _| Marks Obtained | Faculty Signature\nTe\nSe\nAssignments / Practical Conduction\nOral Examinations / Projects/Practical Test rf... | id\na\n|\n\n--- Page 3 ---\nMse bo\n~ 01\nFP of\n) g¢ Tuctune Dede\nMO onStructent Dador\n() Date,\ndatat- Dar\ntom be Y Corry ured,\n4 Com (ore\nCol pass SAL, Sfreackslcechy.\nC= et Sta’. peda\nSore Rede Bike\nData cel? cA Can be ted ton foremed to |\nbut PUR cone be, Cony |\nUsech Corn fuben (Pe |\non |\nDade rs\neas\nNod Gu fonm. Jo d) by |\nComp eer Pre Tf cated Date\nKML,\n\n--- Page 4 ---\n02\nCore (o> a { kK cid oe ?\n©) ma? 4\n@ adeop RE\nOmep Redurel\n> rit\nD> alt No Day |\n>\nWwe doo? Fue\nCompbneut\n7 Fete to al Panther.\nD Cag)\n~Nane Neder\n=o\n|\n\n--- Page 5 ---\n03\nLe geeda rane rede’? eae\n5 Glove do Jocks\n> handle fu Pete fr ors\nPf (one Deda\ncut Dade\nThe Datta\n> Slave\n> Per Dechy Frou Mandate |\n> dus Vecivedl oatt, |\nP con ta Cele\n|\nTE ceva a\nsor\n\\ _\n\n--- Page 6 ---\n04\n} ses of quay Hr\n(CO ates Fist of\nGewud gchroat ol\n(@) [Fees of\n33)\nD>\nD> mentervere.\nDSe of\n©\n@ Predhrctror\n@\nED (Pte cépes or\nel ody\neee\nOnesie’ fesse he red .\n“see eat ee\ndo auaty 22\nkey busines\na) a fla basmeps. |\n\n--- Page 7 ---\nze ® - 05\nQhoal of\n@ ~> DeserPhree’: ox, Deccrler te\nPr dea form ab Oat.\n> Data con be ,\nee\nusr YL Scond choot\nD> Teva con be DeeaGnowedcd\neen\nfo batty seve\nG2.\n<> (Pre\nee?\nva\nPaced\n© Coptena\n@D storage\n@® Crautton\n@ Seurcdy\n® Vestry ubedeen —\ni |"
+    },
+    {
+      "student_name": "Nikhil R",
+      "usn": "1NT18CS420",
+      "pdf_filename": "Student Mark Certificate.pdf",
+      "teacher_total_marks": 11.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A",
+        "3C"
+      ],
+      "teacher_question_marks": {
+        "1A": 4.0,
+        "1B": 4.0,
+        "2A": 3.0,
+        "3C": 3.0
+      },
+      "answers": {
+        "1A": "Growth of data chart (structured, semi-structured, multimedia/unstructured). Structured data is organized and easy to use by a computer program, relations between entities in class of objects; sources: database, spreadsheet, OLTP system.",
+        "1B": "Brief explanation of Big Data Analytics and analytics types (Descriptive, Diagnostic, Predictive, Prescriptive).",
+        "2A": "Core components of Hadoop are 1) MapReduce programming (faster process, splits data across system, runs in parallel) and 2) Distributed File System (Hadoop stores data natively redundant). Diagram of Secondary NameNode, NameNode, and DataNodes (DataNodes store actual data sent by NameNode). Missed MapReduce daemons.",
+        "3C": "Big Data challenges and 5 Vs (Volume, Velocity, Variety, Veracity, Value) covering storage, scalability, and processing."
+      },
+      "ocr_confidence": 60.7,
+      "ocr_word_count": 389,
+      "ocr_full_text": "--- Page 1 ---\n6” Sper)\n1 ry \\ Ge\nNITTE MEENAKSHI\n| INSTITUTE\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nCa Shed J\nKNOWLEDGE @ CHARACTER @ UNITY\nBLUE BOOK\nStudent's Name .\nUniversity Seat No. AWT\nSubject Name with Code : pon\n(af\nSem/Department 5 iS E R Suu\nFaculty Name\nFinal Internal Marks\n| Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date : .....\n|\n\n--- Page 2 ---\nWNITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nDIY\nnw\n[SUBIECTNAME: QpA DCC KI |\nUG / PG Program\nMain [Sub Question Total\nQuestion TT P|\nLoa | at oe | Facutty:\nA\nee stent:\nMaris ||\nTotal\n[3s\nrat stars |]\n[Sab Question) Tot\n[= | Marks\nGO\n=r |\n[ [ars erage of est oftwo)\nMax. Marks Signature\nMarks Obtained\n[MIDSEMEXAM(MSE) P30 acu\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing) Student:\nQuiz, Seminar, Mini Projects,\nExperimental work\n[a [Si\nPG Program\n[| Student Signature Marks Obtained\nSE\nOral Examinations / Projects/Practical Test ee\ni 4\n\n--- Page 3 ---\nWitte mSE-1 01\nCap\njj\neve\nn\nproblems,\nBothy um by\n—\n— vam chars of\nCheats\nhe — 4\n\n--- Page 4 ---\nwre Cum, - any 02\n~ Ua dew\nfree bat ab cory te UM by\nrt as XML, byes “Lact Onell kit,\neT |\n‘ ak dares 1 1” bel\nP Omg\nof; ' Oo ’\nF > 3\n—\n\\ \\ i 4\n\n--- Page 5 ---\n03\n4 Fote, Corr |\nSeon isk\nfs Pa\n. hums,\nsn sight |\n\n--- Page 6 ---\n| 0\nte ONL of, Hadoop org\nat wae \"to stoned te dota. .\npos ee\n“tp, e\n3.\neT)\nwie] a.\nrad sea oy dete,\nii\n\n--- Page 7 ---\n05\n| ;\nCF a a\ntte iy tid (a\nA Sof came amol\nKole 14 in nada’ of Some Ame\nee\n\n--- Page 8 ---\nE * 06\n\\\n~ 12\n1& 7 '\nVo. Pitan (om J\ni} 7 aw ¥ ’\n' OC = Luk Las, «3 Me\nfot in by\n$+ ins\nOndo . 8\n(X"
+    },
+    {
+      "student_name": "Mamata H C",
+      "usn": "1NT18CS416",
+      "pdf_filename": "Big Data Analytics Assignment.pdf",
+      "teacher_total_marks": 8.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A",
+        "2B",
+        "3A",
+        "3B"
+      ],
+      "teacher_question_marks": {
+        "1A": 5.0,
+        "1B": 0.0,
+        "2A": 0.0,
+        "2B": 0.0,
+        "3A": 0.0,
+        "3B": 3.0
+      },
+      "answers": {
+        "1A": "Growth of data exponential acceleration diagram (1970s-1980s, 1980s-1990s, 1990s-2010, 2010-present: Variety, Velocity, Reliability, Big Data). Kinds of data categorized into Structured, Semi-structured, and Unstructured data with brief database/text examples.",
+        "1B": "Incorrect/off-topic brief note failing to explain Big Data Analytics or the four types of analytics.",
+        "2A": "Very incomplete/incorrect notes on Hadoop blocks and rack awareness without explaining NameNode, DataNode, MapReduce, or ecosystem tools.",
+        "2B": "Incomplete fragment: val A = List(23, 4, -34, 78, 90, 23); val B = List(...) with no valid sorting logic.",
+        "3A": "Incorrect/irrelevant note on MapReduce without YARN ResourceManager, NodeManager, ApplicationMaster, or workflow.",
+        "3B": "Mutable means data can be changed/modified and immutable means data cannot be changed, with brief Map example."
+      },
+      "ocr_confidence": 58.3,
+      "ocr_word_count": 776,
+      "ocr_full_text": "--- Page 1 ---\n| WT cen ‘8’\nNITTE MEENAKSHI\nWNITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nKose »\nCams\nsce\n© CHARACTER O UNITY\nStudent's Name HC\nUniversity Seat No. INT lacsu\nSubject Name with Code Ea tat ft\nSem/Department > Sem\nFaculty Name thee Neg\nFinal Internal Marks :\n| Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date\n7\n\n--- Page 2 ---\nNN NITTE MEENAKSHI\n\\NNITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nDIC\nTSN: dB\n[SURECINAME: gow CODE: |\nUG/PG Program d\nTotal\nQuestion [Ta ToT [| Marts\nPoe Student:\nMarks obtained | OS |\n[Sub Question Total\nFe an _|\n3 | | {| |\nTora |\nMain | Total\nQuestion [|e | Marks\npot | | | J fT | Facutty:\ng |\n[rota tars |\n[Maris obtained (Average ofbestof\nMarks Obtained\nS30 acltys\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED/ CMD / Electrical Machine Drawing)\nQuiz, Seminar, Mini Projects,\nExperimental work\nMarks [50 |\nPG Program\n[| Student Signature [ Max. Marks | Marks Obtained | Faculty Signature\nty Cd CT\n7\n5\nAssignments / Practical Conduction es\nOral Examinations / Projects/Practical Test\ni\n\n--- Page 3 ---\na\nZ\nA\n; Ee pened ad us\n‘ ' >.\n'\n' | | by\n\\ | ce § gor\n+ ~ = Sips — pad] ee f\n—————— =a | c PF\n— = ee = er\nCrate, = Ss) 199 ) evel = prea g _\nEgos\n?\n\n--- Page 4 ---\n“Us| absve ques Graph ty he\nZocp oncak ah He Compu\n$e alters ath\n\"Ue Kinds q Data\nSF ourandy Can be Category\n2 O% a babo,\nSami - |\n5)\n|\na\ndatas Ws data is\ndata Set which ‘itn Phe data Ne\nEX '-Databore in #42 Dota at\nSami Dafa Lus ae Fhe\nLeto Rate Sams Sat but\nn Sout % in the cata\nCA 4 cenol Column - D\n\n--- Page 5 ---\nNITTE\n03\nUnd tact ured Ab a oan Gho\nValu te Sane Set but Cn\nEx on |\n“Ue Set can he Dap\nbi He Lh a give,\n( p er x\nbelow\nZ Sea SO nie fetal\nTI Sh suet\n(Cb) Dee types 8\nBER\nG) Deka\n@\nData Data Analytics ws\nfon the 4 ais, Min Othe\n36 Caudal, Ft “Detla ond #8\nqi bik #2 Sta propher,\n40) S42. coe\nShe Dapenal:\n\n--- Page 6 ---\nes 04\nQuek ty + $e 9,\n9 fe give Data\nWrit Cony\n2 ib ao dota Set g Vala,\nOre pr Parks Cont rally,\n$8 oO Uratt, Tnerdin $0\nA Stas down a Poralld P\nUe Cone” Of Hadar\nOne Hadoops'\ni] Blocks ase the lata ot 44\n2) Rocks Ode, He basic\nhold, On She\n3) Rack Dp Rack Tp te find\nack OF Me proper\nWS dibs Big Data Tho Fie callin\nSh File’ on ty Bs the\nSee the Clint On\n\n--- Page 7 ---\nease PP ee. 05\n=f: This beg th Uredl\n| a\nSa wn, Pat.\nane,\ni] “gical prelecel Ye, pe hay\nCag\n2) File Tx, wT\n(Gn 8 Dota Vales\nAN Reeser ive\ni of\nae\naS\n— —\n\"|: |.\nLup | Bleck y\nWoden se | Pre 1 Ontorn Ag\nHDES JA Splut\nUnte biecker ,\n4 thy blocks\nLoker Plece .\niS |\n\n--- Page 8 ---\n06\nE>] [Ee]\noo fT\nRace},\nRock |! q $ta lout tte Secon!\nrede is plated On ete, Soe wees\nuf , Whey ars third\nq, ak plecect ors but\nSn nee.\nZ(b) Az Uis£(23, Uy -34, TH, 40,23)\nList 18,90)\nBe ust OM UAbal\n(\"Av Asta’, |“\n4\n\n--- Page 9 ---\n07\na (ay (Yells\npint Data |!\n1 LA i a.\n| lf |\nkeen\n=\nDe or 4 Map Reduce\n1\nOno\n=> Ure d in Mag ping She dada Vaden\nMale: Parking Dy Connection.\nUrea Aaa\n\n--- Page 10 ---\n_ 08\naff,\nMatoble Meany | nag,\nHe dada So hid | tee dota OF uy\nCan he chan Connst he Co\nne 9\n4 defa Can be Modified,\nemf chad Nom bandh ces\n2 Fa Map |? Ex\n1 wboac te.\nGD hen Sat\na: 58\n2. Mep i: Map as wd 10 heap\ntha Objects\nFR |3. hex\nen been = Presa us ts\nv Otem the dota Val,\nie ad tea\nDe Mem ber e\nBie Used $0 aces the"
+    },
+    {
+      "student_name": "Mohammed Arif",
+      "usn": "1NT18CS418",
+      "pdf_filename": "Blue Book Assignment.pdf",
+      "teacher_total_marks": 3.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "2A",
+        "2B",
+        "3B"
+      ],
+      "teacher_question_marks": {
+        "1A": 0.0,
+        "1B": 0.0,
+        "2A": 3.0,
+        "2B": 0.0,
+        "3B": 0.0
+      },
+      "answers": {
+        "1A": "",
+        "1B": "",
+        "2A": "Hadoop Ecosystem diagram (Flume, Oozie, Mahout, Hive, Pig, Sqoop, HBase) and Core components (MapReduce programming and Hadoop Distributed File System HDFS). MapReduce programming divides into small programs and executes; HDFS distributes and divides files/data across nodes.",
+        "2B": "Wrong answer for Scala sorting: wrote about 5 Vs (volume, variety, value, velocity) instead of Scala List sorting program.",
+        "3B": ""
+      },
+      "ocr_confidence": 60.2,
+      "ocr_word_count": 479,
+      "ocr_full_text": "--- Page 1 ---\nCae\nNITTE MEENAKSHI\n(WNITTE | INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\nLO\nDICE\nKNOWLEDGE @ CHARACTER @ UNITY\nStudent's Name d Anip\nUniversity Seat No.\n! CL\nSubject Name with Code : = m4 a is ( it GY)\nSem/Department “SE” bese .\nFaculty Name nse\nFinal Internal Marks\n| Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date\n|\n\n--- Page 2 ---\n|\nWNITTE | TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\n[NAMES A fo\nPiss ea\n4 SS\nUG / PG Program\n[| ete [see |\na\n=\n|_| Fa | |\nQuestion [> Marks\n|\nPO Tota Marks obtained [J\nTotal\nora stars |\none erage of best of v0) for 0] |\nMax. Marks\nMarks Obtained\n[MID SEM EXAM MSE) 0 J\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing) Student:\nQuiz, Seminar, Mini Projects,\nExperimental work\nLo Tota CE Marks [50\nPG Program\n[ __]__ Student Signature | Max. Marks | Marks Obtained | Faculty Signature\n[OO\nneste [op\nAssignments / Practical Conduction\nOral Examinations / Projects/Practical Test |\nIN\n\n--- Page 3 ---\n01\nads\na —— ae\nOn Exoey (lem\natthe fle 84th\n=\nmay of ta\n0 4 ? A\nte file WU ne ‘\nnS\nCuvatt a © falcata\nLo\nWoes) 4\nne file Ao\nhe ale, are Le ty file. ox Dots,\naie tl\nPei ile tt ue feline\n‘ ake\n\n--- Page 4 ---\nE 02\nm prouloleM\ntog batts\ntolunne,\ndope a\nhay ar 6 Type “| be a\nPllushoolk type ‘\nvolume, Velo tli oud\nVelo .\n© Llu i£Q@ 1% Apel\nbe ae\n> Ihe Wale Sq\nmaw a Cove lower au.\nss te a ;\n\n--- Page 5 ---\n|\n03\noy\nick 46 401 237 |\nB> List\nalas Sequence\nConk a\nA Ui 3M,\nA> -34,4,23,23,48.90\ncaln\\. 8 ascend onda.\nBe alert or lw.\ntala B lucha,\" Aerchauo’)\nB> pégha\".\" ;\n4\n\n--- Page 6 ---\nUNITTE\nwe 04\nmap 2° mayo loa\nDavay — The aspey @\nHO Onn the Glemin by au tb 1\nchase ar alphbels\nwey be bu) yA\naD Llemenf place.\n40 Tie pre\nlot o> He 6) a Lot\nth\ni) Duper t-te bug fer S@ to\nWP on 1D Ty\nWO\niN\n\n--- Page 7 ---\n05\n. Lp\nthe dole if 2\na file.\nFre Conputu +o Shen.” Ws bale ial\nConnectior LS Yema La\nelo cont U\nal;\n7\n7\\ (be\n[Cad _| | x\nveh os las ft Sy do ao\nPB Kenol to\ndo “We to Sever\ntLe\nMy bor fo 13\nmy\nThe prt S40 Conn for\n7\nOY “LP\ni4"
+    },
+    {
+      "student_name": "J. Lohith",
+      "usn": "1NT18CS411",
+      "pdf_filename": "Student's Information Sheet.pdf",
+      "teacher_total_marks": 3.0,
+      "total_max_marks": 30.0,
+      "attended_questions": [
+        "1A",
+        "1B",
+        "3A",
+        "3B",
+        "3C"
+      ],
+      "teacher_question_marks": {
+        "1A": 0.0,
+        "1B": 0.0,
+        "3A": 0.0,
+        "3B": 0.0,
+        "3C": 3.0
+      },
+      "answers": {
+        "1A": "Off-topic answer: wrote about latency performance, functional addressing, signal data fetching, and address orientation instead of structured, semi-structured, and unstructured data.",
+        "1B": "Off-topic/irrelevant content without mentioning Descriptive, Diagnostic, Predictive, or Prescriptive analytics.",
+        "3A": "Off-topic handshaking/virtual private network notes unrelated to YARN architecture or MapReduce.",
+        "3B": "Incorrect comparison: claimed mutable is structured data with high data scattering and immutable is unstructured data with low data scattering; invalid Map syntax.",
+        "3C": "Listed Big Data challenges including storage, scalability, data transfer, and 5 Vs."
+      },
+      "ocr_confidence": 57.0,
+      "ocr_word_count": 628,
+      "ocr_full_text": "--- Page 1 ---\nNITTE MEENAKSHI\nWNITTE | INSTITUTE\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064.\n5\nKNOWLEDGE @ CHARACTER @ UNITY\nBLUE BOOK\nStudent's Name : fahth\nUniversity Seat No.\nSubject Name with Code : Doda Bena\nSem/Department 5 sum\nFaculty Name - OK\nFinal Internal Marks :\n[ Maximum Marks | Marks Obtained Faculty Signature with Date\nSignature of the student with Date :\ni 4\n\n--- Page 2 ---\nNINI NITTE MEENAKSHI\n| INSTITUTE OF TECHNOLOGY\n(An Autonomous Institution under Visvesvaraya Technological University)\nYelahanka, Bangalore - 560 064,\n[NaME:\nTN: Se gm\nUG/PG Program\nMain [Sub Question Total\nQuestion [a Tbe Marks\nDa J Stent:\n| |\nMain [Sub Question Total\nQuestion [a Tb Te ds | Marks\nPT\nSa\nA\neae Student\n[Total Marks obtained [|\n[Sub Question Total\neee\nee ee ee ee\n|\na\n[Tra tars |]\n(average of est of wo) for 30] |_|\nMarks\nObtained\nas\nSeminar, Quiz, Mini Projects, Experimental work,\nTutorials (Subission of Drawing Sheets in case of\nCAED / CMD / Electrical Machine Drawing) Student:\nQuiz, Seminar, Mini Projects,\nExperimental work\nCEN | sod\nPG Program\nSignature [ Max. Marks | Marks Obtained\ntem\nAssignments / Practical Conduction |\nOral Examinations / Projects/Practical Test es\niS 4\n\n--- Page 3 ---\nTa Racesoment a\na 01\noo ay lous \"| dol\n1 om\nupon the fon § Mort\nmal\ndf with by Darr\n\\\n| ) Rel vee Leon Be\na with dala vou\nwlth\n4\n= pty\n0)‘ Dale cam Tt\nwth ancy J poet\n‘ He lous\nLy\n\n--- Page 4 ---\n02\nDale |\neT |\nal Ty ¢\nKerf of. la. endo bn\n1S pou\nTH upm the, olw/a\nphy fo en\nfo. Hee,\nout\nDobe ole\n\\ “oe A leona corr\ndala olymnarn dls fy\ncloth FO\n4 “ed sum, udlly oe |\not\n\n--- Page 5 ---\nUitte 03 4\n1) pitt Bes | opts Ray\ncmos 4 vo\n| fo a ;\nus mr\nZor an ane “elif\nyee Usd Load\nont sth pos\ngen |\n48 Daler ml wer\nae nie wy by i 7\nvn ws soa j\ndey\n| kan us canbe yer OL\n#\nHat POP mouts\nyo eo age pe\naes m\nby re pes {\nby Camera Scanner\n\n--- Page 6 ---\nWITTE 0.\n| tolss y nee t\nrasp de rth om\ne\ncod t i\nthe dale |\nsee\n| {\naren nen er\nov « eI\nLe 4 peo\nly en abe Ry\nvi lke HG\n0 pdm Dal\nje ep +\nome |\nTe\nme “tt OT fe pond\n| us\nBid.\n\n--- Page 7 ---\nWITTE\nHamdchakime 0S\n\\eb Aino tude Ae bode (Vea)\n& pycluer amd oe Un HUA }\nPatt J\n¥ roti prucuse tem re uth\nPRN. oo\noT uso ice ef ol he\nhoe!\n* he tutto am Arr\nactu\nob Ut\n\n--- Page 8 ---\n- | 06\nE Used of olay,\nsour and\n¥ qf os Rad Un\nthee HDAS oma ve\nhal\noxo i yd\nmites\nSade\nand\n3.€) fated in Al Dele\nsmourap dus promi\npsmysabd om ‘Bin Dar ;\nit) Dale tha ‘Big Daley\nHae v3 is\nWa the\n4e oth Podeu\n| - Pr suspe Ete\nOY\n\n--- Page 9 ---\nJNITTE 07\nmutable\nned | +\n4 Wa jee\nmf\ny bigot Mm eh Fra\naka ane\n+ Ht dado perponn Flow ola\n—\nath\npl aio. fee Dab\nep oudable stn?\n| Cl ur\n\n--- Page 10 ---\n2)\n|\nte Bom\nWt) j\n2) Lat\nLat Wet\nLat UA Used do cont\num\nprying TP oir bt\n. Joker or\ndo lhe aon\nvedas tee pip\n|\nfea oldlet Ws\nap tn lf es"
+    }
+  ]
+}

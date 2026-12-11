@@ -1,0 +1,23 @@
+====================================================================
+  AI ANSWER SHEET EVALUATOR — HIGH-ACCURACY ENSEMBLE REPORT
+====================================================================
+  Generated On : 2026-12-06 18:55:44
+  Datasets     : Dataset_Train (50 DS) + Dataset_Train/New folder (12 BDA) + Augmented
+  Total Samples: 5984
+  Features     : 26 continuous NLP + OCR-tolerant signals
+  Architecture : VotingRegressor (HistGB + ExtraTrees + RF + GB)
+--------------------------------------------------------------------
+  [1] Dataset_Train Hold-Out Validation (10 students, 40 samples)
+      Hold-out R²  : 0.6041
+      Hold-out MAE : 0.1987 (+/- 0.40 marks on 0-2 scale)
+      Hold-out RMSE: 0.2449
+      Pearson r    : 0.8388
+--------------------------------------------------------------------
+  [2] Dataset_Train/New folder 12-Fold LOOCV Cross-Check (Blue Books, 30-mark MSE-1)
+      Students Cross-Checked : 12 (53 sub-questions)
+      Question-Level MAE     : 1.179 marks
+      Question-Level Pearson : 0.7599
+      Booklet Total MAE      : 2.333 / 30 marks
+      Booklet Total Pearson  : 0.905
+      Within ±2.5 Marks Rate : 58.3%
+====================================================================

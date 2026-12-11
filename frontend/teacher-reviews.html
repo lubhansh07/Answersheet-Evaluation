@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="Faculty Review Queue — Inspect Student Re-evaluation Appeals, Adjust Marks, and Provide Official Feedback." />
+  <title>Student Review Requests Queue | UniEval Portal</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261212" />
+</head>
+<body>
+
+<div class="app-layout">
+  <!-- Dynamic Sidebar -->
+  <aside class="app-sidebar" id="app-sidebar"></aside>
+
+  <!-- Main View -->
+  <div class="app-main-view">
+    <!-- Topbar -->
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn-mobile-sidebar-toggle" id="mobile-sidebar-toggle" aria-label="Toggle Sidebar Menu">
+          </button>
+        <span class="topbar-page-title">Student Review Requests Queue</span>
+      </div>
+      <div class="topbar-right">
+        <button type="button" class="btn btn-ghost btn-sm" onclick="loadFacultyReviewsQueue()">
+          <span>Refresh Queue</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Body -->
+    <main class="app-content-body">
+
+      <!-- Section Header -->
+      <div style="margin-bottom: 2rem;">
+        <div class="section-label">Faculty Grading Appeals</div>
+        <h1 style="font-family:var(--font-head);font-size:2rem;font-weight:800;color:#ffffff;">
+          Student Marks <span class="grad-text">Re-evaluation Queue</span>
+        </h1>
+        <p style="color:var(--text-dim);font-size:0.95rem;max-width:700px;margin-top:0.35rem;">
+          Inspect student re-evaluation requests, review student remarks against gold-standard rubrics, update marks, and provide written faculty feedback.
+        </p>
+      </div>
+
+      <!-- Filters and Count Bar -->
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--r-lg);padding:1rem 1.5rem;margin-bottom:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+        <div style="display:flex;gap:0.5rem;align-items:center">
+          <span style="font-size:0.85rem;color:var(--text-muted);font-weight:600">Filter Status:</span>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-filter-all" onclick="setReviewFilter('all')">All Requests (<span id="count-all">0</span>)</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-filter-pending" onclick="setReviewFilter('Pending')">⏳ Pending (<span id="count-pending">0</span>)</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-filter-resolved" onclick="setReviewFilter('Resolved')">Resolved (<span id="count-resolved">0</span>)</button>
+        </div>
+
+        <div id="queue-alerts"></div>
+      </div>
+
+      <!-- Review Cards List Container -->
+      <div id="reviews-queue-container">
+        <div style="text-align:center;padding:3rem 1rem;color:var(--text-muted)">
+          <div class="spinner" style="display:inline-block"></div>
+          <div style="margin-top:0.75rem">Loading student re-evaluation queue...</div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/api.js?v=20261212"></script>
+<script src="js/ui.js?v=20261212"></script>
+<script src="js/auth.js?v=20261212"></script>
+<script src="js/sidebar.js?v=20261212"></script>
+<script src="js/main.js?v=20261212"></script>
+
+<script>
+  let activeTeacher = null;
+  let currentFilter = 'all';
+  let allReviewsCache = [];
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Route guard: strictly teacher only
+    activeTeacher = requireAuth(['teacher']);
+    if (!activeTeacher) return;
+
+    // Render sidebar
+    renderAppSidebar('reviews');
+
+    // Load reviews
+    loadFacultyReviewsQueue();
+  });
+
+  function setReviewFilter(filter) {
+    currentFilter = filter;
+    ['all', 'pending', 'resolved'].forEach(f => {
+      const btn = document.getElementById(`btn-filter-${f}`);
+      if (btn) {
+        if (f.toLowerCase() === filter.toLowerCase()) {
+          btn.className = 'btn btn-primary btn-sm';
+        } else {
+          btn.className = 'btn btn-ghost btn-sm';
+        }
+      }
+    });
+    renderReviewsList();
+  }
+
+  async function loadFacultyReviewsQueue() {
+    const container = document.getElementById('reviews-queue-container');
+    if (!container) return;
+
+    try {
+      const res = await apiGetAllReviews('all');
+      if (res.success && res.reviews) {
+        allReviewsCache = res.reviews;
+
+        // Update counts
+        const allCount = allReviewsCache.length;
+        const pendingCount = allReviewsCache.filter(r => r.status === 'Pending').length;
+        const resolvedCount = allReviewsCache.filter(r => r.status === 'Resolved').length;
+
+        document.getElementById('count-all').textContent = allCount;
+        document.getElementById('count-pending').textContent = pendingCount;
+        document.getElementById('count-resolved').textContent = resolvedCount;
+
+        renderReviewsList();
+      }
+    } catch (err) {
+      container.innerHTML = `<div class="alert alert-error">Failed to load reviews queue: ${escapeHtml(err.message)}</div>`;
+    }
+  }
+
+  function renderReviewsList() {
+    const container = document.getElementById('reviews-queue-container');
+    if (!container) return;
+
+    let filtered = allReviewsCache;
+    if (currentFilter !== 'all') {
+      filtered = allReviewsCache.filter(r => r.status.toLowerCase() === currentFilter.toLowerCase());
+    }
+
+    if (filtered.length === 0) {
+      container.innerHTML = `
+        <div style="background:rgba(255,255,255,0.03);border:1px dashed rgba(255,255,255,0.12);border-radius:var(--r-xl);text-align:center;padding:3.5rem 1.5rem;color:var(--text-muted)">
+          <div style="font-size:3rem;margin-bottom:0.75rem">🎉</div>
+          <h3 style="font-family:var(--font-head);color:#ffffff;font-size:1.2rem">No Review Requests Matching "${currentFilter}"</h3>
+          <p style="font-size:0.88rem;color:var(--text-dim);margin-top:0.25rem">All student marks re-evaluation appeals have been addressed.</p>
+        </div>
+      `;
+      return;
+    }
+
+    container.innerHTML = filtered.map(r => `
+      <div class="review-card" id="review-card-${r.numeric_id}">
+        <div class="review-header">
+          <div>
+            <span style="font-size:1.1rem;font-weight:700;color:#ffffff">🎓 ${escapeHtml(r.student_name)}</span>
+            <span style="font-size:0.82rem;padding:0.15rem 0.5rem;border-radius:99px;background:rgba(99,102,241,0.25);color:#a5b4fc;margin-left:0.5rem;border:1px solid rgba(99,102,241,0.4)">
+              Roll: ${escapeHtml(r.student_id)}
+            </span>
+            <span style="font-size:0.85rem;color:var(--text-dim);margin-left:0.5rem">• ${escapeHtml(r.subject_name)} (${escapeHtml(r.question_no || 'All')})</span>
+          </div>
+
+          <span class="review-status-pill ${r.status === 'Resolved' ? 'resolved' : 'pending'}">
+            ${r.status === 'Resolved' ? '✓ Resolved' : '⏳ ' + r.status}
+          </span>
+        </div>
+
+        <div class="review-meta">
+          <div>
+            <div style="font-size:0.75rem;color:var(--text-muted)">Current Marks</div>
+            <div style="font-weight:700;color:var(--primary-light);font-size:1.05rem">${r.current_marks} / ${r.max_marks}</div>
+          </div>
+          <div>
+            <div style="font-size:0.75rem;color:var(--text-muted)">Submitted On</div>
+            <div style="font-size:0.88rem;color:#cbd5e1">${r.created_at ? new Date(r.created_at).toLocaleDateString() : 'N/A'}</div>
+          </div>
+          ${r.updated_marks !== null && r.updated_marks !== undefined ? `
+            <div>
+              <div style="font-size:0.75rem;color:var(--text-muted)">Updated Final Marks</div>
+              <div style="font-weight:700;color:#6ee7b7;font-size:1.05rem">${r.updated_marks} / ${r.max_marks}</div>
+            </div>
+          ` : ''}
+          ${r.resolved_by ? `
+            <div>
+              <div style="font-size:0.75rem;color:var(--text-muted)">Resolved By</div>
+              <div style="font-size:0.88rem;color:#a5b4fc">${escapeHtml(r.resolved_by)}</div>
+            </div>
+          ` : ''}
+        </div>
+
+        <div class="review-remarks-box">
+          <b>Student's Appeal:</b> "${escapeHtml(r.student_remarks)}"
+        </div>
+
+        ${r.teacher_remarks ? `
+          <div class="review-teacher-response" style="margin-bottom:1rem">
+            <b>Faculty Feedback (${escapeHtml(r.resolved_by || 'Teacher')}):</b> "${escapeHtml(r.teacher_remarks)}"
+          </div>
+        ` : ''}
+
+        <!-- Resolution Controls (if pending or re-editing) -->
+        <div style="background:rgba(0,0,0,0.25);border:1px solid rgba(255,255,255,0.06);border-radius:var(--r-md);padding:1.25rem;margin-top:1rem;">
+          <h4 style="font-family:var(--font-head);font-size:0.95rem;color:#ffffff;margin-bottom:0.75rem">
+            ${r.status === 'Resolved' ? '✏️ Modify Resolution / Marks' : '⚡ Resolve Re-evaluation Request'}
+          </h4>
+
+          <div style="display:grid;grid-template-columns:1fr 2fr auto;gap:0.75rem;align-items:center;flex-wrap:wrap">
+            <div>
+              <label style="font-size:0.75rem;color:var(--text-muted);display:block;margin-bottom:0.25rem">Updated Marks (Max: ${r.max_marks})</label>
+              <input type="number" step="0.5" class="form-input" id="resolve-marks-${r.numeric_id}" value="${r.updated_marks !== null && r.updated_marks !== undefined ? r.updated_marks : r.current_marks}" max="${r.max_marks}" min="0" style="padding:0.5rem 0.75rem;font-size:0.9rem" />
+            </div>
+
+            <div>
+              <label style="font-size:0.75rem;color:var(--text-muted);display:block;margin-bottom:0.25rem">Teacher Written Feedback Remarks</label>
+              <input class="form-input" id="resolve-remarks-${r.numeric_id}" placeholder="e.g. Re-verified question 1; awarded +1.5 marks for complete derivation." value="${escapeHtml(r.teacher_remarks || '')}" style="padding:0.5rem 0.75rem;font-size:0.9rem" />
+            </div>
+
+            <div style="align-self:flex-end">
+              <button type="button" class="btn btn-primary btn-sm" onclick="submitResolution(${r.numeric_id})" style="padding:0.55rem 1rem">
+                <span>Resolve &amp; Update</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    `).join('');
+  }
+
+  async function submitResolution(requestId) {
+    if (!activeTeacher) return;
+
+    const marksInput = document.getElementById(`resolve-marks-${requestId}`);
+    const remarksInput = document.getElementById(`resolve-remarks-${requestId}`);
+    const qAlerts = document.getElementById('queue-alerts');
+
+    const updatedMarks = marksInput ? parseFloat(marksInput.value) : null;
+    const teacherRemarks = remarksInput ? remarksInput.value.trim() : '';
+
+    if (qAlerts) qAlerts.innerHTML = '<div class="alert alert-info" style="padding:0.4rem 0.75rem">Saving resolution...</div>';
+
+    try {
+      const res = await apiResolveReview(requestId, {
+        status: 'Resolved',
+        updated_marks: updatedMarks,
+        teacher_remarks: teacherRemarks || 'Marks re-evaluated and scorecard updated.',
+        teacher_name: activeTeacher.full_name || activeTeacher.username || 'Faculty'
+      });
+
+      if (res.success) {
+        if (qAlerts) qAlerts.innerHTML = '<div class="alert alert-success" style="padding:0.4rem 0.75rem">✓ Request resolved and student scorecard updated!</div>';
+        setTimeout(() => { if (qAlerts) qAlerts.innerHTML = ''; }, 3000);
+        loadFacultyReviewsQueue();
+        if (typeof updatePendingReviewsBadge === 'function') updatePendingReviewsBadge();
+      }
+    } catch (err) {
+      if (qAlerts) qAlerts.innerHTML = `<div class="alert alert-error" style="padding:0.4rem 0.75rem">${escapeHtml(err.message)}</div>`;
+    }
+  }
+</script>
+</body>
+</html>

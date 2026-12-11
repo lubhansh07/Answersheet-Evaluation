@@ -1,0 +1,27 @@
+# Exclude heavy training datasets, local uploads, docs, and caches from Docker image
+.git/
+.gitignore
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+*.bat
+
+Dataset_Train/
+New folder (2)/
+scratch_new_folder/
+backend/uploads/
+backend/scratch/
+
+*.pptx
+*.docx
+*.pdf
+*.png
+extracted_*.txt
+build_*.py
+generate_*.py
+clean_db.py
+view_db.py
+launch_server.py
+frontend_server.py
